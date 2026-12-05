@@ -124,7 +124,7 @@ const article = {
 
     <p>L'adaptation réussie au BARF se manifeste par plusieurs signes positifs : amélioration de la vitalité, pelage plus brillant, haleine moins forte et selles moins volumineuses et moins odorantes. Des analyses sanguines de contrôle après 3-4 mois confirment l'équilibre nutritionnel. Tout symptôme persistant (diarrhées, vomissements, léthargie) nécessite une consultation vétérinaire immédiate.</p>
 
-    <h2>Conclusion : Le BARF, un choix éclairé pour votre chien</h2>
+    <h2>Conclusion : le BARF, un choix éclairé pour votre chien</h2>
 
     <p>Le <strong>BARF pour chien</strong> peut être une option pour les propriétaires qui veulent une alimentation plus naturelle et sont prêts à s'y investir. Ses bénéfices sont surtout rapportés par les propriétaires ; les études scientifiques restent limitées.</p>
 

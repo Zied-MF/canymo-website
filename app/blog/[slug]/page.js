@@ -9,7 +9,7 @@ import styles from './page.module.css'
 import Link from 'next/link'
 import Image from 'next/image'
 import { getArticleImage } from '@/data/articleImages'
-import { frenchTypo } from '@/lib/frenchTypography'
+import { frenchTypo, frenchTypoHeadings } from '@/lib/frenchTypography'
 import { PawIcon, ArrowIcon } from '@/components/Icons/Icons'
 
 const TableOfContents = dynamic(() => import('@/components/TableOfContents/TableOfContents'))
@@ -152,8 +152,8 @@ export default async function ArticlePage({ params }) {
   let faqItems = []
 
   if (article.contentHtml) {
-    processedHtml = injectH2Ids(article.contentHtml)
-    headings = extractHeadingsFromHtml(article.contentHtml)
+    processedHtml = frenchTypoHeadings(injectH2Ids(article.contentHtml))
+    headings = extractHeadingsFromHtml(article.contentHtml).map((h) => ({ ...h, title: frenchTypo(h.title) }))
     faqItems = extractFaqFromHtml(article.contentHtml)
   } else if (article.content) {
     headings = extractHeadingsFromContent(article.content)

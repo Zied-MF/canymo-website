@@ -16,7 +16,7 @@ const article = {
 
 <p>Un chien est en surpoids lorsqu'il est impossible de sentir ses côtes facilement en passant les mains sur ses flancs sans appuyer. La méthode la plus fiable pour évaluer la condition corporelle d'un chien est le <a href="/blog/comment-savoir-si-mon-chien-est-en-surpoids-test-visuel">Body Condition Score (BCS)</a>, une échelle utilisée par les vétérinaires.</p>
 
-<h3>Le Body Condition Score (BCS)</h3>
+<h3>La note d'état corporel (BCS)</h3>
 
 <p>Le BCS évalue la condition corporelle sur une échelle de 1 à 9 :</p>
 
@@ -132,7 +132,7 @@ const article = {
 
 <p>La <a href="/blog/faire-maigrir-son-chien-programme-8-semaines">perte de poids chez le chien</a> doit être progressive et contrôlée. Un objectif réaliste est une perte de 1 à 2 % du poids corporel par semaine. Pour un chien de 30 kg devant perdre 5 kg, cela représente environ 10 à 15 semaines de régime.</p>
 
-<h3>Étape 1 : Consulter un vétérinaire</h3>
+<h3>Étape 1 : consulter un vétérinaire</h3>
 
 <p>Avant tout régime, une visite vétérinaire est indispensable pour :</p>
 
@@ -143,7 +143,7 @@ const article = {
   <li>Planifier un suivi régulier (pesées mensuelles recommandées)</li>
 </ul>
 
-<h3>Étape 2 : Adapter l'alimentation</h3>
+<h3>Étape 2 : adapter l'alimentation</h3>
 
 <p>L'alimentation représente 70 % du succès d'un programme d'amaigrissement canin.</p>
 
@@ -168,7 +168,7 @@ const article = {
   <li>Supprimer les restes de table</li>
 </ul>
 
-<h3>Étape 3 : Augmenter l'activité physique</h3>
+<h3>Étape 3 : augmenter l'activité physique</h3>
 
 <p>L'exercice doit être augmenté progressivement pour ne pas traumatiser les articulations déjà sollicitées.</p>
 
@@ -195,7 +195,7 @@ const article = {
   <li>Le tapis roulant aquatique : disponible chez certains vétérinaires et rééducateurs</li>
 </ul>
 
-<h3>Étape 4 : Gérer les friandises</h3>
+<h3>Étape 4 : gérer les friandises</h3>
 
 <p>Les friandises ne doivent pas dépasser 10 % de l'apport calorique quotidien.</p>
 

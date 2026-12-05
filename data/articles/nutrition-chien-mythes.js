@@ -12,7 +12,7 @@ const article = {
 
 <p>Cet article examine 5 mythes répandus sur l'alimentation du chien et présente les données scientifiques et vétérinaires qui les contredisent. L'objectif est de fournir des repères fiables pour nourrir son chien de manière adaptée à ses besoins réels.</p>
 
-<h2>Mythe n°1 : Le chien doit manger comme un loup</h2>
+<h2>Mythe n° 1 : le chien doit manger comme un loup</h2>
 
 <p>Cette croyance est fausse. Le chien domestique (Canis lupus familiaris) a divergé génétiquement du loup il y a environ 15 000 à 40 000 ans. Cette domestication a modifié son système digestif et ses besoins nutritionnels de manière significative.</p>
 
@@ -44,7 +44,7 @@ const article = {
   </tbody>
 </table>
 
-<h2>Mythe n°2 : Les croquettes sont mauvaises pour la santé</h2>
+<h2>Mythe n° 2 : les croquettes sont mauvaises pour la santé</h2>
 
 <p>Cette affirmation est trop générale pour être vraie. Les croquettes de qualité premium répondent aux normes nutritionnelles établies par la FEDIAF (Fédération Européenne de l'Industrie des Aliments pour Animaux Familiers) et constituent une alimentation complète et équilibrée pour le chien.</p>
 
@@ -78,7 +78,7 @@ const article = {
   <p><strong>À retenir</strong> : Le prix des croquettes est généralement corrélé à leur qualité. Les croquettes premier prix contiennent davantage de céréales et de sous-produits, tandis que les gammes premium privilégient les protéines animales de qualité.</p>
 </blockquote>
 
-<h2>Mythe n°3 : Le chien peut manger les restes de table</h2>
+<h2>Mythe n° 3 : le chien peut manger les restes de table</h2>
 
 <p>Cette pratique est déconseillée par les vétérinaires. Les <a href="/blog/aliments-toxiques-chien-liste-complete">restes de table</a> sont souvent trop salés, trop gras et peuvent contenir des aliments toxiques pour le chien. Les intoxications alimentaires font d'ailleurs partie des motifs d'appel fréquents des centres antipoison vétérinaires.</p>
 
@@ -114,7 +114,7 @@ const article = {
   <li><strong>Renforcement de la mendicité</strong> : trouble comportemental difficile à corriger</li>
 </ul>
 
-<h2>Mythe n°4 : Un chien en bonne santé mange de l'herbe</h2>
+<h2>Mythe n° 4 : un chien en bonne santé mange de l'herbe</h2>
 
 <p>La consommation d'herbe chez le chien n'est pas un indicateur de bonne santé. Environ 80 % des chiens mangent occasionnellement de l'herbe selon une étude de l'Université de Californie (2008). Ce comportement a plusieurs causes possibles, rarement liées à un "instinct de purge" comme le suggère la croyance populaire.</p>
 
@@ -146,7 +146,7 @@ const article = {
 
 <p>Dans ces situations, une consultation vétérinaire est recommandée pour exclure une pathologie digestive (gastrite, parasites intestinaux, insuffisance pancréatique).</p>
 
-<h2>Mythe n°5 : Le régime BARF est le plus naturel et le meilleur</h2>
+<h2>Mythe n° 5 : le régime BARF est le plus naturel et le meilleur</h2>
 
 <p>Le régime <a href="/blog/barf-pour-chien-guide-complet-debutants">BARF</a> (Biologically Appropriate Raw Food) consiste à nourrir son chien avec de la viande crue, des os charnus, des abats et des légumes. Présenté comme "naturel", ce régime comporte des avantages mais aussi des risques avérés que ses défenseurs minimisent souvent.</p>
 

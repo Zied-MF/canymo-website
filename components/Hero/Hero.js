@@ -28,8 +28,6 @@ export default function Hero() {
   const { scrollYProgress } = useScroll({ target: sectionRef, offset: ['start start', 'end start'] })
   const phoneY = useTransform(scrollYProgress, [0, 1], [0, -140])
   const photoY = useTransform(scrollYProgress, [0, 1], [0, -40])
-  const badge1Y = useTransform(scrollYProgress, [0, 1], [0, -260])
-  const badge2Y = useTransform(scrollYProgress, [0, 1], [0, -60])
   const contentOpacity = useTransform(scrollYProgress, [0, 0.7], [1, 0])
   const contentY = useTransform(scrollYProgress, [0, 1], [0, 80])
 
@@ -115,6 +113,17 @@ export default function Hero() {
                 className={styles.photoImg}
               />
             </m.div>
+            <m.span
+              className={styles.floatBadge1}
+              initial={{ opacity: 0, scale: 0.8 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.8, ease: EASE, delay: 1.6 }}
+            >
+              <span className={styles.floatInner}>
+                <span className={styles.floatIconGold}><MedalIcon size={16} /></span>
+                Plan personnalisé
+              </span>
+            </m.span>
           </m.div>
 
           <m.div style={{ y: phoneY }} className={styles.phoneWrap}>
@@ -192,30 +201,19 @@ export default function Hero() {
                 </m.div>
               </m.div>
             </m.div>
-          </m.div>
-
-          <m.div className={styles.floatBadge1} style={{ y: badge1Y }}>
             <m.span
-              className={styles.floatInner}
-              initial={{ opacity: 0, scale: 0.8, x: 20 }}
-              animate={{ opacity: 1, scale: 1, x: 0 }}
-              transition={{ duration: 0.8, ease: EASE, delay: 1.6 }}
-            >
-              <span className={styles.floatIconGold}><MedalIcon size={16} /></span>
-              Plan personnalisé
-            </m.span>
-          </m.div>
-          <m.div className={styles.floatBadge2} style={{ y: badge2Y }}>
-            <m.span
-              className={styles.floatInner}
-              initial={{ opacity: 0, scale: 0.8, x: -20 }}
-              animate={{ opacity: 1, scale: 1, x: 0 }}
+              className={styles.floatBadge2}
+              initial={{ opacity: 0, scale: 0.8 }}
+              animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.8, ease: EASE, delay: 1.8 }}
             >
-              <span className={styles.floatIconGreen}><PinIcon size={16} /></span>
-              Météo intégrée
+              <span className={styles.floatInner}>
+                <span className={styles.floatIconGreen}><PinIcon size={16} /></span>
+                Météo intégrée
+              </span>
             </m.span>
           </m.div>
+
         </div>
       </div>
 

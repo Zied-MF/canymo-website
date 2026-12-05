@@ -6,7 +6,10 @@ import styles from './PageHero.module.css'
  * Pure CSS: no client JS, and the entrance animation is transform-only so it
  * never delays the Largest Contentful Paint.
  */
-export default function PageHero({ eyebrow, title, accent, subtitle, children, size = 'default' }) {
+export default function PageHero({ eyebrow, title, accent, h1, subtitle, children, size = 'default' }) {
+  // With `h1`: the slogan (title + accent) is a styled paragraph and `h1` is the
+  // descriptive SEO heading. Without it, the slogan itself is the H1.
+  const SloganTag = h1 ? 'p' : 'h1'
   return (
     <section className={`${styles.hero} ${size === 'compact' ? styles.compact : ''}`}>
       <div className={styles.mesh} aria-hidden="true">
@@ -15,7 +18,7 @@ export default function PageHero({ eyebrow, title, accent, subtitle, children, s
       </div>
       <div className={styles.container}>
         {eyebrow && <span className={`eyebrow ${styles.eyebrow}`}>{eyebrow}</span>}
-        <h1 className={`display rise ${styles.title}`}>
+        <SloganTag className={`display rise ${styles.title}`}>
           {title}
           {accent && (
             <>
@@ -23,7 +26,8 @@ export default function PageHero({ eyebrow, title, accent, subtitle, children, s
               <em className={styles.accent}>{accent}</em>
             </>
           )}
-        </h1>
+        </SloganTag>
+        {h1 && <h1 className={`rise ${styles.h1}`}>{h1}</h1>}
         {subtitle && <p className={`rise ${styles.subtitle}`}>{subtitle}</p>}
         {children && <div className={`rise ${styles.extra}`}>{children}</div>}
       </div>

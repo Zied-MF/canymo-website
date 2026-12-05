@@ -64,8 +64,9 @@ function RationVisual() {
 
 function BreedVisual() {
   return (
-    <div className={styles.breedBig}>
-      200<span>+</span>
+    <div className={styles.breedVisual}>
+      <div className={styles.breedBig}>Toutes</div>
+      <div className={styles.breedSub}>les races, y compris les croisés</div>
     </div>
   )
 }
@@ -106,7 +107,7 @@ function WeatherVisual() {
 const features = [
   {
     Icon: RunIcon,
-    title: 'Exercice personnalisé',
+    title: 'Des sorties adaptées à sa race et à son âge',
     desc: 'Chaque race a ses besoins propres. Un Border Collie ne se promène pas comme un Bouledogue. Canymo adapte tout automatiquement.',
     Visual: ActivityVisual,
     size: 'wide',
@@ -118,7 +119,7 @@ const features = [
   },
   {
     Icon: BowlIcon,
-    title: 'Nutrition adaptative',
+    title: 'Une ration de croquettes calculée pour lui',
     desc: 'Rations calculées au gramme près selon le poids actuel, le poids cible et le niveau d\'activité.',
     Visual: RationVisual,
     size: 'tall',
@@ -126,7 +127,7 @@ const features = [
   {
     Icon: DnaIcon,
     title: 'Adapté à chaque race',
-    desc: 'Prédispositions génétiques, pathologies fréquentes, rythmes naturels : notre base couvre plus de 200 races.',
+    desc: 'Prédispositions génétiques, pathologies fréquentes, rythmes naturels : Canymo prend en charge toutes les races, y compris les croisés.',
     Visual: BreedVisual,
     size: 'tall',
   },
@@ -155,8 +156,8 @@ export default function Features() {
             <SplitText
               inView
               lines={[
-                { text: 'Tout ce dont ton chien' },
-                { text: 'a vraiment besoin.', className: styles.accent },
+                { text: 'Ration, exercice, météo :' },
+                { text: 'tout est adapté à ton chien', className: styles.accent },
               ]}
             />
           </h2>

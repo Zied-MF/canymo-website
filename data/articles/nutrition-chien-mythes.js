@@ -3,6 +3,7 @@ const article = {
   category: 'Nutrition',
   title: '5 Mythes sur la Nutrition Canine à Oublier Définitivement',
   date: '26 février 2025',
+  updated: '2026-12-05',
   color: '#1C3D2A',
   excerpt:
     "Croquettes, viande crue, restes de table : découvrez 5 idées reçues sur l'alimentation du chien et ce que dit vraiment la science vétérinaire.",
@@ -90,14 +91,16 @@ const article = {
     <tr><th>Aliment</th><th>Substance toxique</th><th>Dose dangereuse</th><th>Symptômes</th></tr>
   </thead>
   <tbody>
-    <tr><td>Chocolat noir</td><td>Théobromine</td><td>20 g/kg de poids</td><td>Vomissements, convulsions, arrêt cardiaque</td></tr>
-    <tr><td>Raisin / raisins secs</td><td>Inconnue</td><td>10-30 g/kg</td><td>Insuffisance rénale aiguë</td></tr>
-    <tr><td>Oignon / ail</td><td>Thiosulfate</td><td>5-10 g/kg</td><td>Anémie hémolytique</td></tr>
+    <tr><td>Chocolat noir</td><td>Théobromine (et caféine)</td><td>Premiers signes dès ~20 mg/kg de théobromine, soit quelques grammes de chocolat noir par kilo (encore moins pour le chocolat pâtissier)</td><td>Vomissements, agitation, troubles cardiaques, convulsions</td></tr>
+    <tr><td>Raisin / raisins secs</td><td>Acide tartrique (suspecté)</td><td>Aucune dose sûre établie : toute ingestion justifie d'appeler le vétérinaire</td><td>Insuffisance rénale aiguë</td></tr>
+    <tr><td>Oignon / ail</td><td>Composés soufrés</td><td>Oignon : environ 15-30 g/kg ; l'ail est plus toxique ; les petites quantités répétées s'additionnent</td><td>Anémie</td></tr>
     <tr><td>Xylitol (édulcorant)</td><td>Xylitol</td><td>0,1 g/kg</td><td>Hypoglycémie, insuffisance hépatique</td></tr>
     <tr><td>Avocat</td><td>Persine</td><td>Variable</td><td>Vomissements, diarrhée</td></tr>
     <tr><td>Noix de macadamia</td><td>Inconnue</td><td>2 g/kg</td><td>Faiblesse, tremblements, hyperthermie</td></tr>
   </tbody>
 </table>
+
+<p>Pour la liste complète, les ordres de grandeur des doses et les bons réflexes en cas d'ingestion, voir notre guide des <a href="/blog/aliments-toxiques-chien-liste-complete">aliments toxiques pour le chien</a>.</p>
 
 <h3>Les risques des restes de table</h3>
 

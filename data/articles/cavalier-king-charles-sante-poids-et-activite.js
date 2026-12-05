@@ -3,6 +3,7 @@ const article = {
   category: 'Race',
   title: 'Cavalier King Charles : Guide Complet Santé, Poids et Activité',
   date: '5 mai 2026',
+  updated: '2026-12-05',
   color: '#7a5c1e',
   excerpt: 'Découvrez tout sur la santé du Cavalier King Charles : maladies courantes, poids idéal, besoins d\'exercice et conseils préventifs pour votre compagnon.',
   contentHtml: `
@@ -10,7 +11,7 @@ const article = {
     
     <p>Son espérance de vie se situe le plus souvent entre 9 et 14 ans, et la façon dont on gère son poids, son activité et son suivi vétérinaire pèse lourd dans la balance. La surveillance de son poids, l'adaptation de son activité physique et la prévention des maladies héréditaires constituent les piliers d'une santé optimale.</p>
     
-    <p>Ce guide passe en revue les points à connaître : des pathologies <a href="/blog/age-chien-sante">cardiaques</a> aux troubles neurologiques, en passant par la gestion du poids et les recommandations d'exercice. Vous découvrirez également les signes d'alerte à surveiller et les mesures préventives à adopter pour préserver le bien-être de votre compagnon tout au long de sa vie.</p>
+    <p>Ce guide passe en revue les points à connaître : des pathologies cardiaques aux troubles neurologiques, en passant par la <a href="/blog/poids-ideal-chien-race-tableau-complet">gestion du poids</a> et les recommandations d'exercice. Vous découvrirez également les signes d'alerte à surveiller et les mesures préventives à adopter pour préserver le bien-être de votre compagnon tout au long de sa vie.</p>
 
     <h2>Les principales maladies du Cavalier King Charles</h2>
     
@@ -38,7 +39,7 @@ const article = {
 
     <h2>Poids idéal et alimentation du Cavalier King Charles</h2>
     
-    <p>Garder un Cavalier à son poids idéal est l'un des leviers les plus efficaces pour sa santé. Un <a href="/blog/labrador-exercice-alimentation-gestion-poids">surpoids</a> aggrave considérablement les problèmes cardiaques déjà présents chez cette race.</p>
+    <p>Garder un Cavalier à son poids idéal est l'un des leviers les plus efficaces pour sa santé. Un <a href="/blog/surpoids-chien-dangers">surpoids</a> aggrave considérablement les problèmes cardiaques déjà présents chez cette race.</p>
     
     <h3>Standards de poids selon l'âge</h3>
     

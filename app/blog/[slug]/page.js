@@ -23,13 +23,15 @@ export async function generateMetadata({ params }) {
   if (!article) return {}
   const image = getArticleImage(slug)
   return {
-    title: `${article.title} — Canymo Blog`,
+    title: article.title,
     description: article.excerpt,
     alternates: {
       canonical: `https://www.canymo.com/blog/${slug}`,
     },
     openGraph: {
       type: 'article',
+      publishedTime: toISODate(article.date),
+      ...(article.updated && { modifiedTime: article.updated }),
       title: article.title,
       description: article.excerpt,
       url: `https://www.canymo.com/blog/${slug}`,
@@ -78,7 +80,7 @@ function extractHeadingsFromContent(content) {
 
 // Extracts FAQ { question, answer } pairs from the "Questions fréquentes" section
 function extractFaqFromHtml(html) {
-  const faqMatch = html.match(/<h2[^>]*>Questions fréquentes<\/h2>([\s\S]*?)(?:<h2|$)/)
+  const faqMatch = html.match(/<h2[^>]*>Questions fréquentes<\/h2>([\s\S]*?)(?:<h2|$)/i)
   if (!faqMatch) return []
   const section = faqMatch[1]
   return [...section.matchAll(/<h3>([\s\S]*?)<\/h3>[\s\S]*?<p>([\s\S]*?)<\/p>/g)].map(
@@ -101,6 +103,13 @@ function toISODate(frenchDate) {
     return `${parts[2]}-${months[parts[1]] || '01'}-${parts[0].padStart(2, '0')}`
   }
   return frenchDate
+}
+
+// "2026-12-05" -> "5 décembre 2026"
+function formatFrenchDate(iso) {
+  const months = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre']
+  const [y, m, d] = iso.split('-').map(Number)
+  return `${d} ${months[m - 1]} ${y}`
 }
 
 function renderContent(raw) {
@@ -149,6 +158,8 @@ export default async function ArticlePage({ params }) {
   }
 
   const isoDate = toISODate(article.date)
+  const isoModified = article.updated || isoDate
+  const updatedLabel = article.updated ? formatFrenchDate(article.updated) : null
   const image = getArticleImage(article.slug)
   const plainText = (article.contentHtml || article.content || '').replace(/<[^>]+>/g, ' ')
   const readingTime = Math.max(1, Math.round(plainText.split(/\s+/).filter(Boolean).length / 220))
@@ -161,8 +172,12 @@ export default async function ArticlePage({ params }) {
     author: { '@type': 'Organization', name: 'Canymo' },
     publisher: { '@type': 'Organization', name: 'Canymo', url: 'https://www.canymo.com' },
     datePublished: isoDate,
-    dateModified: isoDate,
+    dateModified: isoModified,
     url: `https://www.canymo.com/blog/${article.slug}`,
+    mainEntityOfPage: {
+      '@type': 'WebPage',
+      '@id': `https://www.canymo.com/blog/${article.slug}`,
+    },
     ...(image && { image: `https://www.canymo.com${image.src}` }),
   }
 
@@ -196,6 +211,7 @@ export default async function ArticlePage({ params }) {
         image={image}
         category={article.category}
         readingTime={readingTime}
+        updated={updatedLabel}
       />
 
       {/* Article Body */}

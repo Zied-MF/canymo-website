@@ -42,7 +42,7 @@ export default function CTAFinal() {
             </span>
           </div>
 
-          <h2 className={styles.title}>
+          <p className={styles.title}>
             <SplitText
               inView
               lines={[
@@ -50,7 +50,7 @@ export default function CTAFinal() {
                 { text: 'à ton compagnon ?', className: styles.accent },
               ]}
             />
-          </h2>
+          </p>
           <Reveal as="p" className={styles.subtitle} delay={0.3}>
             Essaie Canymo gratuitement. Ton chien te remerciera.
           </Reveal>

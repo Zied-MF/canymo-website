@@ -3,6 +3,7 @@ const article = {
   category: 'Comportement',
   title: 'Chien qui S\'ennuie : 7 Signes et Comment y Remédier',
   date: '17 mai 2026',
+  updated: '2026-12-05',
   color: '#7a5c1e',
   excerpt: 'Découvrez les 7 signes qui montrent qu\'un chien s\'ennuie et nos solutions expertes pour stimuler votre compagnon et améliorer son bien-être.',
   contentHtml: `

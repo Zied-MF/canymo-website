@@ -27,9 +27,22 @@ function Counter({ value, decimals = 0 }) {
 }
 
 const stats = [
-  { value: 59, suffix: '%', label: 'des chiens en France sont en surpoids' },
-  { value: 200, suffix: '+', label: 'races canines reconnues et supportées' },
-  { value: 2.5, decimals: 1, suffix: ' ans', label: 'de vie gagnés grâce à un suivi adapté' },
+  {
+    value: 59,
+    suffix: '%',
+    label: 'des chiens examinés par un vétérinaire aux États-Unis sont en surpoids (APOP, 2022)',
+  },
+  {
+    text: 'Toutes',
+    suffix: '',
+    label: 'les races sont prises en charge, y compris les croisés',
+  },
+  {
+    value: 2.5,
+    decimals: 1,
+    suffix: ' ans',
+    label: "d'espérance de vie en moins, au maximum, pour un chien en surpoids (Univ. de Liverpool, 2019)",
+  },
 ]
 
 export default function Stats() {
@@ -46,8 +59,8 @@ export default function Stats() {
             transition={{ duration: 0.9, ease: EASE, delay: i * 0.12 }}
           >
             <div className={styles.number}>
-              <Counter value={s.value} decimals={s.decimals} />
-              <span className={styles.suffix}>{s.suffix}</span>
+              {s.text ? <span className={styles.suffix}>{s.text}</span> : <Counter value={s.value} decimals={s.decimals} />}
+              {s.suffix && <span className={styles.suffix}>{s.suffix}</span>}
             </div>
             <m.div
               className={styles.rule}
@@ -60,6 +73,16 @@ export default function Stats() {
           </m.div>
         ))}
       </div>
+      <p className={styles.sources}>
+        Sources :{' '}
+        <a href="https://petobesityprevention.org/2022-state-of-pet-obesity-report-summary" target="_blank" rel="noopener noreferrer">
+          Association for Pet Obesity Prevention (2022)
+        </a>
+        {' · '}
+        <a href="https://news.liverpool.ac.uk/2019/01/03/research-reveals-overweight-dogs-may-live-shorter-lives/" target="_blank" rel="noopener noreferrer">
+          Université de Liverpool (2019)
+        </a>
+      </p>
     </section>
   )
 }

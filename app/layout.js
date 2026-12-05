@@ -2,6 +2,7 @@ import { Fraunces, DM_Sans } from 'next/font/google'
 import './globals.css'
 import Header from '@/components/Header/Header'
 import Footer from '@/components/Footer/Footer'
+import Script from 'next/script'
 import StructuredData from '@/components/StructuredData/StructuredData'
 
 const fraunces = Fraunces({
@@ -20,49 +21,29 @@ const dmSans = DM_Sans({
 })
 
 export const metadata = {
-  title: 'Programme nutrition et exercices personnalisés pour chien - Canymo',
+  metadataBase: new URL('https://www.canymo.com'),
+  title: { default: 'Canymo', template: '%s | Canymo' },
   description:
     "L'app de santé et bien-être pour chiens. Plans personnalisés, nutrition adaptée, suivi intelligent.",
   robots: { index: true, follow: true },
-  alternates: {
-    canonical: 'https://www.canymo.com',
+  // No canonical here: each page declares its own (otherwise the 404 would inherit the homepage's).
+  openGraph: {
+    type: 'website',
+    locale: 'fr_FR',
+    siteName: 'Canymo',
+    images: [
+      {
+        url: '/images/og-default.jpg',
+        width: 1200,
+        height: 630,
+        alt: "Canymo, l'app qui aide ton chien à retrouver son poids idéal",
+      },
+    ],
   },
+  twitter: { card: 'summary_large_image' },
   verification: {
     google: 'eDZhYjmJSCKCuBtALP-71mheUVy4csfPJfMm0yvbJNg',
   },
-}
-
-const softwareAppSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'SoftwareApplication',
-  name: 'Canymo',
-  applicationCategory: 'HealthApplication',
-  operatingSystem: 'iOS, Android',
-  url: 'https://www.canymo.com',
-  description: "L'app de santé et bien-être pour chiens. Plans personnalisés, nutrition adaptée, suivi intelligent.",
-  offers: [
-    {
-      '@type': 'Offer',
-      name: 'Free',
-      price: '0',
-      priceCurrency: 'EUR',
-      description: 'Pour découvrir Canymo et commencer à suivre ton chien.',
-    },
-    {
-      '@type': 'Offer',
-      name: 'Pro',
-      price: '5.99',
-      priceCurrency: 'EUR',
-      description: 'Pour les maîtres engagés qui veulent le meilleur pour leur chien.',
-    },
-    {
-      '@type': 'Offer',
-      name: 'Pro Annuel',
-      price: '49',
-      priceCurrency: 'EUR',
-      description: "Tout le Pro, avec 32% d'économies.",
-    },
-  ],
 }
 
 const organizationSchema = {
@@ -79,15 +60,29 @@ const organizationSchema = {
   },
 }
 
+// Plausible analytics (privacy-friendly, no cookie banner needed).
+// The outbound-links script automatically tracks clicks to app.canymo.com
+// as "Outbound Link: Click" events (use them as conversions in Plausible).
+// TODO(Zied): create the Plausible site, then set NEXT_PUBLIC_PLAUSIBLE_DOMAIN
+// (e.g. "canymo.com") in Vercel. Nothing is loaded until it is set.
+const PLAUSIBLE_DOMAIN = process.env.NEXT_PUBLIC_PLAUSIBLE_DOMAIN
+
 export default function RootLayout({ children }) {
   return (
     <html lang="fr" className={`${fraunces.variable} ${dmSans.variable}`}>
       <body>
         <StructuredData data={organizationSchema} />
-        <StructuredData data={softwareAppSchema} />
         <Header />
         <main>{children}</main>
         <Footer />
+        {PLAUSIBLE_DOMAIN && (
+          <Script
+            defer
+            data-domain={PLAUSIBLE_DOMAIN}
+            src="https://plausible.io/js/script.outbound-links.js"
+            strategy="afterInteractive"
+          />
+        )}
       </body>
     </html>
   )

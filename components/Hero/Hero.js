@@ -62,7 +62,8 @@ export default function Hero() {
             Early Access — Rejoins les premiers
           </m.div>
 
-          <h1 className={styles.title}>
+          {/* Brand slogan: same look as before, but a paragraph (not the H1) */}
+          <p className={styles.title}>
             <SplitText
               delay={0.15}
               lines={[
@@ -70,11 +71,14 @@ export default function Hero() {
                 { text: "d'être au top.", className: styles.accent },
               ]}
             />
-          </h1>
+          </p>
+
+          <h1 className={styles.h1}>L'app qui aide ton chien à retrouver son poids idéal</h1>
 
           <m.p className={styles.subtitle} {...fadeUp(0.55)}>
-            Canymo crée un programme santé sur-mesure pour ton chien —
-            nutrition, exercice, suivi intelligent. Parce que chaque chien est unique.
+            Ton chien a pris quelques kilos ? Canymo calcule sa ration de croquettes au gramme près,
+            lui propose des sorties adaptées à sa race, à son âge et à la météo, et suit sa perte de
+            poids semaine après semaine. En complément du suivi de ton vétérinaire.
           </m.p>
 
           <m.div className={styles.buttons} {...fadeUp(0.7)}>

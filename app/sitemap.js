@@ -1,6 +1,17 @@
 import { articles } from '@/data/articles/index'
+import { getArticleImage } from '@/data/articleImages'
 
 const baseUrl = 'https://www.canymo.com'
+
+// Real last-modified dates (update when a page's content actually changes).
+const STATIC_LAST_MODIFIED = {
+  '/': '2026-12-05',
+  '/comment-ca-marche': '2026-12-05',
+  '/tarifs': '2026-12-05',
+  '/blog': '2026-12-05',
+  '/faq': '2026-12-05',
+  '/contact': '2026-12-05',
+}
 
 const months = {
   janvier: '01', février: '02', mars: '03', avril: '04',
@@ -14,24 +25,36 @@ function parseArticleDate(frenchDate) {
     const d = new Date(`${parts[2]}-${months[parts[1]] || '01'}-${parts[0].padStart(2, '0')}`)
     if (!isNaN(d.getTime())) return d
   }
-  return new Date()
+  return null
 }
 
 export default function sitemap() {
   const staticPages = [
-    { url: baseUrl,                              lastModified: new Date(), changeFrequency: 'weekly',  priority: 1   },
-    { url: `${baseUrl}/comment-ca-marche`,       lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${baseUrl}/tarifs`,                  lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${baseUrl}/blog`,                    lastModified: new Date(), changeFrequency: 'daily',   priority: 0.9 },
-    { url: `${baseUrl}/faq`,                     lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
-  ]
-
-  const blogPages = articles.map((article) => ({
-    url: `${baseUrl}/blog/${article.slug}`,
-    lastModified: parseArticleDate(article.date),
-    changeFrequency: 'monthly',
-    priority: 0.6,
+    { path: '/', changeFrequency: 'weekly', priority: 1 },
+    { path: '/comment-ca-marche', changeFrequency: 'monthly', priority: 0.8 },
+    { path: '/tarifs', changeFrequency: 'monthly', priority: 0.8 },
+    { path: '/blog', changeFrequency: 'weekly', priority: 0.9 },
+    { path: '/faq', changeFrequency: 'monthly', priority: 0.7 },
+    { path: '/contact', changeFrequency: 'yearly', priority: 0.3 },
+  ].map(({ path, ...rest }) => ({
+    url: path === '/' ? baseUrl : `${baseUrl}${path}`,
+    lastModified: new Date(STATIC_LAST_MODIFIED[path]),
+    ...rest,
   }))
+
+  const blogPages = articles.map((article) => {
+    const image = getArticleImage(article.slug)
+    const lastModified = article.updated
+      ? new Date(article.updated)
+      : parseArticleDate(article.date)
+    return {
+      url: `${baseUrl}/blog/${article.slug}`,
+      ...(lastModified && { lastModified }),
+      changeFrequency: 'monthly',
+      priority: 0.6,
+      ...(image && { images: [`${baseUrl}${image.src}`] }),
+    }
+  })
 
   return [...staticPages, ...blogPages]
 }

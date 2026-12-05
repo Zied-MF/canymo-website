@@ -16,7 +16,7 @@ const faqs = [
   },
   {
     q: 'Comment Canymo personnalise-t-il le plan ?',
-    a: 'Notre moteur analyse la race, l\'âge, le poids, le niveau d\'activité, les éventuelles pathologies et l\'objectif (maintien, perte de poids, etc.). Il croise ces données avec notre base de 200+ races pour générer un programme adapté. Le plan s\'ajuste automatiquement selon les résultats hebdomadaires.',
+    a: 'Notre moteur analyse la race, l\'âge, le poids, le niveau d\'activité, les éventuelles pathologies et l\'objectif (maintien, perte de poids, etc.). Il tient compte des besoins propres à la race (toutes les races sont prises en charge, y compris les croisés) pour générer un programme adapté. Le plan s\'ajuste automatiquement selon les résultats hebdomadaires.',
   },
   {
     q: 'Combien de chiens puis-je enregistrer ?',
@@ -24,7 +24,7 @@ const faqs = [
   },
   {
     q: 'Puis-je annuler mon abonnement à tout moment ?',
-    a: 'Absolument. Pas de période d\'engagement minimale. Tu annules depuis l\'app ou l\'App Store / Google Play, et l\'abonnement s\'arrête à la fin de la période en cours. On ne te fait pas la misère.',
+    a: 'Absolument. Pas de période d\'engagement minimale. Tu annules en quelques clics depuis ton compte dans l\'app, et l\'abonnement s\'arrête à la fin de la période en cours. On ne te fait pas la misère.',
   },
   {
     q: 'Les données de mon chien sont-elles sécurisées ?',
@@ -35,13 +35,13 @@ const faqs = [
     a: 'Tu peux mettre le plan en pause depuis l\'app. Canymo te propose également un mode "récupération" avec des recommandations allégées pour les périodes de convalescence. Et bien sûr, consulte ton véto.',
   },
   {
-    q: 'L\'app fonctionne sur Android et iOS ?',
-    a: 'Oui, Canymo est disponible sur l\'App Store (iOS 14+) et le Google Play Store (Android 8+). Les deux versions sont identiques en termes de fonctionnalités.',
+    q: 'L\'app fonctionne-t-elle sur Android et iPhone ?',
+    a: 'Oui. Canymo est une app web : elle fonctionne dans le navigateur de n\'importe quel téléphone, Android ou iPhone, et sur ordinateur, sur app.canymo.com. Tu peux l\'installer sur l\'écran d\'accueil de ton téléphone pour l\'ouvrir comme une application, sans passer par un store.',
   },
 ]
 
 export const metadata = {
-  title: 'FAQ — Canymo',
+  title: "FAQ : l'app Canymo et la perte de poids du chien",
   description: 'Toutes les réponses à vos questions sur Canymo, l\'app de santé et bien-être pour chiens.',
   alternates: {
     canonical: 'https://www.canymo.com/faq',
@@ -71,6 +71,7 @@ export default function FAQPage() {
           eyebrow="FAQ"
           title="Toutes tes questions."
           accent="Des réponses claires."
+          h1="Questions fréquentes sur l'app Canymo et le poids de ton chien"
           subtitle="Tu n'as pas trouvé la réponse que tu cherches ? Écris-nous, on répond vite."
         />
       </div>

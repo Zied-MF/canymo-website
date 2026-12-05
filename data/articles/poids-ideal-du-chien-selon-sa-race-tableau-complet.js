@@ -3,6 +3,7 @@ const article = {
   category: 'Santé',
   title: 'Poids Idéal du Chien Selon sa Race : Tableau Complet 2026',
   date: '29 avril 2026',
+  updated: '2026-12-05',
   color: '#7a5c1e',
   excerpt: 'Découvrez le poids idéal pour votre chien selon sa race avec notre tableau complet. Guide expert pour maintenir votre compagnon en parfaite santé.',
   contentHtml: `
@@ -127,7 +128,7 @@ const article = {
     <p>Certaines races sont plus exposées que d'autres et méritent une surveillance plus rapprochée.</p>
 
     <ul>
-      <li><strong>Prédisposition au surpoids :</strong> Labrador, Golden Retriever, Beagle, Cocker</li>
+      <li><strong>Prédisposition au surpoids :</strong> <a href="/blog/labrador-exercice-alimentation-gestion-poids">Labrador</a>, <a href="/blog/golden-retriever-programme-exercice-ideal">Golden Retriever</a>, <a href="/blog/beagle-surpoids-pourquoi-cette-race-grossit-facilement">Beagle</a>, Cocker</li>
       <li><strong>Tendance à la maigreur :</strong> Lévriers, Whippet, Podenco</li>
       <li><strong>Variations saisonnières :</strong> Races nordiques (Husky, Malamute)</li>
     </ul>
@@ -157,7 +158,7 @@ const article = {
 
     <h3>Mon chien dépasse le poids standard de sa race, est-ce grave ?</h3>
 
-    <p>Un dépassement de 10-15% du poids standard peut indiquer un surpoids nécessitant une intervention. Au-delà de 20%, l'obésité augmente significativement les risques de diabète, arthrose et maladies cardiaques. Consultez rapidement votre vétérinaire pour établir un plan de perte de poids adapté, incluant ajustement alimentaire et exercice progressif.</p>
+    <p>Un dépassement de 10-15% du poids standard peut indiquer un surpoids nécessitant une intervention. Au-delà de 20%, l'obésité augmente significativement les risques de diabète, arthrose et maladies cardiaques. Consultez rapidement votre vétérinaire pour établir un <a href="/blog/faire-maigrir-son-chien-programme-8-semaines">plan de perte de poids</a> adapté, incluant ajustement alimentaire et exercice progressif.</p>
 
     <h3>Les standards de poids sont-ils identiques pour tous les chiens d'une même race ?</h3>
 

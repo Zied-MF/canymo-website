@@ -7,7 +7,7 @@ import PageHero from '@/components/PageHero/PageHero'
 import styles from './page.module.css'
 
 export const metadata = {
-  title: 'Blog — Canymo',
+  title: 'Blog santé du chien : poids, nutrition, exercice',
   description: 'Conseils santé, nutrition et bien-être pour ton chien. Écrits par des passionnés.',
   alternates: {
     canonical: 'https://www.canymo.com/blog',
@@ -42,6 +42,7 @@ export default function Blog() {
         eyebrow="Le blog Canymo"
         title="Tout ce que tu dois savoir"
         accent="pour ton chien."
+        h1="Blog santé du chien : poids, nutrition et exercice"
         subtitle="Des articles honnêtes et accessibles sur la santé, la nutrition et le bien-être canin. Sans jargon, sans bullshit."
       />
 

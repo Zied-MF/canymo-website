@@ -3,8 +3,9 @@ const article = {
   category: 'Exercice',
   title: 'Canicross Débutant : Comment Commencer à Courir avec son Chien',
   date: '21 avril 2026',
+  updated: '2026-12-05',
   color: '#7a5c1e',
-  excerpt: 'Découvrez comment débuter le canicross avec votre chien : équipement, techniques de base, préparation physique et conseils d\'experts pour une pratique sécurisée.',
+  excerpt: 'Débuter le canicross avec votre chien : équipement, commandes de base, préparation progressive et conseils pour une pratique en toute sécurité.',
   contentHtml: `
     <p>Vous aimez courir et votre chien déborde d'énergie ? Le canicross, qui consiste à courir relié à son chien par un harnais et une ligne de trait, attire de plus en plus de coureurs. Ce guide du <strong>canicross pour débutant</strong> vous explique comment vous lancer en toute sécurité.</p>
 

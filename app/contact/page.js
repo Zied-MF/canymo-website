@@ -2,7 +2,7 @@ import styles from '../cgu/page.module.css'
 import Breadcrumb from '@/components/Breadcrumb/Breadcrumb'
 
 export const metadata = {
-  title: 'Contact | Canymo',
+  title: 'Contact',
   description: "Contactez l'équipe Canymo pour toute question sur l'application",
   alternates: {
     canonical: 'https://www.canymo.com/contact',

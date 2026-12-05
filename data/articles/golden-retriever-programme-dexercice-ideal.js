@@ -2,6 +2,7 @@ const article = {
   slug: 'golden-retriever-programme-exercice-ideal',
   title: 'Golden Retriever Exercice : Programme Complet pour une Santé Optimale',
   date: '23 mai 2026',
+  updated: '2026-12-05',
   category: 'Exercice',
   color: '#7a5c1e',
   excerpt: 'Découvrez le programme d\'exercice idéal pour votre Golden Retriever selon son âge et ses besoins spécifiques pour maintenir sa forme physique et mentale.',

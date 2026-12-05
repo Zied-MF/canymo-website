@@ -2,7 +2,7 @@ import styles from './page.module.css'
 import Breadcrumb from '@/components/Breadcrumb/Breadcrumb'
 
 export const metadata = {
-  title: "Conditions Générales d'Utilisation | Canymo",
+  title: "Conditions générales d'utilisation",
   description: "Conditions générales d'utilisation de l'application Canymo - coaching bien-être pour chiens",
   alternates: {
     canonical: 'https://www.canymo.com/cgu',
@@ -49,6 +49,7 @@ export default function CGUPage() {
         <h3 className={styles.h3}>5.1 Tarification</h3>
         <p className={styles.p}>L'abonnement Pro est facturé mensuellement au tarif de 5,99€ TTC. Les prix peuvent être modifiés avec un préavis de 30 jours.</p>
         <h3 className={styles.h3}>5.2 Renouvellement</h3>
+        {/* TODO(Zied): Canymo n'est pas sur les stores. Vérifier la mention « App Store, Google Play » ci-dessous (document juridique, non modifié automatiquement). */}
         <p className={styles.p}>L'abonnement se renouvelle automatiquement chaque mois. Vous pouvez annuler à tout moment depuis les paramètres de votre compte ou la plateforme de paiement (App Store, Google Play ou Stripe).</p>
         <h3 className={styles.h3}>5.3 Remboursement</h3>
         <p className={styles.p}>Conformément à l'article L221-28 du Code de la consommation, vous disposez d'un droit de rétractation de 14 jours à compter de la souscription, sauf si vous avez commencé à utiliser le service.</p>

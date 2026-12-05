@@ -3,6 +3,7 @@ const article = {
   category: 'Nutrition',
   title: 'Aliments Toxiques pour Chien : Liste Complète à Connaître Absolument',
   date: '3 mai 2026',
+  updated: '2026-12-05',
   color: '#7a5c1e',
   excerpt: 'Découvrez la liste complète des aliments toxiques pour chien. Guide expert pour protéger votre compagnon des intoxications alimentaires dangereuses.',
   contentHtml: `

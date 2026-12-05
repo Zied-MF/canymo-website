@@ -3,6 +3,7 @@ const article = {
   category: 'Race',
   title: 'Labrador : Guide Complet Exercice, Alimentation et Gestion du Poids',
   date: '1 mai 2026',
+  updated: '2026-12-05',
   color: '#7a5c1e',
   excerpt: 'Découvrez comment maintenir votre Labrador en forme avec un programme d\'exercice adapté, une alimentation équilibrée et une gestion optimale du poids.',
   contentHtml: `
@@ -125,7 +126,7 @@ const article = {
 
     <h3>Exercice mental et enrichissement</h3>
 
-    <p>Les jouets distributeurs de nourriture ralentissent la prise alimentaire et occupent le chien : sa ration dure plus longtemps et il est moins frustré.</p>
+    <p>Les jouets distributeurs de nourriture <a href="/blog/chien-qui-mange-trop-vite-dangers-et-solutions">ralentissent la prise alimentaire</a> et occupent le chien : sa ration dure plus longtemps et il est moins frustré.</p>
 
     <p>Les exercices de recherche et de pistage font travailler son flair et le fatiguent sans aucune calorie supplémentaire si vous utilisez une partie de sa ration comme récompense.</p>
 

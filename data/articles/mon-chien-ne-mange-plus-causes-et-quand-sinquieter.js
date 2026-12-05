@@ -3,6 +3,7 @@ const article = {
   category: 'Santé',
   title: 'Mon Chien Ne Mange Plus : Causes et Quand S\'inquiéter',
   date: '12 avril 2026',
+  updated: '2026-12-05',
   color: '#7a5c1e',
   excerpt: 'Découvrez pourquoi votre chien ne mange plus, les causes possibles et les signaux d\'alarme qui nécessitent une consultation vétérinaire urgente.',
   contentHtml: `

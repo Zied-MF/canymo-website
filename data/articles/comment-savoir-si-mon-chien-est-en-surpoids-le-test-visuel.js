@@ -3,8 +3,9 @@ const article = {
   category: 'Santé',
   title: 'Comment Savoir si Mon Chien est en Surpoids : Le Test Visuel',
   date: '7 mai 2026',
+  updated: '2026-12-05',
   color: '#7a5c1e',
-  excerpt: 'Découvrez comment détecter le surpoids chez votre chien grâce au test visuel et tactile. Méthodes simples, signes à surveiller et conseils d\'experts vétérinaires.',
+  excerpt: 'Comment savoir si votre chien est en surpoids ? Le test visuel et tactile en 2 minutes, les signes à surveiller et quand consulter le vétérinaire.',
   contentHtml: `
     <p>Le surpoids est devenu le problème de santé le plus courant chez le chien : aux États-Unis, <strong>59 % des chiens</strong> examinés par un vétérinaire en 2022 étaient en surpoids ou obèses (Association for Pet Obesity Prevention). Les conséquences sont réelles : une étude de l'Université de Liverpool (2019) a montré que les chiens en surpoids vivaient jusqu'à 2 ans et demi de moins, avec plus de risques d'arthrose et de diabète.</p>
 
@@ -75,7 +76,7 @@ const article = {
 
     <p><strong>Si vous constatez 1 ou 2 de ces signes, votre chien est probablement en léger surpoids.</strong> Revoyez sa ration et ses friandises, et surveillez son poids de près.</p>
 
-    <p>Avec 3 ou 4 signes, le surpoids est net. Prenez rendez-vous chez votre vétérinaire pour établir un programme de perte de poids et écarter une cause médicale.</p>
+    <p>Avec 3 ou 4 signes, le surpoids est net. Prenez rendez-vous chez votre vétérinaire pour établir un <a href="/blog/faire-maigrir-son-chien-programme-8-semaines">programme de perte de poids</a> et écarter une cause médicale.</p>
 
     <p>Au-delà, votre chien est probablement obèse. Ce n'est pas une urgence au sens strict, mais une prise en charge vétérinaire s'impose sans tarder, car l'obésité augmente nettement les risques de maladies et réduit l'espérance de vie.</p>
 
@@ -126,7 +127,7 @@ const article = {
 
     <p>Savoir <strong>si votre chien est en surpoids</strong> ne demande ni balance ni matériel : l'observation de profil, la palpation des côtes et la vue du dessus suffisent à repérer un embonpoint.</p>
 
-    <p>Cette surveillance mensuelle, couplée à une pesée régulière, vous permet d'agir précocement avant l'installation d'une obésité aux conséquences dramatiques. La prévention reste la meilleure des médecines : un chien maintenu à son poids idéal peut vivre plusieurs années de plus.</p>
+    <p>Cette surveillance mensuelle, couplée à une pesée régulière, vous permet d'agir précocement avant l'installation d'une obésité aux conséquences dramatiques. La prévention reste la meilleure des médecines : un chien maintenu à son <a href="/blog/poids-ideal-chien-race-tableau-complet">poids idéal</a> peut vivre plusieurs années de plus.</p>
 
     <p>Face à un <strong>chien en surpoids</strong>, la consultation vétérinaire demeure incontournable pour établir un plan de perte de poids sécurisé et écarter toute cause médicale sous-jacente. </p>
   `

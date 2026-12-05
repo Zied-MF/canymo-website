@@ -190,3 +190,30 @@
     font-size: 1rem;
   }
 }
+
+/* Mobile: photo as a capped band on top, text below on green.
+   Smaller LCP area, and long titles never overflow the photo. */
+@media (max-width: 640px) {
+  .withImage {
+    display: block;
+    min-height: 0;
+    padding: 0;
+  }
+
+  .media {
+    position: relative;
+    inset: auto;
+    z-index: 0;
+    height: 45vh;
+    max-height: 340px;
+  }
+
+  .media::after {
+    background: linear-gradient(0deg, rgba(28, 61, 42, 1) 0%, rgba(28, 61, 42, 0) 45%);
+  }
+
+  .withImage .heroContainer {
+    padding: 4px 24px 40px;
+    margin-top: -56px;
+  }
+}

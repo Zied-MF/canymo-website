@@ -3,8 +3,9 @@ const article = {
   category: 'Santé',
   title: 'Arthrose du Chien : Symptômes et Exercices Adaptés pour Soulager la Douleur',
   date: '14 avril 2026',
+  updated: '2026-12-05',
   color: '#7a5c1e',
-  excerpt: 'L\'arthrose touche 65% des chiens seniors. Découvrez les symptômes à surveiller et les exercices thérapeutiques pour améliorer le confort de votre compagnon.',
+  excerpt: 'Symptômes de l\'arthrose du chien à surveiller et exercices adaptés pour soulager la douleur et améliorer le confort de votre compagnon au quotidien.',
   contentHtml: `
     <p>L'arthrose du chien représente l'une des affections articulaires les plus communes chez nos compagnons à quatre pattes. On estime souvent qu'environ un chien adulte sur cinq est concerné, et la proportion augmente nettement avec l'âge. Contrairement aux idées reçues, l'arthrose canine ne concerne pas uniquement les <a href="/blog/chien-senior-adapter-exercice-alimentation-apres-7-ans">chiens seniors</a> : elle peut également affecter les jeunes animaux suite à des traumatismes ou des prédispositions génétiques.</p>
 

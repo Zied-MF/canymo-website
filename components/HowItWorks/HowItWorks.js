@@ -11,21 +11,21 @@ const steps = [
   {
     Icon: PawIcon,
     number: '01',
-    title: 'Entre le profil de ton chien',
-    desc: 'Race, âge, poids, niveau d\'activité, allergies... En 2 minutes, Canymo connaît ton chien mieux que ton véto.',
+    title: 'Crée le profil de ton chien (race, âge, poids)',
+    desc: 'Race, âge, poids, niveau d\'activité, allergies... En 2 minutes, Canymo a tout ce qu\'il faut pour calculer son programme.',
     tags: ['Race', 'Âge', 'Poids', 'Activité'],
   },
   {
     Icon: SparkleIcon,
     number: '02',
-    title: 'Canymo génère un plan sur-mesure',
-    desc: 'Notre moteur analyse plus de 200 paramètres pour créer un programme nutrition + exercice 100% adapté à ton chien.',
+    title: 'Reçois sa ration et son programme d\'exercice',
+    desc: 'Canymo combine la race, l\'âge, le poids, l\'activité et la stérilisation de ton chien pour calculer sa ration et son programme d\'exercice.',
     tags: ['Nutrition', 'Exercice', 'Hydratation'],
   },
   {
     Icon: ChartIcon,
     number: '03',
-    title: 'Tu suis la progression',
+    title: 'Suis son poids semaine après semaine',
     desc: 'Coche les activités du jour, pèse les repas, vois les progrès semaine après semaine. C\'est simple et même amusant.',
     tags: ['Suivi quotidien', 'Progrès hebdo'],
   },
@@ -46,8 +46,8 @@ export default function HowItWorks() {
               <SplitText
                 inView
                 lines={[
-                  { text: 'Simple comme bonjour.' },
-                  { text: 'Efficace pour de vrai.', className: styles.accent },
+                  { text: 'Comment fonctionne' },
+                  { text: "l'app Canymo", className: styles.accent },
                 ]}
               />
             </h2>

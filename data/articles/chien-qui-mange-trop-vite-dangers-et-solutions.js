@@ -3,8 +3,9 @@ const article = {
   category: 'Santé',
   title: 'Chien qui Mange Trop Vite : Dangers et Solutions Efficaces',
   date: '9 mai 2026',
+  updated: '2026-12-05',
   color: '#7a5c1e',
-  excerpt: 'Découvrez pourquoi votre chien mange trop vite et comment l\'aider. Dangers pour sa santé, solutions pratiques et conseils d\'experts pour ralentir son alimentation.',
+  excerpt: 'Votre chien mange trop vite ? Les dangers pour sa santé (vomissements, torsion d\'estomac) et les solutions concrètes pour ralentir ses repas.',
   contentHtml: `
     <p>Votre <strong>chien mange trop vite</strong> et vous vous inquiétez pour sa santé ? Ce comportement très courant peut sembler anodin, mais il n'est pas sans risque : vomissements, fausses routes et, chez les grands chiens, risque accru de dilatation-torsion de l'estomac.</p>
     

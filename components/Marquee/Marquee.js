@@ -22,7 +22,7 @@ export default function Marquee() {
 
   return (
     <section className={styles.section} aria-label="Races supportées">
-      <p className={styles.caption}>Un programme adapté à plus de 200 races</p>
+      <p className={styles.caption}>Un programme adapté à toutes les races, y compris les croisés</p>
       <div className={styles.viewport}>
         {row(false)}
         {row(true)}

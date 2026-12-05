@@ -3,8 +3,9 @@ const article = {
   category: 'Santé',
   title: 'Chien Senior : Adapter l\'Exercice et l\'Alimentation Après 7 Ans',
   date: '15 mai 2026',
+  updated: '2026-12-05',
   color: '#7a5c1e',
-  excerpt: 'Découvrez comment adapter l\'exercice et l\'alimentation de votre chien senior après 7 ans. Conseils d\'experts pour maintenir sa santé et son bien-être optimal.',
+  excerpt: 'Après 7 ans, comment adapter l\'exercice et l\'alimentation de votre chien senior pour préserver sa mobilité, son poids et son bien-être.',
   contentHtml: `
     <p>Votre fidèle compagnon a franchi le cap des 7 ans et entre officiellement dans la catégorie des chiens seniors. Ce passage ne se voit pas forcément au quotidien, mais son corps change : il récupère moins vite, ses articulations fatiguent et il brûle moins de calories. Beaucoup de propriétaires continuent pourtant à le nourrir et à le promener exactement comme avant.</p>
 

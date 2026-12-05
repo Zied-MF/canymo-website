@@ -7,7 +7,7 @@ import styles from './page.module.css'
 const STEP_ICONS = { '01': PawIcon, '02': SparkleIcon, '03': ChartIcon }
 
 export const metadata = {
-  title: 'Comment ça marche — Canymo',
+  title: "Comment fonctionne l'app Canymo",
   description: 'Découvrez comment Canymo crée un programme santé personnalisé pour votre chien en 3 étapes simples.',
   alternates: {
     canonical: 'https://www.canymo.com/comment-ca-marche',
@@ -39,7 +39,7 @@ const steps = [
       'Recommandations nutritionnelles personnalisées',
       'Alertes et conseils saisonniers',
     ],
-    desc: 'Notre moteur analyse plus de 200 paramètres : les caractéristiques de la race, le métabolisme de base, les besoins caloriques précis, les risques de santé spécifiques. Le résultat : un programme aussi précis que celui qu\'un vétérinaire nutritionniste établirait.',
+    desc: 'Canymo combine la race, l\'âge, le poids, l\'activité et la stérilisation de ton chien pour calculer sa ration et son programme d\'exercice. Tu sais exactement combien lui donner et comment le faire bouger, jour après jour.',
   },
   {
     number: '03',
@@ -80,6 +80,7 @@ export default function CommentCaMarche() {
         eyebrow="Comment ça marche"
         title="3 étapes."
         accent="Un chien en pleine forme."
+        h1="Comment fonctionne Canymo : le programme poids de ton chien en 3 étapes"
         subtitle="Canymo transforme des données complexes en actions simples du quotidien. Tu n'as pas besoin d'être expert — juste d'être là pour ton chien."
       />
 

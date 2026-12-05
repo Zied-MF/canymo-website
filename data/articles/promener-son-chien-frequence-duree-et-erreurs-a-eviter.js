@@ -3,8 +3,9 @@ const article = {
   category: 'Exercice',
   title: 'Promener son Chien : Guide Complet sur la Fréquence, Durée et Erreurs à Éviter',
   date: '17 avril 2026',
+  updated: '2026-12-05',
   color: '#7a5c1e',
-  excerpt: 'Découvrez les bonnes pratiques pour promener votre chien : fréquence idéale selon la race, durée recommandée et erreurs communes qui nuisent au bien-être canin.',
+  excerpt: 'Combien de fois et combien de temps promener votre chien selon sa race et son âge, et les erreurs courantes qui nuisent à son bien-être.',
   contentHtml: `
     <p>Promener son chien représente bien plus qu'une simple obligation quotidienne : c'est un pilier fondamental du bien-être physique et mental de votre compagnon à quatre pattes. Pourtant, beaucoup de chiens se contentent de quelques sorties hygiéniques express, bien loin de leurs vrais besoins.</p>
 

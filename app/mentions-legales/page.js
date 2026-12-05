@@ -3,7 +3,7 @@ import styles from '../cgu/page.module.css'
 import Breadcrumb from '@/components/Breadcrumb/Breadcrumb'
 
 export const metadata = {
-  title: 'Mentions Légales | Canymo',
+  title: 'Mentions légales',
   description: 'Mentions légales du site Canymo',
   alternates: {
     canonical: 'https://www.canymo.com/mentions-legales',

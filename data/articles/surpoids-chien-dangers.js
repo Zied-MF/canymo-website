@@ -3,11 +3,12 @@ const article = {
   category: 'Santé',
   title: 'Chien en Surpoids : Dangers et Solutions Efficaces',
   date: '12 mars 2025',
+  updated: '2026-12-05',
   color: '#2D6444',
   excerpt:
-    "Votre chien est en surpoids ? Découvrez les dangers de l'obésité canine et les solutions concrètes (alimentation, exercice, suivi vétérinaire) pour retrouver son poids de forme.",
+    "Votre chien est en surpoids ? Les dangers de l'obésité canine et les solutions concrètes (alimentation, exercice, suivi) pour retrouver son poids idéal.",
   contentHtml: `
-<p>Un chien est considéré en surpoids lorsque son poids dépasse de 10 à 20 % son poids idéal. Au-delà de 20 %, on parle d'obésité canine. C'est devenu très fréquent : aux États-Unis, 59 % des chiens examinés par un vétérinaire en 2022 étaient en surpoids ou obèses (Association for Pet Obesity Prevention), et les estimations disponibles en France vont dans le même sens. Cette condition affecte directement la santé et l'espérance de vie de l'animal.</p>
+<p>Un chien est considéré en surpoids lorsque son poids dépasse de 10 à 20 % son <a href="/blog/poids-ideal-chien-race-tableau-complet">poids idéal</a>. Au-delà de 20 %, on parle d'obésité canine. C'est devenu très fréquent : aux États-Unis, 59 % des chiens examinés par un vétérinaire en 2022 étaient en surpoids ou obèses (Association for Pet Obesity Prevention), et les estimations disponibles en France vont dans le même sens. Cette condition affecte directement la santé et l'espérance de vie de l'animal.</p>
 
 <p>Le surpoids chez le chien n'est pas un problème esthétique. Il s'agit d'une pathologie qui peut réduire l'espérance de vie de 2 ans en moyenne et favoriser l'apparition de maladies chroniques. Cet article présente les causes, les risques associés et les solutions concrètes pour aider un chien à retrouver son poids de forme.</p>
 
@@ -123,13 +124,13 @@ const article = {
 <ul>
   <li><strong>La stérilisation</strong> : réduit le métabolisme de base d'environ 20 à 30 %</li>
   <li><strong>L'âge</strong> : les besoins énergétiques diminuent avec l'âge</li>
-  <li><strong>La race</strong> : Labrador, Beagle, Carlin, Cavalier King Charles sont génétiquement prédisposés</li>
+  <li><strong>La race</strong> : <a href="/blog/labrador-exercice-alimentation-gestion-poids">Labrador</a>, <a href="/blog/beagle-surpoids-pourquoi-cette-race-grossit-facilement">Beagle</a>, Carlin, <a href="/blog/cavalier-king-charles-sante-poids-activite">Cavalier King Charles</a> sont génétiquement prédisposés</li>
   <li><strong>Les pathologies</strong> : hypothyroïdie, syndrome de Cushing</li>
 </ul>
 
 <h2>Comment faire maigrir un chien en surpoids ?</h2>
 
-<p>La perte de poids chez le chien doit être progressive et contrôlée. Un objectif réaliste est une perte de 1 à 2 % du poids corporel par semaine. Pour un chien de 30 kg devant perdre 5 kg, cela représente environ 10 à 15 semaines de régime.</p>
+<p>La <a href="/blog/faire-maigrir-son-chien-programme-8-semaines">perte de poids chez le chien</a> doit être progressive et contrôlée. Un objectif réaliste est une perte de 1 à 2 % du poids corporel par semaine. Pour un chien de 30 kg devant perdre 5 kg, cela représente environ 10 à 15 semaines de régime.</p>
 
 <h3>Étape 1 : Consulter un vétérinaire</h3>
 

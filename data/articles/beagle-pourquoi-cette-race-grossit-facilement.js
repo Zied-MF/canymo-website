@@ -3,8 +3,9 @@ slug: 'beagle-surpoids-pourquoi-cette-race-grossit-facilement',
   category: 'Race',
 title: 'Beagle Surpoids : Pourquoi Cette Race Grossit Facilement et Comment L\'Éviter',
 date: '19 avril 2026',
+updated: '2026-12-05',
 color: '#7a5c1e',
-excerpt: 'Les Beagles ont une prédisposition génétique au surpoids qui touche 60% des individus. Découvrez les causes et solutions pour maintenir votre chien en bonne santé.',
+excerpt: 'Pourquoi le Beagle prend-il si facilement du poids ? Causes génétiques et comportementales, et solutions pour garder votre chien à son poids idéal.',
 contentHtml: `
 <p>Le <strong>surpoids chez le Beagle</strong> est un grand classique en consultation : la race figure régulièrement parmi celles que les études vétérinaires identifient comme prédisposées à l'obésité. Ce n'est pas une fatalité, mais le résultat d'un mélange de génétique, de comportement et de mode de vie.</p>
 
@@ -74,7 +75,7 @@ contentHtml: `
 
 <p>L'alimentation fractionnée constitue la mesure préventive la plus efficace. Diviser la ration quotidienne pesée en 2 ou 3 repas, voire en utiliser une partie pour l'éducation, satisfait son besoin de manger souvent sans augmenter les quantités.</p>
 
-<p>Les gamelles anti-glouton et les tapis de fouille ralentissent fortement la prise alimentaire : le repas dure plus longtemps et occupe votre chien.</p>
+<p>Les <a href="/blog/chien-qui-mange-trop-vite-dangers-et-solutions">gamelles anti-glouton</a> et les tapis de fouille ralentissent fortement la prise alimentaire : le repas dure plus longtemps et occupe votre chien.</p>
 
 <h3>Programme d'Exercice Adapté</h3>
 

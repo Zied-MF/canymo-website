@@ -3,8 +3,9 @@ const article = {
   category: 'Comportement',
   title: 'Routine Quotidienne pour Chien : L\'Importance des Horaires Fixes',
   date: '27 avril 2026',
+  updated: '2026-12-05',
   color: '#7a5c1e',
-  excerpt: 'Découvrez pourquoi une routine quotidienne structurée améliore le bien-être de votre chien, réduit l\'anxiété et renforce la relation maître-chien. Guide complet avec horaires types.',
+  excerpt: 'Pourquoi une routine quotidienne aide votre chien : moins d\'anxiété, meilleur sommeil, repères rassurants. Guide complet avec horaires types.',
   contentHtml: `
     <p>Une <strong>routine</strong> quotidienne bien établie aide votre chien à se sentir en sécurité. Quand il sait à peu près quand il va manger, sortir et se reposer, il passe moins de temps à guetter le moindre de vos gestes et se pose plus facilement.</p>
     
@@ -40,7 +41,7 @@ const article = {
     
     <h3>Les Repas à Heures Fixes</h3>
     
-    <p>L'alimentation constitue l'ancrage temporel principal de la journée canine. Les chiens adultes bénéficient idéalement de deux <a href="/blog/mon-chien-ne-mange-plus-causes-et-quand-sinquieter">repas</a> quotidiens espacés de 8 à 12 heures.</p>
+    <p>L'alimentation constitue l'ancrage temporel principal de la journée canine. Les chiens adultes bénéficient idéalement de deux <a href="/blog/nutrition-chien-mythes">repas</a> quotidiens espacés de 8 à 12 heures.</p>
     
     <p>Des repas à heures régulières rendent aussi les besoins plus prévisibles, ce qui facilite la propreté et l'organisation des sorties. Ils permettent en plus de remarquer tout de suite une baisse d'appétit.</p>
     

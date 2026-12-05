@@ -2,21 +2,22 @@ const article = {
   slug: 'faire-maigrir-son-chien-programme-8-semaines',
   title: 'Faire Maigrir son Chien : Programme Complet en 8 Semaines',
   date: '10 juin 2026',
+  updated: '2026-12-05',
   category: 'Santé',
   color: '#7a5c1e',
-  excerpt: 'Un programme en 8 semaines, inspiré des recommandations vétérinaires, pour faire maigrir votre chien en toute sécurité : ration, exercice, suivi et erreurs à éviter.',
+  excerpt: 'Un programme en 8 semaines, inspiré des recommandations vétérinaires, pour faire maigrir votre chien en sécurité : ration, exercice et suivi.',
   contentHtml: `
-    <p>Le surpoids est devenu le problème de santé le plus fréquent chez le chien : aux États-Unis, <strong>59 % des chiens</strong> examinés par un vétérinaire en 2022 étaient en surpoids ou obèses (Association for Pet Obesity Prevention). Et ce n'est pas anodin : selon une étude de l'Université de Liverpool (2019), les chiens en surpoids vivent jusqu'à 2 ans et demi de moins. <strong>Faire maigrir son chien</strong>, c'est donc lui offrir des années de vie en bonne santé.</p>
+    <p>Le <a href="/blog/surpoids-chien-dangers">surpoids</a> est devenu le problème de santé le plus fréquent chez le chien : aux États-Unis, <strong>59 % des chiens</strong> examinés par un vétérinaire en 2022 étaient en surpoids ou obèses (Association for Pet Obesity Prevention). Et ce n'est pas anodin : selon une étude de l'Université de Liverpool (2019), les chiens en surpoids vivent jusqu'à 2 ans et demi de moins. <strong>Faire maigrir son chien</strong>, c'est donc lui offrir des années de vie en bonne santé.</p>
     
     <p>Contrairement aux idées reçues, la perte de poids chez le chien ne se résume pas à réduire les portions. Un programme structuré sur 8 semaines, combinant nutrition adaptée et exercice progressif, permet d'obtenir des résultats durables sans compromettre la santé de l'animal.</p>
     
-    <p>Ce guide présente un programme de 8 semaines, inspiré des recommandations vétérinaires, pour lancer la perte de poids de votre chien en toute sécurité : les étapes semaine par semaine, les erreurs à éviter et les signaux d'alarme. Pour un chien très en surpoids, ces 8 semaines ne sont qu'une première étape : atteindre le poids idéal prend souvent plusieurs mois.</p>
+    <p>Ce guide présente un programme de 8 semaines, inspiré des recommandations vétérinaires, pour lancer la perte de poids de votre chien en toute sécurité : les étapes semaine par semaine, les erreurs à éviter et les signaux d'alarme. Pour un chien très en surpoids, ces 8 semaines ne sont qu'une première étape : atteindre le <a href="/blog/poids-ideal-chien-race-tableau-complet">poids idéal</a> prend souvent plusieurs mois.</p>
 
     <h2>Évaluation initiale : déterminer le surpoids de votre chien</h2>
     
     <p><strong>On considère généralement qu'un chien est en surpoids au-delà de 10 à 15 % de son poids idéal</strong>, et obèse au-delà de 20 à 30 %. Faites évaluer ce poids idéal par votre vétérinaire avant de commencer : c'est lui qui servira à calculer la ration.</p>
     
-    <p>La méthode de palpation des côtes reste l'indicateur le plus fiable. Chez un chien au poids optimal, les côtes se sentent facilement sous une fine couche de graisse, sans pression excessive des doigts.</p>
+    <p>La <a href="/blog/comment-savoir-si-mon-chien-est-en-surpoids-test-visuel">méthode de palpation des côtes</a> reste l'indicateur le plus fiable. Chez un chien au poids optimal, les côtes se sentent facilement sous une fine couche de graisse, sans pression excessive des doigts.</p>
     
     <h3>Grille d'évaluation corporelle</h3>
     <ul>

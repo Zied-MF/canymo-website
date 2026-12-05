@@ -3,6 +3,7 @@ const article = {
   category: 'Exercice',
   title: 'Exercice Chien : Combien de Temps Selon la Race ?',
   date: '5 mars 2025',
+  updated: '2026-12-05',
   color: '#C9A84C',
   excerpt:
     "Découvrez le temps d'exercice quotidien adapté à chaque race de chien : besoins par catégorie, activités recommandées et signes de manque d'activité.",

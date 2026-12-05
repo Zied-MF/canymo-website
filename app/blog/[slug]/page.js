@@ -23,7 +23,8 @@ export async function generateMetadata({ params }) {
   if (!article) return {}
   const image = getArticleImage(slug)
   return {
-    title: article.title,
+    // seoTitle: shorter <title> for search results; the H1 keeps article.title
+    title: article.seoTitle || article.title,
     description: article.excerpt,
     alternates: {
       canonical: `https://www.canymo.com/blog/${slug}`,
@@ -32,7 +33,7 @@ export async function generateMetadata({ params }) {
       type: 'article',
       publishedTime: toISODate(article.date),
       ...(article.updated && { modifiedTime: article.updated }),
-      title: article.title,
+      title: article.seoTitle || article.title,
       description: article.excerpt,
       url: `https://www.canymo.com/blog/${slug}`,
       ...(image && { images: [{ url: `https://www.canymo.com${image.src}`, alt: image.alt }] }),

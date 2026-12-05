@@ -6,21 +6,21 @@ const article = {
   color: '#7a5c1e',
   excerpt: 'Découvrez les bonnes pratiques pour promener votre chien : fréquence idéale selon la race, durée recommandée et erreurs communes qui nuisent au bien-être canin.',
   contentHtml: `
-    <p>Promener son chien représente bien plus qu'une simple obligation quotidienne : c'est un pilier fondamental du bien-être physique et mental de votre compagnon à quatre pattes. Selon l'American Veterinary Medical Association, 78% des propriétaires de chiens sous-estiment l'importance d'une promenade adaptée aux besoins spécifiques de leur animal.</p>
+    <p>Promener son chien représente bien plus qu'une simple obligation quotidienne : c'est un pilier fondamental du bien-être physique et mental de votre compagnon à quatre pattes. Pourtant, beaucoup de chiens se contentent de quelques sorties hygiéniques express, bien loin de leurs vrais besoins.</p>
 
     <p>Une promenade mal planifiée peut entraîner des troubles comportementaux, de l'anxiété ou des problèmes de santé chez votre chien. À l'inverse, <strong>promener son chien</strong> de manière optimale améliore sa socialisation, maintient son poids de forme et renforce votre lien.</p>
 
-    <p>Les études vétérinaires récentes révèlent que 60% des chiens domestiques souffrent de <a href="/blog/comment-savoir-si-mon-chien-est-en-surpoids-test-visuel">surpoids</a>, souvent lié à un manque d'exercice adapté. Cette réalité souligne l'urgence de maîtriser les bonnes pratiques de promenade.</p>
+    <p>Le manque d'exercice est aussi l'une des causes du <a href="/blog/comment-savoir-si-mon-chien-est-en-surpoids-test-visuel">surpoids</a>, devenu très fréquent chez les chiens de compagnie : aux États-Unis, 59 % des chiens examinés par un vétérinaire en 2022 étaient en surpoids ou obèses (Association for Pet Obesity Prevention).</p>
 
-    <p>Dans ce guide complet, vous découvrirez les fréquences recommandées selon l'âge et la race, les durées optimales d'exercice, ainsi que les erreurs courantes qui compromettent l'efficacité de vos sorties.</p>
+    <p>Voici combien de fois et combien de temps <strong>promener son chien</strong> selon son âge et sa race, et les erreurs à éviter.</p>
 
-    <h2>Quelle fréquence pour promener son chien selon sa race et son âge</h2>
+    <h2>À quelle fréquence promener son chien selon sa race et son âge</h2>
 
     <p><strong>La fréquence idéale varie de 2 à 4 sorties quotidiennes selon la taille, l'âge et la <a href="/blog/exercice-selon-race">race</a> de votre chien.</strong> Les races de petite taille comme les Chihuahuas nécessitent généralement 2-3 sorties courtes par jour. Les races moyennes à grandes, telles que les Labradors ou Bergers Allemands, requièrent 3-4 sorties quotidiennes minimum.</p>
 
     <h3>Fréquence par catégorie de chien</h3>
 
-    <p>Les chiots de 8 à 16 semaines ont besoin de sorties très fréquentes mais courtes : 5-6 fois par jour pendant 5-10 minutes maximum. Leur système immunitaire et leurs articulations sont encore fragiles.</p>
+    <p>Les chiots de 8 à 16 semaines ont besoin de sorties très fréquentes mais courtes : 5-6 fois par jour pendant 5-10 minutes maximum. Ces sorties servent surtout à la propreté et à la découverte du monde ; tant que ses vaccins ne sont pas complets, évitez les lieux très fréquentés par d'autres chiens.</p>
 
     <p>Les chiens adultes (1-7 ans) suivent le rythme standard selon leur race. Les chiens de travail comme les Border Collies demandent jusqu'à 4-5 sorties quotidiennes pour évacuer leur énergie débordante.</p>
 
@@ -35,7 +35,7 @@ const article = {
       <li><strong>Chiens brachycéphales :</strong> Carlin, Bouledogue français - 2-3 sorties courtes/jour</li>
     </ul>
 
-    <p>Une étude de l'University of Pennsylvania montre que 85% des troubles comportementaux canins diminuent avec une fréquence de promenade adaptée aux besoins énergétiques de la race.</p>
+    <p>Un chien dont les besoins d'exercice sont satisfaits est généralement plus calme à la maison : beaucoup de comportements gênants (destructions, aboiements) diminuent quand les sorties sont adaptées.</p>
 
     <h2>Durée optimale des promenades pour le bien-être canin</h2>
 
@@ -47,7 +47,7 @@ const article = {
 
     <p>Les chiens adultes actifs nécessitent 60-120 minutes d'exercice quotidien total. Cette durée se répartit en promenades de 20-45 minutes, complétées par des séances de jeu.</p>
 
-    <p>Les chiens seniors maintiennent 30-60 minutes d'activité quotidienne, fractionnée en sorties plus courtes pour préserver leurs articulations et leur endurance cardiovasculaire.</p>
+    <p>Les chiens seniors ont encore besoin de 30 à 60 minutes d'activité quotidienne, fractionnée en sorties plus courtes pour ménager leurs articulations.</p>
 
     <h3>Répartition optimale de l'exercice</h3>
 
@@ -58,11 +58,11 @@ const article = {
       <li><strong>Sortie du soir :</strong> 30-45 minutes, la plus longue de la journée</li>
     </ul>
 
-    <p>Le Journal of Veterinary Behavior rapporte que les chiens bénéficiant de 90 minutes d'exercice quotidien présentent 40% moins de signes d'anxiété que ceux exercés moins de 30 minutes par jour.</p>
+    <p>Ce découpage n'est qu'un exemple : l'essentiel est d'avoir au moins une vraie promenade par jour, où votre chien peut explorer, renifler et se dépenser, en plus des sorties hygiéniques.</p>
 
     <h2>Les erreurs courantes qui nuisent à votre chien lors des promenades</h2>
 
-    <p><strong>Promener son chien sans préparation ni connaissance des erreurs fréquentes compromet l'efficacité de l'exercice et peut nuire à sa santé.</strong> Les vétérinaires identifient 7 erreurs majeures commises par 70% des propriétaires de chiens.</p>
+    <p><strong>Certaines erreurs, très répandues, réduisent l'intérêt des promenades, voire mettent votre chien en danger.</strong> Voici les plus fréquentes.</p>
 
     <h3>Erreurs de timing et d'intensité</h3>
 
@@ -70,7 +70,7 @@ const article = {
 
     <p>Beaucoup de propriétaires imposent un rythme inadapté à leur animal. Un chien qui halète excessivement, traîne la patte ou refuse d'avancer manifeste une fatigue qu'il faut respecter.</p>
 
-    <p>L'absence d'échauffement représente un risque majeur. Comme les sportifs, les chiens ont besoin de 5-10 minutes de marche lente avant tout effort intense.</p>
+    <p>Avant un effort intense (course, jeu de balle), commencez par 5 à 10 minutes de marche : comme nous, les chiens se blessent plus facilement à froid.</p>
 
     <h3>Erreurs d'équipement et de sécurité</h3>
 
@@ -78,17 +78,17 @@ const article = {
       <li><strong>Collier étrangleur mal ajusté :</strong> Risque de lésions trachéales</li>
       <li><strong>Laisse trop courte :</strong> Limite les mouvements naturels</li>
       <li><strong>Absence d'eau :</strong> Déshydratation lors de sorties prolongées</li>
-      <li><strong>Chaussures inappropriées :</strong> Blessures des coussinets sur terrain accidenté</li>
+      <li><strong>Coussinets non protégés :</strong> blessures sur terrain accidenté, sel ou bitume brûlant</li>
       <li><strong>Manque de visibilité :</strong> Accidents en conditions de faible luminosité</li>
     </ul>
 
-    <p>Une enquête de l'American Animal Hospital Association révèle que 45% des blessures canines lors de promenades résultent d'un équipement inadéquat ou mal utilisé.</p>
+    <p>Pour la plupart des chiens, un harnais bien ajusté est plus sûr qu'un collier, surtout s'ils tirent en laisse.</p>
 
     <h3>Erreurs comportementales et sociales</h3>
 
-    <p>Permettre à votre chien de renifler obsessionnellement chaque élément ralentit sa dépense énergétique. Accordez des pauses olfactives contrôlées de 2-3 minutes maximum.</p>
+    <p>À l'inverse d'une idée reçue, empêcher votre chien de renifler est une erreur : explorer les odeurs est l'activité préférée de la plupart des chiens et les fatigue mentalement. Prévoyez des moments de flânerie, et réservez la marche au pied aux passages qui l'exigent.</p>
 
-    <p>Ignorer les signaux de stress lors de rencontres avec d'autres chiens peut générer des traumatismes durables. Apprenez à identifier les postures d'inconfort : oreilles plaquées, queue entre les pattes, tremblements.</p>
+    <p>Ignorer les signaux de stress lors des rencontres avec d'autres chiens peut aussi rendre les suivantes plus difficiles. Apprenez à identifier les postures d'inconfort : oreilles plaquées, queue entre les pattes, tremblements.</p>
 
     <h2>Adapter les promenades selon la météo et la saison</h2>
 
@@ -96,7 +96,7 @@ const article = {
 
     <h3>Promenades estivales : précautions thermiques</h3>
 
-    <p>En été, <strong>promener son chien</strong> nécessite des horaires adaptés : avant 9h et après 19h exclusivement. La température corporelle canine normale oscille entre 38-39°C, rendant les chiens particulièrement vulnérables aux coups de chaleur.</p>
+    <p>En été, sortez votre chien tôt le matin et tard le soir, idéalement avant 9 h et après 19 h lors des fortes chaleurs. Le chien ne transpire pratiquement pas et se refroidit surtout en haletant, ce qui le rend vulnérable aux coups de chaleur.</p>
 
     <p>Privilégiez les surfaces naturelles comme l'herbe ou la terre. L'asphalte et le béton retiennent la chaleur et peuvent provoquer des brûlures graves aux coussinets en quelques minutes.</p>
 
@@ -108,10 +108,10 @@ const article = {
       <li><strong>Température limite :</strong> Évitez les sorties sous -10°C pour les petites races</li>
       <li><strong>Protection des pattes :</strong> Chaussons ou baume protecteur contre le sel</li>
       <li><strong>Vêtements adaptés :</strong> Manteau imperméable pour chiens à poil court</li>
-      <li><strong>Durée réduite :</strong> Diminuez de 30% le temps d'exposition au froid</li>
+      <li><strong>Durée réduite :</strong> sorties plus courtes par grand froid, surtout pour les petits chiens</li>
     </ul>
 
-    <p>Le British Veterinary Association recommande de surveiller les signes d'hypothermie : tremblements intenses, léthargie et recherche compulsive de chaleur.</p>
+    <p>Surveillez les signes d'hypothermie : tremblements intenses, léthargie et recherche insistante de chaleur.</p>
 
     <h2>Signaux à surveiller pendant et après la promenade</h2>
 
@@ -135,7 +135,7 @@ const article = {
       <li><strong>Attitude positive :</strong> Manifeste de l'enthousiasme pour les sorties suivantes</li>
     </ul>
 
-    <p>Des recherches de l'University of California montrent que 90% des chiens correctement exercés présentent ces indicateurs de bien-être dans les heures suivant leur promenade.</p>
+    
 
     <h2>Questions fréquentes</h2>
 
@@ -149,7 +149,7 @@ const article = {
     <p>Non, certaines conditions météorologiques sont dangereuses. Évitez les sorties entre 11h-16h en été quand l'asphalte dépasse 50°C, et sous -10°C en hiver pour les petites races. Adaptez les horaires aux conditions climatiques : tôt le matin et tard le soir en été, en milieu de journée en hiver.</p>
 
     <h3>Quelles sont les erreurs les plus graves lors des promenades ?</h3>
-    <p>Les erreurs critiques incluent : promener aux heures chaudes (risque de brûlures), imposer un rythme inadapté (épuisement), utiliser un équipement mal ajusté (blessures), et ignorer les signaux de fatigue ou stress. Ces erreurs représentent 70% des problèmes de santé liés aux promenades selon les vétérinaires.</p>
+    <p>Les erreurs critiques incluent : promener aux heures chaudes (risque de brûlures), imposer un rythme inadapté (épuisement), utiliser un équipement mal ajusté (blessures), et ignorer les signaux de fatigue ou stress. Empêcher systématiquement votre chien de renifler prive aussi la promenade d'une bonne partie de son intérêt.</p>
 
     <h3>Comment savoir si mon chien est suffisamment promené ?</h3>
     <p>Un chien correctement exercé présente un comportement calme mais alerte au retour, un appétit normal, un sommeil réparateur et de l'enthousiasme pour les sorties suivantes. À l'inverse, hyperactivité, comportements destructeurs, prise de poids ou apathie signalent un exercice insuffisant ou inadapté.</p>
@@ -158,7 +158,7 @@ const article = {
 
     <p><strong>Promener son chien</strong> efficacement repose sur la compréhension des besoins spécifiques de votre animal et l'adaptation de votre routine à ses caractéristiques individuelles. La fréquence de 2-4 sorties quotidiennes et la durée de 30 minutes à 2 heures d'exercice total constituent les fondements d'un bien-être canin optimal.</p>
 
-    <p>Les erreurs courantes, observées chez 70% des propriétaires, peuvent compromettre la santé de votre compagnon. Éviter les heures chaudes, respecter les signaux de fatigue et utiliser un équipement adapté protègent votre chien des blessures et du stress.</p>
+    <p>Quelques erreurs courantes peuvent compromettre la santé de votre compagnon. Éviter les heures chaudes, respecter les signaux de fatigue et utiliser un équipement adapté protègent votre chien des blessures et du stress.</p>
 
     <p>L'observation attentive des réactions de votre animal reste le meilleur indicateur pour ajuster votre approche. Un chien correctement exercé manifeste équilibre comportemental, appétit normal et enthousiasme pour les activités.</p>
 

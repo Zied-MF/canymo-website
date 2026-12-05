@@ -6,15 +6,15 @@ const article = {
   color: '#7a5c1e',
   excerpt: 'Découvrez comment maintenir votre Labrador en forme avec un programme d\'exercice adapté, une alimentation équilibrée et une gestion optimale du poids.',
   contentHtml: `
-    <p>Le Labrador Retriever figure parmi les races les plus populaires au monde, mais sa tendance naturelle à la prise de poids nécessite une attention particulière. Selon les études vétérinaires récentes, près de 60% des Labradors sont en surpoids ou obèses. Cette problématique majeure impacte directement leur espérance de vie, leur mobilité et leur bien-être général.</p>
+    <p>Le Labrador Retriever figure parmi les races les plus populaires au monde, mais sa tendance naturelle à la prise de poids nécessite une attention particulière. C'est l'une des races les plus souvent en surpoids chez le vétérinaire, avec des conséquences directes sur son espérance de vie, sa mobilité et son confort.</p>
 
-    <p>La gestion efficace du poids chez le <strong>Labrador exercice alimentation</strong> repose sur trois piliers fondamentaux : un programme d'exercice structuré, une alimentation contrôlée et un suivi régulier. Ces chiens énergiques ont des besoins spécifiques qui diffèrent significativement selon leur âge, leur niveau d'activité et leur métabolisme individuel.</p>
+    <p>Bien gérer l'<strong>exercice et l'alimentation du Labrador</strong> repose sur trois piliers : une activité physique régulière, des rations contrôlées et une surveillance du poids. Ces chiens énergiques ont des besoins spécifiques qui diffèrent significativement selon leur âge, leur niveau d'activité et leur métabolisme individuel.</p>
 
-    <p>Cette approche globale permet non seulement de prévenir l'obésité, mais aussi de maintenir la vitalité naturelle du Labrador tout au long de sa vie. Les propriétaires qui appliquent ces principes observent une amélioration notable de la condition physique et du comportement de leur compagnon.</p>
+    <p>Bien appliquée, cette approche prévient l'obésité et aide votre Labrador à rester vif et mobile jusqu'à un âge avancé.</p>
 
     <h2>Besoins d'exercice spécifiques du Labrador</h2>
 
-    <p>Le <strong>Labrador exercice alimentation</strong> nécessite en moyenne 60 à 90 minutes d'activité physique quotidienne. Cette race de travail possède une énergie naturellement élevée qui doit être canalisée pour éviter les comportements destructeurs et maintenir un poids optimal.</p>
+    <p>Un Labrador adulte a besoin en moyenne de 60 à 90 minutes d'activité physique par jour. Cette race de travail possède une énergie naturellement élevée qui doit être canalisée pour éviter les comportements destructeurs et maintenir un poids optimal.</p>
 
     <h3>Exercices recommandés par tranche d'âge</h3>
 
@@ -44,15 +44,15 @@ const article = {
 
     <h3>Activités physiques optimales</h3>
 
-    <p>La natation représente l'exercice parfait pour le Labrador. Cette activité sollicite l'ensemble de la musculature sans impact sur les articulations. Une session de 20-30 minutes équivaut à une heure de marche rapide en termes de dépense énergétique.</p>
+    <p>La natation est l'exercice idéal pour le Labrador, qui adore généralement l'eau. Elle fait travailler tous les muscles sans choc pour les articulations, et fatigue beaucoup plus vite que la marche.</p>
 
-    <p>Le rapport d'objets satisfait l'instinct naturel de retriever du Labrador. Cet exercice combine cardio et stimulation mentale, brûlant approximativement 200-300 calories par session de 30 minutes selon le poids du chien.</p>
+    <p>Le rapport d'objets satisfait l'instinct naturel de retriever du Labrador. Il combine effort physique et concentration. Évitez simplement les lancers répétés à toute vitesse, qui sollicitent beaucoup les articulations : préférez faire chercher l'objet dans les hautes herbes ou dans l'eau.</p>
 
     <p>Les randonnées en terrain varié développent l'endurance et la proprioception. L'alternance entre montées, descentes et terrains plats sollicite différents groupes musculaires tout en maintenant l'intérêt du chien.</p>
 
     <h2>Alimentation équilibrée pour le Labrador</h2>
 
-    <p>L'alimentation du <strong>Labrador exercice alimentation</strong> doit être rigoureusement contrôlée car cette race possède une prédisposition génétique à l'obésité. Le gène POMC, identifié chez 23% des Labradors, affecte la sensation de satiété et augmente l'appétit.</p>
+    <p>L'alimentation du Labrador doit être particulièrement surveillée, car la race est génétiquement prédisposée à l'obésité. Des chercheurs de l'Université de Cambridge ont découvert en 2016 une mutation du gène POMC, présente chez environ un Labrador sur quatre, qui augmente la sensation de faim. Si votre Labrador semble avoir toujours faim, ce n'est pas forcément du caprice.</p>
 
     <h3>Portions recommandées selon l'âge et l'activité</h3>
 
@@ -62,6 +62,7 @@ const article = {
       <li>Chien actif : 320-380g de croquettes premium</li>
       <li>Chien très actif : 380-450g de croquettes premium</li>
       <li>Répartition en 2 repas pour faciliter la digestion</li>
+      <li>Ces quantités sont indicatives : la bonne ration dépend de la densité calorique de l'aliment, indiquée sur le paquet</li>
     </ul>
 
     <h3>Composition nutritionnelle idéale</h3>
@@ -75,7 +76,7 @@ const article = {
     <h3>Aliments à éviter absolument</h3>
 
     <ul>
-      <li>Chocolat et cacao : toxiques pour le système nerveux</li>
+      <li>Chocolat et cacao : toxiques pour le cœur et le système nerveux</li>
       <li>Raisins et raisins secs : insuffisance rénale</li>
       <li>Oignon et ail : destruction des globules rouges</li>
       <li>Os cuits : risque d'étouffement et perforation</li>
@@ -84,7 +85,7 @@ const article = {
 
     <h2>Stratégies de gestion du poids</h2>
 
-    <p>La gestion du poids chez le <strong>Labrador exercice alimentation</strong> nécessite une approche méthodique combinant surveillance, ajustements alimentaires et exercice adapté. Un Labrador en surpoids voit son espérance de vie réduite de 1,8 an en moyenne selon les études de Purina.</p>
+    <p>La gestion du poids demande de la méthode. L'enjeu est réel : dans une étude de Purina publiée en 2002, des Labradors nourris avec 25 % de nourriture en moins que leurs frères et sœurs ont vécu en médiane 1,8 an de plus.</p>
 
     <h3>Évaluation de la condition corporelle</h3>
 
@@ -96,7 +97,7 @@ const article = {
 
     <h3>Programme de perte de poids supervisé</h3>
 
-    <p>Pour un Labrador en surpoids, la perte de poids doit être progressive : 1-2% du poids corporel par semaine maximum. Une perte trop rapide peut provoquer une lipidose hépatique, particulièrement dangereuse.</p>
+    <p>Pour un Labrador en surpoids, la perte de poids doit être progressive : 1 à 2 % du poids corporel par semaine au maximum. Un régime trop strict fait fondre les muscles et rend le chien affamé, donc plus difficile à tenir.</p>
 
     <p><strong>Réduction calorique contrôlée :</strong></p>
     <ul>
@@ -114,29 +115,29 @@ const article = {
 
     <h2>Prévention de l'obésité chez le Labrador</h2>
 
-    <p>La prévention reste la meilleure stratégie pour maintenir le <strong>Labrador exercice alimentation</strong> en forme optimale. L'instauration de bonnes habitudes dès le plus jeune âge facilite grandement la gestion du poids à l'âge adulte.</p>
+    <p>La prévention reste la meilleure stratégie pour garder votre Labrador en forme. L'instauration de bonnes habitudes dès le plus jeune âge facilite grandement la gestion du poids à l'âge adulte.</p>
 
     <h3>Habitudes alimentaires saines</h3>
 
-    <p>L'établissement d'horaires de repas fixes régule le métabolisme et prévient la suralimentation. Deux repas quotidiens à heures fixes optimisent la digestion et maintiennent un niveau d'énergie stable.</p>
+    <p>Deux repas par jour à heures fixes, et rien entre les deux : c'est le meilleur moyen d'éviter le grignotage, auquel le Labrador est expert pour vous pousser.</p>
 
-    <p>La mesure précise des portions avec un verre doseur évite les approximations. Une erreur de 20% sur les quantités représente un excès de 2000 calories par mois, soit l'équivalent de 200g de graisse corporelle.</p>
+    <p>Pesez les croquettes sur une balance de cuisine plutôt qu'avec un verre doseur, souvent imprécis. Une erreur de 10 % sur une ration de 1 400 kcal représente 140 kcal par jour, soit plus de 4 000 kcal par mois : de quoi prendre environ un demi-kilo de graisse.</p>
 
     <h3>Exercice mental et enrichissement</h3>
 
-    <p>Les jouets distributeurs de nourriture ralentissent la prise alimentaire et stimulent l'intelligence. Cette méthode peut réduire de 30% la vitesse d'ingestion, améliorant la satiété.</p>
+    <p>Les jouets distributeurs de nourriture ralentissent la prise alimentaire et occupent le chien : sa ration dure plus longtemps et il est moins frustré.</p>
 
-    <p>Les exercices de recherche et de pistage canalisent l'énergie mentale du Labrador. Une session de 15 minutes équivaut en fatigue à 30 minutes de marche physique.</p>
+    <p>Les exercices de recherche et de pistage font travailler son flair et le fatiguent sans aucune calorie supplémentaire si vous utilisez une partie de sa ration comme récompense.</p>
 
     <h2>Adaptation selon l'âge et les besoins</h2>
 
-    <p>Les besoins du <strong>Labrador exercice alimentation</strong> évoluent significativement tout au long de sa vie. Cette adaptation nécessite des ajustements réguliers pour maintenir une condition physique optimale à chaque étape.</p>
+    <p>Les besoins du Labrador évoluent tout au long de sa vie : la ration et l'activité doivent suivre.</p>
 
     <h3>Besoins nutritionnels évolutifs</h3>
 
     <p><strong>Croissance (0-18 mois) :</strong> Les chiots nécessitent 2 à 3 fois plus de calories par kilogramme que les adultes. L'aliment "puppy" contient 28-32% de protéines pour soutenir le développement musculo-squelettique.</p>
 
-    <p><strong>Maintenance adulte (2-7 ans) :</strong> Les besoins se stabilisent autour de 1200-1800 calories quotidiennes selon l'activité. La surveillance du poids devient cruciale car le métabolisme ralentit progressivement.</p>
+    <p><strong>Adulte (1-7 ans) :</strong> Les besoins se stabilisent autour de 1200-1800 calories quotidiennes selon l'activité. La surveillance du poids devient cruciale car le métabolisme ralentit progressivement.</p>
 
     <p><strong>Senior (7+ ans) :</strong> Réduction de 20-30% des besoins caloriques due à la diminution d'activité. L'enrichissement en antioxydants et glucosamine soutient le vieillissement articulaire.</p>
 
@@ -165,9 +166,9 @@ const article = {
 
     <h2>Conclusion</h2>
 
-    <p>La gestion optimale du <strong>Labrador exercice alimentation</strong> repose sur l'équilibre entre activité physique adaptée, alimentation contrôlée et suivi régulier. Cette approche globale permet de prévenir efficacement l'obésité, problématique majeure touchant plus de la moitié des Labradors.</p>
+    <p>Pour un Labrador, l'<strong>exercice et l'alimentation</strong> vont de pair : une activité quotidienne suffisante, des rations pesées et un poids surveillé sont les meilleures armes contre l'obésité, très fréquente dans cette race.</p>
 
-    <p>L'adaptation des besoins selon l'âge, l'établissement de routines saines et la surveillance continue du poids garantissent une qualité de vie optimale. Les propriétaires qui appliquent ces principes observent une amélioration significative de la vitalité et de l'espérance de vie de leur compagnon.</p>
+    <p>L'adaptation des besoins selon l'âge, l'établissement de routines saines et la surveillance continue du poids garantissent une qualité de vie optimale. Garder un Labrador mince est l'un des plus beaux cadeaux à lui faire : l'étude de Purina l'a montré, cela peut lui offrir des années de vie en plus.</p>
 
     <p>N'hésitez pas à consulter régulièrement votre vétérinaire pour personnaliser ces recommandations selon les spécificités de votre Labrador. Un suivi professionnel optimise les résultats et prévient les complications liées au surpoids.</p>
   `

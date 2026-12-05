@@ -4,50 +4,48 @@ const article = {
   date: '27 mai 2026',
   category: 'Nutrition',
   color: '#7a5c1e',
-  excerpt: 'Découvrez comment choisir les meilleures friandises chien pour récompenser votre compagnon sans compromettre sa santé. Guide expert avec conseils pratiques.',
+  excerpt: 'Découvrez comment choisir les meilleures friandises pour récompenser votre compagnon sans compromettre sa santé. Guide expert avec conseils pratiques.',
   contentHtml: `
     <p>Les <strong>friandises pour chien</strong> représentent bien plus qu'une simple gourmandise : elles constituent un outil éducatif essentiel et un moyen d'exprimer notre affection. Pourtant, face à l'explosion de l'offre commerciale, choisir devient un véritable casse-tête pour les propriétaires soucieux du bien-être de leur compagnon.</p>
 
-    <p>Selon une étude de l'Association française des vétérinaires comportementalistes (2025), 78% des propriétaires utilisent quotidiennement des friandises, mais seulement 32% vérifient leur composition. Cette négligence contribue directement à l'augmentation de l'obésité canine, qui touche désormais 45% des chiens domestiques en France.</p>
+    <p>Le problème, c'est que les friandises sont souvent oubliées dans le calcul de la ration. Quelques biscuits par-ci, un morceau de fromage par-là : sur une journée, cela peut représenter une part non négligeable des calories, et contribuer au surpoids sans qu'on s'en rende compte.</p>
 
-    <p>Choisir les bonnes <strong>friandises chien</strong> ne relève pas du hasard mais d'une démarche réfléchie. Entre les options industrielles, naturelles et maison, comment distinguer les produits bénéfiques des pièges marketing ? Ce guide vous accompagne dans cette sélection cruciale pour la santé et le bonheur de votre fidèle ami.</p>
+    <p>Entre friandises industrielles, naturelles et maison, comment faire le tri entre les bons produits et les arguments marketing ? Voici les critères à regarder et les quantités à respecter.</p>
 
-    <h2>Les critères essentiels pour choisir des friandises chien de qualité</h2>
+    <h2>Les critères essentiels pour choisir des friandises de qualité</h2>
 
-    <p>La sélection de friandises de qualité repose sur des critères objectifs et mesurables. La composition constitue le premier indicateur fiable : privilégiez les produits contenant moins de 5 ingrédients clairement identifiés.</p>
+    <p>Commencez par l'étiquette : une liste d'ingrédients courte et compréhensible est généralement bon signe.</p>
 
-    <p>L'origine des protéines mérite une attention particulière. Les friandises contenant au minimum 70% de viande fraîche ou déshydratée offrent une valeur nutritionnelle supérieure. Évitez systématiquement les produits mentionnant "sous-produits animaux" ou "farines de viande non spécifiées".</p>
+    <p>Regardez ensuite la source de protéines : une viande nommée (poulet, bœuf, poisson) en premier ingrédient vaut mieux qu'une mention vague comme « viandes et sous-produits animaux », qui ne dit pas ce que contient le produit.</p>
 
-    <p>Le taux de matières grasses ne doit pas excéder 15% pour les chiens sédentaires et 20% pour les chiens actifs. Cette limitation prévient les troubles digestifs et maintient un poids optimal.</p>
+    <p>Enfin, surveillez la teneur en matières grasses : les friandises très grasses sont aussi très caloriques et peuvent irriter l'estomac des chiens sensibles.</p>
 
     <h3>Les additifs à éviter absolument</h3>
 
     <ul>
       <li><strong>Conservateurs chimiques</strong> : BHA, BHT, éthoxyquine</li>
       <li><strong>Colorants artificiels</strong> : Rouge allura, Jaune sunset</li>
-      <li><strong>Édulcorants</strong> : Xylitol (toxique), sucralose</li>
+      <li><strong>Édulcorants</strong> : xylitol (très toxique pour le chien), sucres ajoutés</li>
       <li><strong>Exhausteurs de goût</strong> : Glutamate monosodique</li>
       <li><strong>Céréales raffinées</strong> : Blé, maïs en première position</li>
     </ul>
 
     <h3>Les labels de qualité reconnus</h3>
 
-    <p>Plusieurs certifications garantissent la qualité des <strong>friandises chien</strong>. Le label "Agriculture Biologique" assure l'absence de pesticides et d'OGM. La certification "Sans céréales" convient aux chiens sensibles ou allergiques.</p>
+    <p>Quelques mentions peuvent orienter votre choix. Le label « Agriculture Biologique » garantit des ingrédients issus de l'agriculture biologique. La mention « sans céréales », en revanche, n'est pas un label de qualité : elle n'est utile que pour les chiens réellement intolérants.</p>
 
-    <p>Le label "Fabriqué en France" ou "Made in EU" offre des garanties de traçabilité et de contrôle qualité supérieures. Les normes européennes imposent des tests rigoureux absents dans certains pays tiers.</p>
+    <p>Une fabrication en France ou dans l'Union européenne offre une meilleure traçabilité, la réglementation européenne sur les aliments pour animaux étant parmi les plus encadrées.</p>
 
     <h2>Friandises naturelles vs industrielles : comparatif objectif</h2>
 
-    <p>L'opposition entre friandises naturelles et industrielles mérite une analyse nuancée basée sur des données factuelles. Les friandises naturelles présentent un avantage nutritionnel indéniable avec une digestibilité supérieure de 15 à 25%.</p>
+    <p>Naturel ne veut pas automatiquement dire meilleur, et industriel ne veut pas dire mauvais. Les friandises naturelles (viande séchée, lyophilisée) ont l'avantage d'une composition simple et généralement très digeste.</p>
 
-    <p>Une étude comparative menée par l'École vétérinaire de Maisons-Alfort (2024) révèle que les friandises naturelles génèrent 40% moins de déchets digestifs. Cette efficacité se traduit par une meilleure absorption des nutriments et une réduction des troubles gastro-intestinaux.</p>
-
-    <p>Cependant, les friandises industrielles de qualité premium offrent des avantages pratiques non négligeables. Leur conservation prolongée et leur prix accessible les rendent attractives pour un usage quotidien.</p>
+        <p>Cependant, les friandises industrielles de qualité premium offrent des avantages pratiques non négligeables. Leur conservation prolongée et leur prix accessible les rendent attractives pour un usage quotidien.</p>
 
     <h3>Avantages des friandises naturelles</h3>
 
     <ul>
-      <li><strong>Digestibilité optimale</strong> : Absorption complète en 4-6 heures</li>
+      <li><strong>Bonne digestibilité</strong> : peu d'ingrédients, souvent bien tolérés</li>
       <li><strong>Apport nutritionnel</strong> : Vitamines et minéraux préservés</li>
       <li><strong>Palatabilité élevée</strong> : Goût authentique apprécié</li>
       <li><strong>Absence d'additifs</strong> : Composition pure et simple</li>
@@ -55,13 +53,13 @@ const article = {
 
     <h3>Inconvénients à considérer</h3>
 
-    <p>Les friandises naturelles présentent une durée de conservation limitée, généralement 6 à 12 mois contre 24 mois pour les versions industrielles. Leur coût supérieur, en moyenne 40 à 60% plus élevé, peut impacter le budget alimentaire.</p>
+    <p>Les friandises naturelles se conservent souvent moins longtemps, surtout une fois le sachet ouvert, et coûtent généralement plus cher.</p>
 
-    <p>La standardisation reste approximative : la taille et la texture varient selon les lots. Cette irrégularité peut perturber les chiens habitués à l'uniformité des produits industriels.</p>
+    <p>Leur taille et leur teneur en calories varient aussi d'un morceau à l'autre, ce qui rend le dosage moins précis.</p>
 
-    <h2>Les meilleures options de friandises chien selon l'âge et les besoins</h2>
+    <h2>Quelles friandises selon l'âge de votre chien</h2>
 
-    <p>L'âge détermine largement le choix des <strong>friandises chien</strong> appropriées. Les chiots de moins de 6 mois nécessitent des friandises molles et facilement fragmentables, d'une taille inférieure à 1 cm.</p>
+    <p>L'âge oriente beaucoup le choix. Les jeunes chiots ont besoin de friandises molles, faciles à mâcher et de très petite taille.</p>
 
     <p>Les chiens adultes peuvent consommer l'ensemble des friandises disponibles, à condition de respecter la règle des 10%. Cette limite recommandée par les nutritionnistes vétérinaires stipule que les friandises ne doivent pas représenter plus de 10% de l'apport calorique quotidien.</p>
 
@@ -82,7 +80,7 @@ const article = {
       <li>Os à mâcher naturels (taille adaptée)</li>
       <li>Bâtonnets dentaires certifiés VOHC</li>
       <li>Friandises lyophilisées mono-protéine</li>
-      <li>Oreilles de porc ou bœuf séchées</li>
+      <li>Oreilles séchées, avec modération (très grasses)</li>
     </ul>
 
     <p><strong>Seniors (7+ ans) :</strong></p>
@@ -95,9 +93,9 @@ const article = {
 
     <h2>Friandises maison : recettes simples et économiques</h2>
 
-    <p>Préparer des <strong>friandises chien</strong> maison garantit une maîtrise totale des ingrédients et du processus de fabrication. Cette approche réduit les coûts de 50 à 70% par rapport aux produits commerciaux premium tout en personnalisant les recettes selon les préférences canines.</p>
+    <p>Faire ses friandises maison permet de savoir exactement ce qu'on donne, et revient généralement moins cher que les produits haut de gamme.</p>
 
-    <p>Les friandises maison se conservent 5 à 10 jours au réfrigérateur ou 3 mois au congélateur. Cette durée limitée compense largement la fraîcheur et la qualité nutritionnelle supérieures obtenues.</p>
+    <p>Les friandises maison se conservent 5 à 10 jours au réfrigérateur ou 3 mois au congélateur. Préparez donc de petites quantités, ou congelez-en une partie.</p>
 
     <p>La préparation hebdomadaire de friandises maison s'intègre facilement dans la routine domestique. Comptez 30 minutes pour produire l'équivalent de 2-3 semaines de récompenses pour un chien de taille moyenne.</p>
 
@@ -122,11 +120,11 @@ const article = {
 
     <h2>Gérer la quantité : éviter la suralimentation sans frustrer</h2>
 
-    <p>La gestion quantitative des <strong>friandises chien</strong> détermine l'équilibre entre plaisir et santé. Un chien de 20kg nécessite quotidiennement 800 à 1200 calories selon son niveau d'activité, soit maximum 80-120 calories de friandises.</p>
+    <p>C'est la quantité qui fait la différence entre plaisir et surpoids. Un chien de 20 kg a besoin d'environ 800 à 1 200 kcal par jour selon son activité : ses friandises ne devraient pas dépasser 80 à 120 kcal.</p>
 
     <p>Cette limite se traduit concrètement par 15-20g de friandises sèches commerciales ou 30-40g de friandises humides maison. Pour faciliter le dosage, utilisez une balance de cuisine précise au gramme près.</p>
 
-    <p>La stratégie de fractionnement optimise l'usage des friandises. Divisez la ration quotidienne en 6-8 portions distribuées lors des séances d'éducation, des moments de complicité ou comme récompense comportementale.</p>
+    <p>Fractionnez cette ration en petites portions, distribuées lors des séances d'éducation, des moments de complicité ou comme récompense comportementale.</p>
 
     <h3>Techniques de distribution intelligente</h3>
 
@@ -136,7 +134,7 @@ const article = {
       <li><strong>Stimulation mentale</strong> : 20% cachées ou dans des jouets</li>
     </ul>
 
-    <p>L'utilisation de jouets distributeurs prolonge le plaisir tout en stimulant l'intelligence canine. Ces accessoires ralentissent la consommation et transforment la récompense en activité ludique bénéfique.</p>
+    <p>Les jouets distributeurs prolongent le plaisir et occupent votre chien : la même quantité de friandises dure beaucoup plus longtemps.</p>
 
     <h3>Signaux d'alarme de la suralimentation</h3>
 
@@ -146,19 +144,19 @@ const article = {
 
     <h2>Friandises thérapeutiques : allier plaisir et santé</h2>
 
-    <p>Les friandises thérapeutiques révolutionnent l'administration de soins préventifs en camouflant suppléments et médicaments. Cette approche améliore l'observance thérapeutique de 85% selon une étude de l'European Veterinary Association (2025).</p>
+    <p>Les friandises dites fonctionnelles intègrent des compléments (articulations, digestion, dents), et certaines servent à cacher un comprimé. C'est pratique pour les chiens difficiles à traiter.</p>
 
-    <p>Les <strong>friandises chien</strong> enrichies en principes actifs couvrent désormais la plupart des besoins sanitaires canins. Des oméga-3 pour la santé articulaire aux probiotiques pour l'équilibre intestinal, ces produits combinent efficacement plaisir et prévention.</p>
+    <p>Leur efficacité dépend de la dose réellement apportée, souvent faible. Elles ne remplacent ni un traitement ni un complément prescrit.</p>
 
-    <p>L'efficacité des friandises thérapeutiques égale celle des suppléments traditionnels tout en éliminant le stress de l'administration forcée. Cette méthode douce préserve la relation de confiance entre le chien et son propriétaire.</p>
+    <p>Pour les dents, privilégiez les produits portant le sceau du VOHC (Veterinary Oral Health Council), dont l'efficacité a été évaluée.</p>
 
     <h3>Principales catégories thérapeutiques disponibles</h3>
 
     <ul>
       <li><strong>Santé articulaire</strong> : Glucosamine, chondroïtine, MSM</li>
       <li><strong>Santé digestive</strong> : Probiotiques, prébiotiques, fibres</li>
-      <li><strong>Santé dentaire</strong> : Enzymes anti-tartre, fluorure naturel</li>
-      <li><strong>Bien-être mental</strong> : L-théanine, valériane, CBD légal</li>
+      <li><strong>Santé dentaire</strong> : textures abrasives, enzymes anti-plaque</li>
+      <li><strong>Bien-être</strong> : L-théanine, plantes apaisantes</li>
       <li><strong>Pelage et peau</strong> : Biotine, zinc, acides gras essentiels</li>
     </ul>
 
@@ -174,7 +172,7 @@ const article = {
     <p>La quantité quotidienne de friandises ne doit pas dépasser 10% de l'apport calorique total de votre chien. Pour un chien de 20kg consommant 1000 calories par jour, limitez-vous à 100 calories de friandises, soit environ 15-25g selon le type de produit. Pesez les friandises au début pour calibrer vos portions et éviter les excès involontaires.</p>
 
     <h3>Les friandises sans céréales sont-elles meilleures pour tous les chiens ?</h3>
-    <p>Les friandises sans céréales ne sont pas automatiquement supérieures pour tous les chiens. Elles conviennent particulièrement aux chiens allergiques ou intolérants au gluten, représentant environ 15% de la population canine. Pour les autres chiens, les céréales complètes de qualité apportent des fibres et nutriments bénéfiques. Consultez votre vétérinaire pour déterminer si votre chien nécessite un régime sans céréales.</p>
+    <p>Les friandises sans céréales ne sont pas automatiquement supérieures pour tous les chiens. Elles sont surtout utiles aux rares chiens réellement intolérants aux céréales (les allergies alimentaires du chien concernent d'ailleurs plus souvent les protéines animales que les céréales). Pour les autres chiens, les céréales complètes de qualité apportent des fibres et nutriments bénéfiques. Consultez votre vétérinaire pour déterminer si votre chien nécessite un régime sans céréales.</p>
 
     <h3>À partir de quel âge peut-on donner des friandises à un chiot ?</h3>
     <p>Les chiots peuvent recevoir leurs premières friandises dès l'âge de 8 semaines, une fois le sevrage terminé. Choisissez des friandises spécialement formulées pour chiots, plus tendres et facilement digestibles. Limitez les portions à 5% de l'apport calorique quotidien pour préserver l'équilibre nutritionnel crucial durant la croissance. Privilégiez les friandises d'éducation de petite taille pour faciliter les séances de dressage.</p>
@@ -183,15 +181,15 @@ const article = {
     <p>Les signes d'allergie alimentaire incluent démangeaisons persistantes, rougeurs cutanées, troubles digestifs (diarrhée, vomissements) et changements comportementaux. Ces symptômes apparaissent généralement 2 à 48 heures après consommation. En cas de suspicion, arrêtez immédiatement la friandise incriminée et tenez un journal alimentaire détaillé. Consultez votre vétérinaire pour confirmer le diagnostic et identifier l'allergène responsable.</p>
 
     <h3>Peut-on remplacer complètement les friandises par des légumes et fruits ?</h3>
-    <p>Les fruits et légumes autorisés constituent d'excellentes friandises naturelles mais ne remplacent pas totalement les friandises commerciales. Pommes, carottes, courgettes et myrtilles offrent vitamines et fibres tout en limitant l'apport calorique. Cependant, certaines situations d'éducation nécessitent des récompenses plus appétentes et pratiques. L'idéal consiste à alterner 70% de friandises saines et 30% de récompenses naturelles selon le contexte d'utilisation.</p>
+    <p>Les fruits et légumes autorisés constituent d'excellentes friandises naturelles mais ne remplacent pas totalement les friandises commerciales. Pommes, carottes, courgettes et myrtilles offrent vitamines et fibres tout en limitant l'apport calorique. Cependant, certaines situations d'éducation nécessitent des récompenses plus appétentes et pratiques. L'idéal est d'alterner : légumes pour les petites récompenses du quotidien, friandises plus appétentes pour les apprentissages difficiles.</p>
 
-    <h2>Conclusion : friandises chien responsables pour un compagnon épanoui</h2>
+    <h2>Conclusion : des friandises sans culpabilité</h2>
 
-    <p>Choisir les bonnes <strong>friandises pour chien</strong> relève d'un équilibre subtil entre plaisir, santé et praticité. Les données présentées démontrent qu'une sélection éclairée préserve le bien-être canin tout en renforçant la complicité maître-chien.</p>
+    <p>Choisir de bonnes <strong>friandises pour chien</strong>, c'est trouver l'équilibre entre plaisir, santé et praticité : une composition simple, une taille adaptée et une quantité maîtrisée.</p>
 
-    <p>L'approche responsable combine friandises de qualité premium, préparations maison occasionnelles et alternatives naturelles selon les circonstances. Cette diversité prévient la lassitude tout en optimisant les bénéfices nutritionnels et comportementaux.</p>
+    <p>Alterner friandises de qualité, préparations maison et petits morceaux de légumes évite la lassitude.</p>
 
-    <p>Rappelez-vous que les <strong>friandises chien</strong> constituent un complément alimentaire, non un substitut à une alimentation équilibrée. Leur usage raisonné contribue efficacement à l'éducation positive et au bonheur quotidien de votre compagnon fidèle. La culpabilité n'a pas sa place quand les choix sont éclairés et les quantités maîtrisées.</p>
+    <p>Et gardez la règle des 10 % en tête : les friandises complètent la ration, elles ne la remplacent pas. Si vous en donnez beaucoup pendant une période d'éducation, réduisez un peu sa gamelle. La culpabilité n'a pas sa place quand les choix sont éclairés et les quantités maîtrisées.</p>
   `
 };
 

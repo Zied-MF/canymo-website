@@ -6,11 +6,11 @@ const article = {
   color: '#7a5c1e',
   excerpt: 'Découvrez pourquoi votre chien mange trop vite et comment l\'aider. Dangers pour sa santé, solutions pratiques et conseils d\'experts pour ralentir son alimentation.',
   contentHtml: `
-    <p>Votre <strong>chien mange trop vite</strong> et vous vous inquiétez pour sa santé ? Ce comportement, observé chez près de 40% des chiens domestiques selon l'Association Vétérinaire Française, peut sembler anodin mais cache des risques sérieux. L'ingestion rapide d'aliments peut provoquer des troubles digestifs graves, voire mettre la vie de votre compagnon en danger.</p>
+    <p>Votre <strong>chien mange trop vite</strong> et vous vous inquiétez pour sa santé ? Ce comportement très courant peut sembler anodin, mais il n'est pas sans risque : vomissements, fausses routes et, chez les grands chiens, risque accru de dilatation-torsion de l'estomac.</p>
     
     <p>La vitesse d'alimentation excessive chez le chien n'est pas qu'une simple habitude. Elle trouve ses origines dans des instincts primitifs, des facteurs environnementaux ou des problèmes de santé sous-jacents. Comprendre ces causes est essentiel pour adopter les bonnes solutions.</p>
     
-    <p>Dans cet article, nous explorerons les dangers réels de ce comportement, analyserons ses causes profondes et vous fournirons des stratégies concrètes pour aider votre <strong>chien qui mange trop vite</strong> à adopter un rythme d'alimentation plus sain et sécurisé.</p>
+    <p>Voici pourquoi certains chiens engloutissent leur repas, les risques réels et les solutions concrètes pour les ralentir.</p>
 
     <h2>Pourquoi mon chien mange-t-il trop vite ?</h2>
     
@@ -20,7 +20,7 @@ const article = {
     
     <p>L'instinct de meute pousse le chien à sécuriser sa nourriture rapidement. Dans la nature, celui qui mange le plus vite survit et évite que ses congénères lui volent sa part.</p>
     
-    <p>Certaines races comme les Labradors ou Golden Retrievers présentent une prédisposition génétique à l'ingestion rapide. Leur métabolisme et leur appétit naturellement élevé expliquent en partie ce comportement.</p>
+    <p>Certaines races très gourmandes, comme le Labrador ou le Beagle, y sont particulièrement sujettes. Chez le Labrador, une mutation génétique qui augmente la sensation de faim a même été identifiée.</p>
 
     <h3>Facteurs environnementaux et sociaux</h3>
     
@@ -30,7 +30,7 @@ const article = {
 
     <h3>Problèmes de santé sous-jacents</h3>
     
-    <p>Certaines pathologies comme l'hyperthyroïdie ou le diabète provoquent une faim excessive. Le chien compense en mangeant plus rapidement pour satisfaire ses besoins métaboliques altérés.</p>
+    <p>Certaines maladies, comme le diabète, le syndrome de Cushing ou une mauvaise absorption digestive, provoquent une faim excessive : le chien se jette alors sur sa gamelle.</p>
     
     <p>Les troubles digestifs chroniques peuvent également pousser l'animal à modifier son comportement alimentaire. Une consultation vétérinaire s'impose si ce comportement apparaît soudainement chez un chien adulte.</p>
 
@@ -40,21 +40,21 @@ const article = {
     
     <h3>Dilatation-torsion de l'estomac : un risque mortel</h3>
     
-    <p>La dilatation-torsion d'estomac touche 6% des chiens de grande race selon l'École Vétérinaire de Maisons-Alfort. Cette urgence absolue peut causer la mort en quelques heures sans intervention chirurgicale.</p>
+    <p>La dilatation-torsion de l'estomac touche surtout les grands chiens à thorax profond (Dogue Allemand, Berger Allemand, Saint-Bernard, Setter…). C'est une urgence absolue, mortelle en quelques heures sans chirurgie.</p>
     
-    <p>L'ingestion rapide d'aliments favorise l'accumulation d'air dans l'estomac. La pression exercée peut provoquer une torsion de l'organe, bloquant la circulation sanguine et causant une nécrose tissulaire.</p>
+    <p>Manger vite fait partie des facteurs de risque identifiés, au même titre qu'un seul gros repas par jour, l'effort juste après le repas ou une gamelle surélevée. L'estomac se dilate, puis peut tourner sur lui-même et bloquer la circulation sanguine.</p>
     
     <p>Les symptômes incluent un abdomen gonflé et dur, des tentatives de vomissement sans résultat, une salivation excessive et un état de choc. Une intervention vétérinaire d'urgence est vitale.</p>
 
     <h3>Troubles digestifs et vomissements</h3>
     
-    <p>L'ingestion rapide empêche la mastication correcte des aliments. Les gros morceaux non broyés irritent l'estomac et provoquent des vomissements dans les 30 minutes suivant le repas.</p>
+    <p>En avalant sans mâcher, le chien ingère aussi beaucoup d'air. Il n'est pas rare qu'il régurgite son repas peu après l'avoir avalé.</p>
     
-    <p>La surcharge gastrique perturbe la production d'enzymes digestives. Cette dysfonction entraîne des ballonnements, des flatulences excessives et des douleurs abdominales chroniques.</p>
+    <p>L'air avalé peut aussi provoquer ballonnements, gaz et inconfort digestif.</p>
 
     <h3>Risques d'étouffement et fausse route</h3>
     
-    <p>Un <strong>chien qui mange trop vite</strong> peut s'étouffer avec des croquettes mal mastiquées. Ce risque augmente particulièrement avec les aliments de grande taille ou les os récréatifs.</p>
+    <p>Un chien qui mange trop vite peut aussi s'étouffer. Ce risque augmente particulièrement avec les aliments de grande taille ou les os récréatifs.</p>
     
     <p>La fausse route, où la nourriture pénètre dans les voies respiratoires, peut provoquer une pneumonie par aspiration. Cette complication nécessite un traitement antibiotique prolongé et peut laisser des séquelles pulmonaires.</p>
 
@@ -64,7 +64,7 @@ const article = {
     
     <h3>Gamelles et accessoires spécialisés</h3>
     
-    <p>Les gamelles anti-glouton réduisent la vitesse d'alimentation de 70% selon une étude de l'Université Vétérinaire de Lyon. Leurs reliefs et obstacles forcent le chien à manger par petites bouchées.</p>
+    <p>Les gamelles anti-glouton sont la solution la plus simple : leurs reliefs obligent le chien à attraper ses croquettes par petites bouchées, ce qui allonge nettement la durée du repas.</p>
     
     <p>Les tapis de léchage permettent d'étaler la pâtée ou les aliments humides. Cette technique transforme le repas en activité de recherche, prolongeant naturellement le temps d'alimentation.</p>
     
@@ -79,7 +79,7 @@ const article = {
     
     <p>Diviser la ration quotidienne en 3-4 petits repas réduit la faim et l'urgence alimentaire. Cette approche diminue le volume gastrique à chaque prise et facilite la digestion.</p>
     
-    <p>Espacer les repas de 4-6 heures permet une vidange gastrique complète. Cette régularité stabilise la glycémie et évite les pics de faim excessive qui déclenchent l'ingestion rapide.</p>
+    <p>Des repas réguliers, sans trop longues périodes à jeun, évitent que le chien arrive affamé devant sa gamelle.</p>
 
     <h3>Environnement et conditions de repas</h3>
     
@@ -89,11 +89,11 @@ const article = {
 
     <h2>Techniques d'éducation et de dressage</h2>
     
-    <p>L'éducation permet de modifier durablement le comportement alimentaire du <strong>chien qui mange trop vite</strong>. Des exercices simples et réguliers développent la patience et le contrôle de soi pendant les repas.</p>
+    <p>L'éducation aide aussi à installer plus de calme autour des repas.</p>
     
     <h3>Exercice du "stop" et du "doucement"</h3>
     
-    <p>Enseigner l'ordre "stop" pendant le repas développe le self-control alimentaire. Commencez par interrompre le chien toutes les 30 secondes, puis espacez progressivement les interruptions.</p>
+    <p>Apprenez à votre chien à s'asseoir et attendre calmement avant que la gamelle soit posée. Évitez en revanche de lui retirer sa gamelle ou de l'interrompre pendant qu'il mange : cela peut l'inciter à manger encore plus vite, voire à défendre sa nourriture.</p>
     
     <p>La commande "doucement" s'apprend en récompensant les moments où le chien ralentit naturellement. Utilisez des friandises de haute valeur pour renforcer ce comportement positif.</p>
 
@@ -105,7 +105,7 @@ const article = {
 
     <h2>Alimentation adaptée et choix nutritionnels</h2>
     
-    <p>Le type d'aliment influence directement la vitesse d'ingestion. Certaines textures et tailles de croquettes ralentissent naturellement l'alimentation du <strong>chien qui mange trop vite</strong>.</p>
+    <p>Le type d'aliment joue aussi : certaines textures et tailles de croquettes ralentissent naturellement le repas.</p>
     
     <h3>Taille et forme des croquettes</h3>
     
@@ -117,7 +117,7 @@ const article = {
     
     <p>L'alimentation humide nécessite plus de temps de déglutition. Mélanger pâtée et croquettes crée une texture qui ralentit naturellement la vitesse d'ingestion.</p>
     
-    <p>Ajouter de l'eau tiède aux croquettes sèches les ramollit et augmente leur volume. Cette technique simple réduit la vitesse d'alimentation de 40% selon les observations vétérinaires.</p>
+    <p>Ajouter de l'eau tiède aux croquettes sèches les ramollit et augmente leur volume : une astuce simple, à servir tout de suite pour éviter que la ration ne tourne.</p>
 
     <h2>Questions fréquentes</h2>
 
@@ -139,11 +139,11 @@ const article = {
 
     <h3>Les gamelles anti-glouton sont-elles vraiment efficaces ?</h3>
     
-    <p>Les gamelles anti-glouton réduisent efficacement la vitesse d'ingestion de 60 à 80% selon les études vétérinaires. Leur efficacité dépend du choix du modèle adapté à la taille et au comportement de votre chien.</p>
+    <p>Oui, pour la grande majorité des chiens : elles multiplient souvent la durée du repas. Leur efficacité dépend du choix du modèle adapté à la taille et au comportement de votre chien.</p>
 
     <h2>Conclusion</h2>
     
-    <p>Un <strong>chien qui mange trop vite</strong> présente des risques sérieux pour sa santé, notamment la dilatation-torsion d'estomac qui peut être fatale. Heureusement, des solutions efficaces existent pour corriger ce comportement problématique.</p>
+    <p>Un <strong>chien qui mange trop vite</strong> s'expose à de vrais risques, en particulier la dilatation-torsion de l'estomac chez les grandes races. Heureusement, des solutions efficaces existent pour corriger ce comportement problématique.</p>
     
     <p>L'utilisation d'accessoires spécialisés comme les gamelles anti-glouton, combinée à des modifications des habitudes alimentaires, permet de ralentir significativement l'ingestion. L'éducation et la création d'un environnement calme complètent cette approche globale.</p>
     

@@ -9,7 +9,7 @@ const article = {
   contentHtml: `
 <p>La règle du 3-3-3 est un repère temporel utilisé par les professionnels de l'adoption canine pour décrire les phases d'adaptation d'un chien dans son nouveau foyer. Elle se divise en trois périodes clés : 3 jours de décompression, 3 semaines d'apprentissage et 3 mois d'intégration complète.</p>
 
-<p>Chaque année en France, environ 100 000 chiens sont adoptés en refuge selon la SPA. Beaucoup d'adoptants s'attendent à ce que leur nouveau compagnon soit immédiatement à l'aise, ce qui génère frustration et incompréhension lorsque le chien se montre craintif, distant ou réactif. La règle du 3-3-3 permet de comprendre ce processus naturel et d'accompagner le chien avec patience.</p>
+<p>Chaque année en France, des dizaines de milliers de chiens trouvent une famille en refuge. Beaucoup d'adoptants s'attendent à ce que leur nouveau compagnon soit immédiatement à l'aise, ce qui génère frustration et incompréhension lorsque le chien se montre craintif, distant ou réactif. La règle du 3-3-3 permet de comprendre ce processus naturel et d'accompagner le chien avec patience.</p>
 
 <h2>Qu'est-ce que la règle du 3-3-3 ?</h2>
 

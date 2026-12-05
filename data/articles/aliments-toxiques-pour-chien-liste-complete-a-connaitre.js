@@ -6,13 +6,13 @@ const article = {
   color: '#7a5c1e',
   excerpt: 'Découvrez la liste complète des aliments toxiques pour chien. Guide expert pour protéger votre compagnon des intoxications alimentaires dangereuses.',
   contentHtml: `
-    <p>Chaque année, plus de 180 000 chiens sont victimes d'intoxication alimentaire en France selon les statistiques vétérinaires. Les <strong>aliments toxiques pour chien</strong> représentent l'une des principales causes d'urgences vétérinaires, souvent par méconnaissance des propriétaires.</p>
+    <p>Les <strong>aliments toxiques pour chien</strong> sont une cause fréquente d'urgences vétérinaires, le plus souvent par méconnaissance : un carré de chocolat donné par un enfant, une grappe de raisin restée sur la table, un chewing-gum tombé d'un sac.</p>
     
-    <p>Certains aliments que nous consommons quotidiennement peuvent s'avérer mortels pour nos compagnons à quatre pattes. Le chocolat, les <a href="/blog/nutrition-chien-mythes">raisins</a>, l'ail ou encore l'avocat contiennent des substances que l'organisme canin ne peut pas métaboliser correctement.</p>
+    <p>Certains aliments que nous consommons quotidiennement peuvent s'avérer mortels pour nos compagnons à quatre pattes. Le chocolat, les <a href="/blog/nutrition-chien-mythes">raisins</a>, l'oignon ou le xylitol contiennent des substances que l'organisme du chien élimine mal, ou auxquelles il est particulièrement sensible.</p>
     
     <p>La prévention reste le meilleur remède contre ces accidents domestiques. Connaître précisément quels aliments éviter, comprendre les doses toxiques et identifier les premiers symptômes d'intoxication peut sauver la vie de votre chien.</p>
     
-    <p>Ce guide exhaustif vous présente la liste complète des <strong>aliments toxiques pour chien</strong>, leurs effets sur l'organisme canin, les doses dangereuses et les gestes d'urgence à adopter en cas d'ingestion accidentelle.</p>
+    <p>Voici les principaux aliments dangereux, leurs effets, les ordres de grandeur des doses à risque et les bons réflexes en cas d'ingestion. Les doses citées sont des repères : au moindre doute, appelez votre vétérinaire sans attendre.</p>
 
     <h2>Les Aliments Toxiques pour Chien les Plus Dangereux</h2>
     
@@ -20,25 +20,25 @@ const article = {
 
     <h3>Chocolat et Cacao</h3>
     
-    <p>Le chocolat contient de la théobromine, un alcaloïde que les chiens métabolisent 3 fois plus lentement que les humains. Cette substance s'accumule dans leur organisme et devient toxique à partir de 20 mg par kilo de poids corporel.</p>
+    <p>Le chocolat contient de la théobromine (et un peu de caféine), que le chien élimine beaucoup plus lentement que l'humain. Les premiers signes d'intoxication apparaissent dès environ 20 mg de théobromine par kilo de poids corporel ; à partir de 40 à 60 mg/kg, les troubles cardiaques et nerveux deviennent sérieux.</p>
     
-    <p>Le chocolat noir présente la concentration la plus élevée avec 450 mg de théobromine pour 100g. Pour un chien de 10 kg, seulement 45g de chocolat noir peuvent provoquer une intoxication sévère.</p>
+    <p>Plus un chocolat est riche en cacao, plus il est dangereux : un chocolat noir peut contenir plus de 500 mg de théobromine pour 100 g, le chocolat pâtissier et le cacao en poudre encore davantage, contre environ 200 mg pour 100 g pour le chocolat au lait. Pour un chien de 10 kg, une quarantaine de grammes de chocolat noir suffisent déjà à provoquer des symptômes.</p>
     
-    <p>Les symptômes apparaissent 6 à 12 heures après ingestion : vomissements, diarrhée, hyperactivité, convulsions et troubles cardiaques. Sans traitement vétérinaire rapide, l'issue peut être fatale.</p>
+    <p>Les symptômes apparaissent généralement 2 à 12 heures après l'ingestion : vomissements, diarrhée, agitation, soif, accélération du cœur, tremblements, voire convulsions. Sans traitement vétérinaire rapide, l'issue peut être fatale.</p>
 
     <h3>Raisins et Raisins Secs</h3>
     
-    <p>Les raisins frais et secs provoquent une <a href="/blog/mon-chien-ne-mange-plus-causes-et-quand-sinquieter">insuffisance rénale</a> aiguë chez 50% des chiens exposés selon l'École Nationale Vétérinaire d'Alfort. La substance toxique reste non identifiée, rendant impossible la détermination d'une dose "sûre".</p>
+    <p>Les raisins frais et secs peuvent provoquer une <a href="/blog/mon-chien-ne-mange-plus-causes-et-quand-sinquieter">insuffisance rénale</a> aiguë. Tous les chiens ne réagissent pas, et la sensibilité varie énormément d'un individu à l'autre. L'acide tartrique est aujourd'hui fortement suspecté d'être en cause, mais aucune dose « sûre » n'a pu être établie.</p>
     
-    <p>Même une petite quantité peut s'avérer mortelle : 3 raisins secs ont suffi à intoxiquer gravement un chien de 18 kg documenté dans une étude vétérinaire de 2021.</p>
+    <p>Des intoxications graves ont été décrites après l'ingestion de petites quantités : toute ingestion justifie un appel au vétérinaire.</p>
     
-    <p>L'insuffisance rénale se développe dans les 24 à 72 heures suivant l'ingestion. Les premiers signes incluent léthargie, perte d'appétit et diminution de la production d'urine.</p>
+    <p>L'insuffisance rénale se développe dans les 24 à 72 heures suivant l'ingestion. Des vomissements surviennent souvent dans les premières heures, puis viennent l'abattement, la perte d'appétit et une diminution des urines.</p>
 
     <h3>Ail et Oignon</h3>
     
-    <p>L'ail et l'oignon contiennent des composés soufrés (thiosulfates) qui détruisent les globules rouges canins, provoquant une anémie hémolytique. Cette destruction cellulaire est irréversible une fois déclenchée.</p>
+    <p>L'ail, l'oignon, l'échalote, le poireau et la ciboulette contiennent des composés soufrés qui détruisent les globules rouges du chien et provoquent une anémie. Crus, cuits, en poudre ou dans une sauce, ils restent toxiques.</p>
     
-    <p>La dose toxique d'ail est de 5g par kilo de poids corporel, soit une gousse pour un chien de 10 kg. L'oignon devient dangereux à partir de 15g par kilo, soit un quart d'oignon moyen.</p>
+    <p>Pour l'oignon, des effets apparaissent à partir d'environ 15 à 30 g par kilo, soit un oignon moyen pour un chien de 10 kg. L'ail est encore plus puissant. Attention aussi aux petites quantités répétées sur plusieurs jours (restes de table), dont les effets s'additionnent. Certaines races japonaises, comme l'Akita Inu et le Shiba, y sont plus sensibles.</p>
     
     <p>L'anémie se développe progressivement sur 3 à 5 jours : muqueuses pâles, fatigue extrême, respiration difficile et urine de couleur orange à rouge.</p>
 
@@ -48,25 +48,25 @@ const article = {
 
     <h3>Avocat</h3>
     
-    <p>L'avocat contient de la persine, un antifongique naturel concentré dans la peau, le noyau et les feuilles. Cette substance provoque des troubles digestifs sévères et des difficultés respiratoires chez les chiens sensibles.</p>
+    <p>L'avocat contient de la persine, très toxique pour les oiseaux et certains animaux d'élevage. Le chien y est beaucoup moins sensible, mais la chair, très grasse, peut provoquer des troubles digestifs, voire une pancréatite.</p>
     
-    <p>Le noyau d'avocat présente un double danger : toxicité élevée en persine et risque d'obstruction intestinale nécessitant une intervention chirurgicale d'urgence.</p>
+    <p>Le principal danger est le noyau : avalé, il peut bloquer l'œsophage ou l'intestin et nécessiter une chirurgie en urgence.</p>
     
-    <p>Les symptômes apparaissent 12 à 24 heures après ingestion : vomissements, diarrhée, douleurs abdominales et dans les cas graves, accumulation de liquide autour du cœur.</p>
+    <p>Surveillez vomissements, diarrhée, douleurs abdominales et perte d'appétit dans les heures et jours qui suivent.</p>
 
     <h3>Cerises</h3>
     
-    <p>Les noyaux, tiges et feuilles de cerise contiennent du cyanure d'hydrogène. Cette substance bloque le transport d'oxygène dans le sang, provoquant une asphyxie cellulaire rapide.</p>
+    <p>Les noyaux, tiges et feuilles de cerise contiennent des composés qui libèrent du cyanure lorsqu'ils sont broyés. Le cyanure empêche les cellules d'utiliser l'oxygène.</p>
     
-    <p>Un noyau de cerise broyé libère suffisamment de cyanure pour intoxiquer un chien de 5 kg selon les données toxicologiques vétérinaires. La mastication augmente considérablement les risques de libération.</p>
+    <p>Une cerise avalée entière est rarement grave, mais de nombreux noyaux croqués, surtout par un petit chien, présentent un vrai risque. Les noyaux peuvent aussi provoquer une obstruction intestinale.</p>
     
     <p>L'intoxication au cyanure se manifeste par des muqueuses rouge vif, une respiration haletante, des convulsions et un collapsus cardiovasculaire en quelques heures.</p>
 
     <h3>Champignons Sauvages</h3>
     
-    <p>Plus de 400 espèces de champignons toxiques sont répertoriées en France. Les chiens sont particulièrement attirés par l'odeur de certaines variétés mortelles comme l'amanite phalloïde.</p>
+    <p>De nombreuses espèces de champignons sauvages sont toxiques, et certains chiens les mangent volontiers en promenade, y compris des espèces mortelles comme l'amanite phalloïde.</p>
     
-    <p>L'amanite phalloïde représente 90% des décès par intoxication fongique chez les chiens. Seulement 30g de champignon frais suffisent à tuer un chien de 15 kg selon les centres antipoison vétérinaires.</p>
+    <p>L'amanite phalloïde est responsable de la plupart des intoxications mortelles. Une petite quantité peut suffire à détruire le foie.</p>
     
     <p>Les symptômes évoluent en trois phases : troubles digestifs initiaux, rémission trompeuse de 12-24h, puis défaillance hépatique et rénale irréversible.</p>
 
@@ -76,25 +76,25 @@ const article = {
 
     <h3>Alcool et Boissons Fermentées</h3>
     
-    <p>L'éthanol est 5 fois plus toxique chez les chiens que chez les humains en raison de leur métabolisme hépatique différent. Une concentration de 0,1% d'alcool dans le sang canin provoque déjà une intoxication sévère.</p>
+    <p>L'alcool agit sur le chien comme sur nous, mais son petit gabarit le rend vulnérable à de faibles quantités. Les sources cachées sont nombreuses : fond de verre, cocktail, dessert flambé, et surtout pâte à pain crue, qui fermente dans l'estomac en produisant de l'alcool.</p>
     
-    <p>Une cuillère à soupe de vin (15ml) peut intoxiquer un chien de 5 kg. La bière présente un risque supplémentaire avec le houblon, toxique pour le système nerveux canin.</p>
+    <p>Le houblon, utilisé pour brasser la bière (attention au brassage maison), est lui aussi toxique : il peut provoquer une hyperthermie grave.</p>
     
     <p>L'intoxication éthylique se manifeste par une démarche chancelante, des vomissements, une hypothermie et dans les cas graves, un coma avec dépression respiratoire.</p>
 
     <h3>Café et Théine</h3>
     
-    <p>La caféine appartient à la même famille que la théobromine du chocolat. Elle stimule excessivement le système nerveux et cardiovasculaire canin, provoquant hyperactivité et arythmies cardiaques.</p>
+    <p>La caféine appartient à la même famille que la théobromine du chocolat. Elle surstimule le système nerveux et le cœur du chien.</p>
     
-    <p>La dose toxique de caféine est de 140 mg par kilo de poids corporel. Une tasse de café expresso (40ml) contient 120 mg de caféine, dangereuse pour un chien de moins de 10 kg.</p>
+    <p>Les premiers signes peuvent apparaître dès 10 à 20 mg par kilo, et une dose d'environ 140 mg/kg peut être mortelle. Un expresso contient en général 60 à 100 mg de caféine : assez pour provoquer des symptômes chez un petit chien. Les grains, le marc, les capsules, le thé et les boissons énergisantes sont encore plus concentrés.</p>
     
     <p>Les symptômes incluent agitation extrême, tremblements, hyperthermie, convulsions et troubles du rythme cardiaque pouvant entraîner un arrêt cardiaque.</p>
 
     <h3>Xylitol et Édulcorants</h3>
     
-    <p>Le xylitol provoque une libération massive d'insuline chez les chiens, entraînant une hypoglycémie potentiellement mortelle en 30 minutes. Cette réaction ne se produit pas chez les humains.</p>
+    <p>Le xylitol (E967), présent dans de nombreux chewing-gums et bonbons sans sucre, certains beurres de cacahuète et dentifrices, provoque chez le chien une libération massive d'insuline. L'hypoglycémie peut survenir en 10 à 60 minutes. Cette réaction ne se produit pas chez l'humain.</p>
     
-    <p>Seulement 0,1g de xylitol par kilo de poids corporel déclenche une hypoglycémie sévère. Un chewing-gum sans sucre contient en moyenne 1g de xylitol, dangereux pour un chien de 10 kg.</p>
+    <p>Une hypoglycémie peut survenir dès 0,1 g de xylitol par kilo ; à partir d'environ 0,5 g/kg, le foie peut aussi être gravement atteint. Selon les marques, un chewing-gum peut contenir jusqu'à 1 g de xylitol : un ou deux suffisent à mettre en danger un chien de 10 kg.</p>
     
     <p>L'hypoglycémie se manifeste par une faiblesse soudaine, une démarche chancelante, des vomissements et une perte de conscience rapide nécessitant une intervention vétérinaire immédiate.</p>
 
@@ -104,7 +104,7 @@ const article = {
 
     <h3>Symptômes Généraux à Surveiller</h3>
     
-    <p>Les premiers signes d'intoxication apparaissent généralement dans les 2 à 6 heures suivant l'ingestion. Certaines substances provoquent des symptômes immédiats, d'autres ont un effet retardé de 24 à 48 heures.</p>
+    <p>Les premiers signes d'intoxication apparaissent souvent dans les heures qui suivent l'ingestion. Certaines substances provoquent des symptômes immédiats, d'autres ont un effet retardé de 24 à 48 heures.</p>
     
     <p>Surveillez ces symptômes d'alerte majeurs :</p>
     <ul>
@@ -120,7 +120,7 @@ const article = {
 
     <h3>Premiers Secours et Conduite à Tenir</h3>
     
-    <p>En cas d'ingestion d'<strong>aliments toxiques pour chien</strong>, contactez immédiatement votre vétérinaire ou le centre antipoison vétérinaire : 01 48 93 13 00 (disponible 24h/24).</p>
+    <p>En cas d'ingestion d'un aliment toxique, appelez immédiatement votre vétérinaire ou, en dehors de ses horaires, les urgences vétérinaires les plus proches. Vous pouvez aussi joindre un centre antipoison vétérinaire : le CNITV de Lyon (04 78 87 10 40) ou le CAPAE-Ouest de Nantes (02 40 68 77 40). Enregistrez ces numéros dans votre téléphone dès maintenant.</p>
     
     <p>Actions à entreprendre immédiatement :</p>
     <ul>
@@ -139,7 +139,7 @@ const article = {
 
     <h3>Organisation de la Cuisine et du Garde-Manger</h3>
     
-    <p>Sécurisez systématiquement le stockage des <strong>aliments toxiques pour chien</strong> dans des placards fermés ou en hauteur. Les chiens développent des stratégies surprenantes pour accéder à la nourriture interdite.</p>
+    <p>Rangez les aliments dangereux dans des placards fermés ou en hauteur. Les chiens développent des stratégies surprenantes pour accéder à la nourriture interdite.</p>
     
     <p>Mesures de sécurisation indispensables :</p>
     <ul>
@@ -165,7 +165,7 @@ const article = {
       <li>Utiliser la distraction positive</li>
     </ul>
     
-    <p>Un chien bien éduqué résiste mieux aux tentations alimentaires dangereuses et obéit aux interdictions même en l'absence de surveillance directe.</p>
+    <p>Un chien bien éduqué résiste mieux aux tentations, mais aucun chien n'est fiable à 100 % devant une tablette de chocolat laissée à sa portée : la prévention matérielle reste indispensable.</p>
 
     <h2>Questions Fréquentes</h2>
 
@@ -173,26 +173,26 @@ const article = {
     <p>Contactez immédiatement votre vétérinaire même si votre chien semble normal. La théobromine s'accumule progressivement et les symptômes peuvent apparaître plusieurs heures après ingestion. Le pronostic dépend de la rapidité de prise en charge médicale. Notez le type de chocolat, la quantité et l'heure d'ingestion pour informer le vétérinaire.</p>
 
     <h3>Mon chien peut-il manger des fruits en petite quantité ?</h3>
-    <p>Certains fruits sont totalement interdits même en infime quantité comme les raisins. D'autres comme les pommes sont autorisés sans les pépins qui contiennent du cyanure. Les fruits sûrs incluent la pastèque, la banane et les myrtilles. Consultez toujours la liste des <strong>aliments toxiques pour chien</strong> avant de donner un nouvel aliment.</p>
+    <p>Certains fruits sont totalement interdits même en infime quantité comme les raisins. D'autres, comme les pommes, sont autorisés sans les pépins ni le trognon. Les fruits sûrs incluent la pastèque, la banane et les myrtilles. Vérifiez toujours qu'un aliment est sans danger avant de le donner.</p>
 
     <h3>Combien de temps après ingestion les symptômes apparaissent-ils ?</h3>
-    <p>Les délais varient selon l'aliment toxique : 30 minutes pour le xylitol, 6 à 12 heures pour le chocolat, 12 à 24 heures pour l'ail et l'oignon, jusqu'à 48-72 heures pour les raisins. Certaines substances comme les champignons vénéneux peuvent provoquer une rémission trompeuse avant une dégradation fatale. Ne jamais attendre l'apparition des symptômes pour consulter.</p>
+    <p>Les délais varient selon l'aliment toxique : de 10 à 60 minutes pour le xylitol, 2 à 12 heures pour le chocolat, de 1 à plusieurs jours pour l'anémie due à l'ail et à l'oignon, et 24 à 72 heures pour l'atteinte rénale due aux raisins. Certaines substances comme les champignons vénéneux peuvent provoquer une rémission trompeuse avant une dégradation fatale. Ne jamais attendre l'apparition des symptômes pour consulter.</p>
 
     <h3>Les doses toxiques sont-elles les mêmes pour tous les chiens ?</h3>
-    <p>Non, la toxicité dépend du poids, de l'âge, de l'état de santé et de la sensibilité individuelle du chien. Les chiots, les chiens âgés et les animaux malades présentent une vulnérabilité accrue. Certaines races comme les Akita Inu montrent une sensibilité particulière à certaines substances. Toujours considérer les doses minimales comme référence de sécurité.</p>
+    <p>Non, la toxicité dépend du poids, de l'âge, de l'état de santé et de la sensibilité individuelle du chien. Les chiots, les chiens âgés et les animaux malades présentent une vulnérabilité accrue. Certaines races japonaises, comme l'Akita Inu, sont par exemple plus sensibles à l'oignon et à l'ail. Toujours considérer les doses minimales comme référence de sécurité.</p>
 
     <h3>Peut-on faire vomir un chien qui a ingéré un aliment toxique ?</h3>
     <p>Ne jamais provoquer le vomissement sans avis vétérinaire. Certaines substances causent plus de dégâts en remontant (produits caustiques). Si le chien présente des troubles de conscience, le vomissement peut provoquer une fausse route fatale. Le vétérinaire décidera de la meilleure procédure selon l'aliment ingéré et l'état du chien. Seuls les professionnels disposent des produits sûrs pour déclencher les vomissements.</p>
 
     <h2>Conclusion</h2>
     
-    <p>La connaissance des <strong>aliments toxiques pour chien</strong> constitue un pilier fondamental de la responsabilité du propriétaire canin. Cette liste exhaustive vous arme contre les accidents domestiques qui touchent plus de 180 000 chiens annuellement en France.</p>
+    <p>Connaître les <strong>aliments toxiques pour chien</strong> fait partie des bases pour tout propriétaire : chocolat, raisins, oignon et ail, xylitol, alcool et caféine sont les plus courants dans nos cuisines.</p>
     
     <p>La prévention par la sécurisation du domicile et l'éducation canine reste votre meilleure protection. En cas d'ingestion accidentelle, la rapidité d'intervention détermine le pronostic vital de votre compagnon.</p>
     
-    <p>Gardez toujours à portée les coordonnées de votre vétérinaire et du centre antipoison vétérinaire. Face aux <strong>aliments toxiques pour chien</strong>, mieux vaut une consultation préventive qu'un regret définitif.</p>
+    <p>Gardez toujours à portée de main les coordonnées de votre vétérinaire, des urgences vétérinaires et d'un centre antipoison. Face à une ingestion suspecte, mieux vaut un appel pour rien qu'une prise en charge trop tardive.</p>
     
-    <p>Votre vigilance quotidienne et ces connaissances spécialisées garantissent à votre fidèle compagnon une vie longue et épanouie, à l'abri des dangers alimentaires domestiques.</p>
+    
   `
 };
 

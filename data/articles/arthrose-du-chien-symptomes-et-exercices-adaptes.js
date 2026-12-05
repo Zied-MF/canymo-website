@@ -6,25 +6,25 @@ const article = {
   color: '#7a5c1e',
   excerpt: 'L\'arthrose touche 65% des chiens seniors. Découvrez les symptômes à surveiller et les exercices thérapeutiques pour améliorer le confort de votre compagnon.',
   contentHtml: `
-    <p>L'<strong>arthrose du chien</strong> représente l'une des affections articulaires les plus communes chez nos compagnons à quatre pattes. Cette maladie dégénérative touche environ 65% des chiens âgés de plus de 7 ans selon l'Association Vétérinaire Française. Contrairement aux idées reçues, l'arthrose canine ne concerne pas uniquement les <a href="/blog/chien-senior-adapter-exercice-alimentation-apres-7-ans">chiens seniors</a> : elle peut également affecter les jeunes animaux suite à des traumatismes ou des prédispositions génétiques.</p>
+    <p>L'arthrose du chien représente l'une des affections articulaires les plus communes chez nos compagnons à quatre pattes. On estime souvent qu'environ un chien adulte sur cinq est concerné, et la proportion augmente nettement avec l'âge. Contrairement aux idées reçues, l'arthrose canine ne concerne pas uniquement les <a href="/blog/chien-senior-adapter-exercice-alimentation-apres-7-ans">chiens seniors</a> : elle peut également affecter les jeunes animaux suite à des traumatismes ou des prédispositions génétiques.</p>
 
-    <p>Les conséquences de cette pathologie sur la qualité de vie sont considérables. Un chien arthrosique voit sa mobilité réduite, ressent des douleurs chroniques et peut développer des troubles comportementaux. Heureusement, une prise en charge adaptée incluant des exercices thérapeutiques spécifiques peut considérablement améliorer son confort au quotidien. La clé du succès réside dans une détection précoce des symptômes et la mise en place d'un programme d'activités physiques personnalisé.</p>
+    <p>Les conséquences de cette pathologie sur la qualité de vie sont considérables. Un chien arthrosique voit sa mobilité réduite, ressent des douleurs chroniques et peut développer des troubles comportementaux. Heureusement, l'association d'un traitement contre la douleur, d'un contrôle du poids et d'exercices adaptés améliore nettement son confort. Plus les signes sont repérés tôt, plus cette prise en charge est efficace.</p>
 
     <h2>Comprendre l'arthrose chez le chien</h2>
 
-    <p>L'<strong>arthrose du chien</strong> correspond à une dégénérescence progressive du cartilage articulaire accompagnée d'une inflammation chronique. Ce processus pathologique entraîne une destruction graduelle des structures articulaires, provoquant douleurs et raideurs.</p>
+    <p>L'arthrose est une dégradation progressive du cartilage des articulations, accompagnée d'une inflammation chronique. Ce processus pathologique entraîne une destruction graduelle des structures articulaires, provoquant douleurs et raideurs.</p>
 
-    <p>Les articulations les plus fréquemment touchées sont les hanches (35% des cas), les coudes (28%), les genoux (22%) et la colonne vertébrale (15%) d'après les données de l'École Vétérinaire de Maisons-Alfort. Cette répartition varie selon la race, l'âge et le mode de vie de l'animal.</p>
+    <p>Les articulations les plus souvent touchées sont les hanches, les coudes, les genoux et la colonne vertébrale, selon la race, l'âge et le passé médical du chien.</p>
 
-    <p>Contrairement à l'arthrite qui est principalement inflammatoire, l'arthrose résulte d'une usure mécanique du cartilage. Cette distinction est cruciale pour adapter le traitement et les exercices recommandés.</p>
+    <p>Chez le chien, l'arthrose est très souvent secondaire : elle fait suite à une dysplasie, une rupture de ligament ou un traumatisme qui a déséquilibré l'articulation.</p>
 
     <h3>Facteurs de risque identifiés</h3>
 
-    <p>Plusieurs éléments favorisent le développement de l'<strong>arthrose chez le chien</strong> :</p>
+    <p>Plusieurs éléments favorisent le développement de l'arthrose chez le chien :</p>
 
     <ul>
-      <li><strong>L'âge :</strong> 80% des chiens de plus de 10 ans présentent des signes radiographiques d'arthrose</li>
-      <li><strong>Le surpoids :</strong> Chaque kilogramme supplémentaire augmente de 20% la pression sur les articulations</li>
+      <li><strong>L'âge :</strong> la fréquence de l'arthrose augmente fortement chez les chiens âgés</li>
+      <li><strong>Le surpoids :</strong> chaque kilo en trop surcharge les articulations ; dans une étude de Purina sur des Labradors, ceux nourris avec 25 % de nourriture en moins ont développé de l'arthrose plus tard et moins souvent</li>
       <li><strong>Les prédispositions raciales :</strong> Bergers Allemands, Labradors, Golden Retrievers particulièrement exposés</li>
       <li><strong>Les traumatismes antérieurs :</strong> Fractures, luxations, ruptures ligamentaires</li>
       <li><strong>Les malformations congénitales :</strong> Dysplasie de la hanche ou du coude</li>
@@ -32,9 +32,9 @@ const article = {
 
     <h2>Symptômes de l'arthrose du chien à surveiller</h2>
 
-    <p>La reconnaissance précoce des signes d'<strong>arthrose du chien</strong> permet une prise en charge optimale. Les manifestations cliniques évoluent généralement de façon progressive et insidieuse, rendant le diagnostic parfois difficile.</p>
+    <p>Repérer tôt les signes d'arthrose permet de soulager votre chien plus vite. Les manifestations cliniques évoluent généralement de façon progressive et insidieuse, rendant le diagnostic parfois difficile.</p>
 
-    <p>Les propriétaires observent souvent une diminution de l'activité qu'ils attribuent à tort au vieillissement normal. Cette confusion retarde fréquemment le diagnostic de plusieurs mois selon une étude britannique de 2024.</p>
+    <p>Beaucoup de propriétaires mettent un chien qui ralentit sur le compte de l'âge, alors qu'il a mal : c'est l'une des principales causes de diagnostic tardif.</p>
 
     <h3>Signes locomoteurs caractéristiques</h3>
 
@@ -50,7 +50,7 @@ const article = {
 
     <h3>Changements comportementaux révélateurs</h3>
 
-    <p>L'<strong>arthrose du chien</strong> influence significativement le comportement quotidien :</p>
+    <p>La douleur chronique modifie aussi le comportement :</p>
 
     <ul>
       <li><strong>Réticence à l'exercice :</strong> Refus de monter les escaliers, de sauter dans la voiture</li>
@@ -61,9 +61,9 @@ const article = {
 
     <h2>Diagnostic vétérinaire de l'arthrose canine</h2>
 
-    <p>Le diagnostic de l'<strong>arthrose du chien</strong> repose sur un examen clinique approfondi complété par des examens complémentaires. La précocité du diagnostic conditionne l'efficacité des mesures thérapeutiques mises en place.</p>
+    <p>Le diagnostic repose sur un examen clinique complet, souvent complété par des radios.</p>
 
-    <p>L'examen orthopédique permet d'évaluer la mobilité articulaire, de détecter les zones douloureuses et d'apprécier l'état fonctionnel global. Cette évaluation clinique garde une valeur diagnostique supérieure aux examens d'imagerie selon les recommandations vétérinaires européennes.</p>
+    <p>L'examen orthopédique permet d'évaluer la mobilité articulaire, de détecter les zones douloureuses et d'apprécier l'état fonctionnel global. Les signes à la radio ne reflètent pas toujours l'intensité de la douleur : c'est l'examen clinique qui guide le traitement. Votre vétérinaire pourra notamment vous proposer des anti-inflammatoires ou, depuis quelques années, un anticorps monoclonal anti-NGF en injection mensuelle, qui cible directement la douleur arthrosique.</p>
 
     <h3>Examens complémentaires nécessaires</h3>
 
@@ -78,9 +78,9 @@ const article = {
 
     <h2>Exercices adaptés pour l'arthrose du chien</h2>
 
-    <p>L'exercice thérapeutique représente un pilier fondamental dans la gestion de l'<strong>arthrose du chien</strong>. Un programme d'activité physique adapté maintient la mobilité articulaire, préserve la masse musculaire et limite la progression de la maladie.</p>
+    <p>Bouger reste indispensable à un chien arthrosique. Une activité adaptée entretient la mobilité des articulations et préserve les muscles qui les soutiennent.</p>
 
-    <p>Les études vétérinaires démontrent qu'un chien arthrosique pratiquant des exercices adaptés conserve 40% de mobilité supplémentaire par rapport à un animal sédentaire. Cette différence significative justifie pleinement l'investissement dans un programme de rééducation.</p>
+    <p>Un chien qui ne bouge plus perd du muscle, ce qui fragilise encore ses articulations : c'est un cercle vicieux. Un physiothérapeute vétérinaire peut vous aider à construire un programme adapté.</p>
 
     <h3>Exercices en milieu aquatique</h3>
 
@@ -106,9 +106,9 @@ const article = {
 
     <h2>Gestion quotidienne de l'arthrose canine</h2>
 
-    <p>L'amélioration du confort d'un chien souffrant d'<strong>arthrose</strong> passe par l'adaptation de son environnement et de ses habitudes de vie. Ces modifications simples mais essentielles contribuent significativement à réduire la douleur et préserver l'autonomie.</p>
+    <p>Quelques adaptations simples de la maison et des habitudes réduisent les gestes douloureux et préservent l'autonomie de votre chien.</p>
 
-    <p>Les aménagements du domicile représentent un investissement minimal pour un bénéfice maximal sur la qualité de vie. Une étude comportementale de 2025 souligne l'importance de ces adaptations dans l'acceptation du traitement par l'animal.</p>
+    <p>La plupart coûtent peu et changent beaucoup de choses au quotidien.</p>
 
     <h3>Aménagements du domicile</h3>
 
@@ -122,11 +122,11 @@ const article = {
 
     <h3>Nutrition et supplémentation</h3>
 
-    <p>L'alimentation joue un rôle déterminant dans la gestion de l'<strong>arthrose du chien</strong> :</p>
+    <p>L'alimentation joue aussi un rôle important :</p>
 
     <ul>
-      <li><strong>Contrôle du poids :</strong> Maintien d'une condition corporelle optimale (note de 3/5)</li>
-      <li><strong>Acides gras oméga-3 :</strong> Propriétés anti-inflammatoires, posologie 20-40mg/kg/jour</li>
+      <li><strong>Contrôle du poids :</strong> c'est la mesure la plus efficace ; perdre quelques kilos soulage souvent nettement un chien en surpoids</li>
+      <li><strong>Acides gras oméga-3 :</strong> les compléments les mieux étudiés dans l'arthrose ; demandez la dose à votre vétérinaire</li>
       <li><strong>Glucosamine et chondroïtine :</strong> Soutien du métabolisme cartilagineux</li>
       <li><strong>Antioxydants naturels :</strong> Vitamine E, sélénium, polyphénols</li>
     </ul>
@@ -135,31 +135,31 @@ const article = {
 
     <h3>À quel âge apparaît généralement l'arthrose chez le chien ?</h3>
 
-    <p>L'<strong>arthrose du chien</strong> peut survenir à tout âge, mais elle affecte principalement les animaux de plus de 7 ans. Les statistiques vétérinaires indiquent une prévalence de 20% chez les chiens de 1-7 ans contre 65% après 7 ans. Les grandes races développent souvent des signes plus précocement, dès 4-5 ans, en raison de leur croissance rapide et des contraintes biomécaniques importantes.</p>
+    <p>L'arthrose peut survenir à tout âge, mais elle devient beaucoup plus fréquente avec les années. Les grandes races développent souvent des signes plus précocement, dès 4-5 ans, en raison de leur croissance rapide et des contraintes biomécaniques importantes.</p>
 
     <h3>Les exercices peuvent-ils aggraver l'arthrose de mon chien ?</h3>
 
-    <p>Un programme d'exercices mal adapté peut effectivement aggraver l'<strong>arthrose du chien</strong>, mais l'inactivité est encore plus délétère. L'immobilisation entraîne une fonte musculaire rapide (15% de perte en 2 semaines) et une raideur articulaire irréversible. Les exercices thérapeutiques, dosés et progressifs, maintiennent la mobilité sans surcharger les articulations. La règle d'or consiste à adapter l'intensité aux capacités de l'animal et à surveiller sa réaction post-exercice.</p>
+    <p>Des exercices mal adaptés (sauts, courses, lancers de balle) peuvent effectivement aggraver la douleur, mais l'inactivité est encore pire : elle entraîne une fonte musculaire rapide et une raideur croissante. Les exercices thérapeutiques, dosés et progressifs, maintiennent la mobilité sans surcharger les articulations. La règle d'or consiste à adapter l'intensité aux capacités de l'animal et à surveiller sa réaction post-exercice.</p>
 
     <h3>Combien de temps faut-il pour voir des améliorations avec les exercices ?</h3>
 
-    <p>Les premiers bénéfices des exercices adaptés pour l'<strong>arthrose du chien</strong> apparaissent généralement après 3-4 semaines de pratique régulière. L'amélioration de la mobilité se manifeste d'abord par une réduction de la raideur matinale et une augmentation progressive de l'endurance. Les effets optimaux sont atteints après 8-12 semaines de rééducation selon une étude de l'Université Vétérinaire de Lyon. La constance dans les exercices est cruciale pour maintenir les acquis.</p>
+    <p>Les premiers bénéfices apparaissent généralement après quelques semaines de pratique régulière. L'amélioration de la mobilité se manifeste d'abord par une réduction de la raideur matinale et une augmentation progressive de l'endurance. Comptez plutôt deux à trois mois pour un bénéfice complet. La constance dans les exercices est cruciale pour maintenir les acquis.</p>
 
     <h3>Mon chien peut-il nager en eau froide malgré son arthrose ?</h3>
 
-    <p>La natation en eau froide est déconseillée pour un chien arthrosique car le froid aggrave la raideur articulaire et augmente la douleur. La température idéale de l'eau pour l'hydrothérapie se situe entre 28-32°C. Si vous n'avez accès qu'à des plans d'eau naturels, limitez les séances à 5-10 minutes maximum et réchauffez immédiatement votre chien après la sortie. Les centres de rééducation canine proposent des bassins chauffés spécialement conçus pour l'<strong>arthrose du chien</strong>.</p>
+    <p>La natation en eau froide est déconseillée pour un chien arthrosique car le froid aggrave la raideur articulaire et augmente la douleur. La température idéale de l'eau pour l'hydrothérapie se situe entre 28-32°C. Si vous n'avez accès qu'à des plans d'eau naturels, limitez les séances à 5-10 minutes maximum et réchauffez immédiatement votre chien après la sortie. Les centres de rééducation canine proposent des bassins chauffés, plus adaptés.</p>
 
     <h3>Faut-il continuer les exercices lors des poussées douloureuses ?</h3>
 
-    <p>Durant les phases inflammatoires aiguës de l'<strong>arthrose du chien</strong>, il convient de réduire l'intensité des exercices sans les arrêter complètement. Privilégiez les mobilisations passives douces et les exercices en décharge (hydrothérapie) pendant 3-5 jours. L'application de chaud avant l'exercice et de froid après peut aider à gérer l'inflammation. Si la douleur persiste au-delà de 48 heures malgré le repos relatif, consultez rapidement votre vétérinaire pour adapter le traitement médical.</p>
+    <p>Pendant les poussées douloureuses, il convient de réduire l'intensité des exercices sans les arrêter complètement. Privilégiez les mobilisations passives douces et les exercices en décharge (hydrothérapie) pendant 3-5 jours. L'application de chaud avant l'exercice et de froid après peut aider à gérer l'inflammation. Si la douleur persiste au-delà de 48 heures malgré le repos relatif, consultez rapidement votre vétérinaire pour adapter le traitement médical.</p>
 
     <h2>Conclusion</h2>
 
-    <p>L'<strong>arthrose du chien</strong> représente un défi thérapeutique majeur qui nécessite une approche globale et personnalisée. La reconnaissance précoce des symptômes, couplée à un programme d'exercices adaptés, peut considérablement améliorer la qualité de vie de nos compagnons arthrosiques.</p>
+    <p>L'arthrose du chien ne se guérit pas, mais elle se soulage très bien. Repérer tôt les signes, traiter la douleur, contrôler le poids et proposer des exercices adaptés permet à la plupart des chiens arthrosiques de garder une bonne qualité de vie.</p>
 
-    <p>Les données scientifiques actuelles confirment que l'exercice thérapeutique constitue l'un des piliers les plus efficaces dans la gestion de cette pathologie. Combiné aux aménagements du quotidien et à un suivi vétérinaire régulier, il permet de préserver l'autonomie et le bien-être de l'animal sur le long terme.</p>
+    <p>Les aménagements de la maison et un suivi vétérinaire régulier complètent cette prise en charge.</p>
 
-    <p>N'hésitez pas à consulter votre vétérinaire dès l'apparition des premiers signes d'<strong>arthrose chez votre chien</strong>. Une prise en charge précoce multipliera les chances de succès et offrira à votre compagnon les meilleures conditions pour vieillir en harmonie.</p>
+    <p>Consultez votre vétérinaire dès les premiers signes : un chien qui a mal ne se plaint pas toujours, mais il change sa façon de bouger.</p>
   `
 };
 

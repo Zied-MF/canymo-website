@@ -154,7 +154,7 @@ const article = {
 
 <h3>Chiens seniors (7 ans et plus)</h3>
 
-<p>Les chiens âgés conservent un besoin d'exercice mais leur capacité diminue. L'<a href="/blog/arthrose-chien-symptomes-exercices-adaptes">arthrose</a> touche environ 80 % des chiens de plus de 8 ans.</p>
+<p>Les chiens âgés conservent un besoin d'exercice mais leur capacité diminue. L'<a href="/blog/arthrose-chien-symptomes-exercices-adaptes">arthrose</a> devient très fréquente avec l'âge.</p>
 
 <ul>
   <li>Réduire la durée de 20 à 30 % par rapport à l'âge adulte</li>

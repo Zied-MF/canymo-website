@@ -7,7 +7,7 @@ const article = {
   excerpt:
     "Votre chien est en surpoids ? Découvrez les dangers de l'obésité canine et les solutions concrètes (alimentation, exercice, suivi vétérinaire) pour retrouver son poids de forme.",
   contentHtml: `
-<p>Un chien est considéré en surpoids lorsque son poids dépasse de 10 à 20 % son poids idéal. Au-delà de 20 %, on parle d'obésité canine. En France, environ 40 % des chiens présentent un excès de poids selon les estimations vétérinaires. Cette condition affecte directement la santé et l'espérance de vie de l'animal.</p>
+<p>Un chien est considéré en surpoids lorsque son poids dépasse de 10 à 20 % son poids idéal. Au-delà de 20 %, on parle d'obésité canine. C'est devenu très fréquent : aux États-Unis, 59 % des chiens examinés par un vétérinaire en 2022 étaient en surpoids ou obèses (Association for Pet Obesity Prevention), et les estimations disponibles en France vont dans le même sens. Cette condition affecte directement la santé et l'espérance de vie de l'animal.</p>
 
 <p>Le surpoids chez le chien n'est pas un problème esthétique. Il s'agit d'une pathologie qui peut réduire l'espérance de vie de 2 ans en moyenne et favoriser l'apparition de maladies chroniques. Cet article présente les causes, les risques associés et les solutions concrètes pour aider un chien à retrouver son poids de forme.</p>
 
@@ -46,7 +46,7 @@ const article = {
 
 <h2>Quels sont les dangers du surpoids chez le chien ?</h2>
 
-<p>Le surpoids réduit l'espérance de vie d'un chien de 1,8 à 2,5 ans selon une étude menée sur 50 000 chiens par l'université de Liverpool en 2019. Les conséquences sur la santé sont multiples et concernent plusieurs systèmes de l'organisme.</p>
+<p>Le surpoids peut réduire l'espérance de vie d'un chien jusqu'à 2 ans et demi, selon une étude de l'Université de Liverpool et du centre Waltham (2019) portant sur plus de 50 000 chiens. Les conséquences sur la santé sont multiples et concernent plusieurs systèmes de l'organisme.</p>
 
 <h3>Problèmes articulaires et locomoteurs</h3>
 
@@ -82,7 +82,7 @@ const article = {
 </ul>
 
 <blockquote>
-  <p><strong>À retenir</strong> : Un chien obèse a 50 % de risques supplémentaires de développer une insuffisance cardiaque congestive.</p>
+  <p><strong>À retenir</strong> : Chaque kilo en trop fait travailler davantage le cœur, les poumons et les articulations, et accentue l'intolérance à l'effort et à la chaleur.</p>
 </blockquote>
 
 <h2>Quelles sont les causes du surpoids chez le chien ?</h2>
@@ -94,7 +94,7 @@ const article = {
 <p>La suralimentation est la cause principale du surpoids canin. Elle prend plusieurs formes :</p>
 
 <ul>
-  <li><strong>Portions trop importantes</strong> : les recommandations des fabricants sont souvent surestimées de 20 à 30 %</li>
+  <li><strong>Portions trop importantes</strong> : les quantités indiquées sur les paquets sont souvent trop généreuses pour un chien peu actif ou stérilisé</li>
   <li><strong>Friandises excessives</strong> : une friandise de 30 calories pour un chien de 10 kg équivaut à un croissant pour un humain adulte</li>
   <li><strong>Restes de table</strong> : ces aliments sont généralement trop riches en graisses et en sel</li>
   <li><strong>Alimentation à volonté</strong> : sans régulation, certains chiens consomment jusqu'à 40 % de calories en excès</li>
@@ -223,11 +223,11 @@ const article = {
 
 <h3>La stérilisation fait-elle grossir les chiens ?</h3>
 
-<p>La stérilisation réduit le métabolisme de base de 20 à 30 % et peut augmenter l'appétit. Un chien stérilisé a donc besoin de moins de calories qu'avant l'opération. Sans ajustement de la ration alimentaire, la prise de poids survient dans les 2 à 6 mois suivant la stérilisation chez environ 40 % des chiens opérés.</p>
+<p>La stérilisation réduit le métabolisme de base de 20 à 30 % et peut augmenter l'appétit. Un chien stérilisé a donc besoin de moins de calories qu'avant l'opération. Sans ajustement de la ration, la prise de poids est fréquente dans les mois qui suivent l'opération.</p>
 
 <h2>Conclusion</h2>
 
-<p>Le surpoids chez le chien est une condition fréquente qui affecte la santé et réduit l'espérance de vie de l'animal. Avec environ 40 % des chiens concernés en France, cette problématique nécessite une prise de conscience des propriétaires.</p>
+<p>Le surpoids chez le chien est une condition fréquente qui affecte la santé et réduit l'espérance de vie de l'animal. Très fréquent, il passe pourtant souvent inaperçu aux yeux des propriétaires.</p>
 
 <p>La bonne nouvelle : l'obésité canine est réversible. Une alimentation contrôlée, une augmentation progressive de l'exercice et un suivi vétérinaire régulier permettent à la plupart des chiens de retrouver leur poids de forme en quelques mois.</p>
 

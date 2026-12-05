@@ -6,19 +6,19 @@ const article = {
   color: '#7a5c1e',
   excerpt: 'Découvrez pourquoi votre chien ne veut pas marcher et les solutions pratiques pour résoudre ce problème comportemental ou médical.',
   contentHtml: `
-    <p>Votre <strong>chien ne veut pas marcher</strong> et refuse de bouger lors des promenades ? Ce comportement frustrant touche 23% des propriétaires de chiens selon une étude vétérinaire de 2025. Les causes peuvent être multiples : problèmes de santé, stress, peur, ou simple têtuterie.</p>
+    <p>Votre <strong>chien ne veut pas marcher</strong> et refuse de bouger lors des promenades ? Ce comportement est frustrant, mais il a presque toujours une raison : douleur, fatigue, peur ou mauvaise expérience avec la laisse. Le simple « entêtement » est en réalité rarement en cause.</p>
     
     <p>Comprendre les raisons derrière ce refus de marcher est essentiel pour apporter la bonne solution. Un chien qui s'arrête subitement ou refuse d'avancer peut exprimer un malaise physique, une anxiété ou un apprentissage défaillant de la laisse.</p>
     
-    <p>Dans cet article, nous explorerons les principales causes médicales et comportementales qui expliquent pourquoi un <strong>chien ne veut pas marcher</strong>. Vous découvrirez des solutions pratiques et efficaces, validées par des vétérinaires comportementalistes, pour retrouver des promenades agréables avec votre compagnon.</p>
+    <p>Voici les principales causes, médicales et comportementales, et les solutions pour retrouver des promenades agréables.</p>
 
     <h2>Principales causes médicales d'un chien qui ne veut pas marcher</h2>
     
-    <p>Les problèmes de santé représentent 41% des cas de refus de marche chez le chien. Une douleur articulaire, musculaire ou des coussinets peut expliquer cette réticence soudaine.</p>
+    <p>Quand le refus est soudain, pensez d'abord à la douleur : articulations, muscles, dos ou coussinets.</p>
 
     <h3>Problèmes articulaires et musculaires</h3>
     
-    <p>L'arthrose touche 65% des chiens de plus de 7 ans selon l'Association Vétérinaire Française. Cette maladie dégénérative provoque des douleurs qui s'intensifient avec l'exercice. Les signes révélateurs incluent une boiterie légère, une raideur matinale ou une réticence à monter les escaliers.</p>
+    <p>L'arthrose, très fréquente chez les chiens âgés, provoque des douleurs qui s'accentuent à l'effort. Les signes révélateurs incluent une boiterie légère, une raideur matinale ou une réticence à monter les escaliers.</p>
     
     <p>La dysplasie de la hanche affecte particulièrement les grandes races comme le Berger Allemand ou le Labrador. Cette malformation articulaire génère des douleurs chroniques qui découragent l'activité physique.</p>
 
@@ -42,11 +42,11 @@ const article = {
 
     <h2>Causes comportementales : quand un chien ne veut pas marcher par peur</h2>
     
-    <p>Les troubles comportementaux expliquent 35% des cas de refus de marche. La socialisation insuffisante, les traumatismes passés ou l'anxiété peuvent bloquer totalement un chien.</p>
+    <p>Quand aucune cause médicale n'est trouvée, la peur est souvent en jeu : socialisation insuffisante, mauvaise expérience passée ou anxiété peuvent bloquer complètement un chien.</p>
 
     <h3>Peur de l'environnement extérieur</h3>
     
-    <p>Un chien mal socialisé durant ses 3 premiers mois peut développer des phobies durables. Les bruits de circulation, la foule ou d'autres animaux deviennent alors sources de stress paralysant.</p>
+    <p>Un chiot qui n'a pas été habitué aux bruits et à l'agitation de la ville pendant ses premiers mois peut développer des peurs durables. Les bruits de circulation, la foule ou d'autres animaux deviennent alors sources de stress paralysant.</p>
     
     <p>Cette peur se manifeste par :</p>
     <ul>
@@ -70,7 +70,7 @@ const article = {
 
     <h2>Solutions pratiques pour encourager un chien qui ne veut pas marcher</h2>
     
-    <p>La résolution du problème nécessite une approche progressive et bienveillante. 78% des chiens réapprennent à marcher normalement avec des méthodes positives selon une étude comportementale de 2024.</p>
+    <p>La solution passe par une approche progressive et bienveillante. Avec des méthodes positives, la plupart des chiens retrouvent le plaisir de se promener.</p>
 
     <h3>Consultation vétérinaire prioritaire</h3>
     
@@ -92,7 +92,7 @@ const article = {
 
     <h3>Utilisation d'équipements adaptés</h3>
     
-    <p>Remplacez le collier par un harnais anti-traction qui répartit mieux la pression. Ce matériel réduit l'inconfort et donne plus de contrôle sans douleur.</p>
+    <p>Remplacez le collier par un harnais bien ajusté, qui ne comprime pas le cou.</p>
     
     <p>Pour les chiens anxieux, les bandanas ou gilets apaisants aux phéromones peuvent réduire le stress durant les sorties.</p>
 
@@ -114,7 +114,7 @@ const article = {
 
     <h3>Maintien d'une condition physique adaptée</h3>
     
-    <p>Adaptez l'exercice à l'âge, la race et l'état de santé de votre chien. Un animal en surpoids ou déconditionnée se fatigue plus vite et peut développer une aversion à l'effort.</p>
+    <p>Adaptez l'exercice à l'âge, la race et l'état de santé de votre chien. Un animal en surpoids ou peu entraîné se fatigue plus vite et peut développer une aversion à l'effort.</p>
     
     <p>Les chiens seniors bénéficient d'exercices courts mais réguliers plutôt que de longues randonnées épuisantes.</p>
 
@@ -133,7 +133,7 @@ const article = {
     <p>La rééducation prend généralement 2 à 8 semaines selon la cause et la gravité du problème. Les troubles comportementaux récents se résolvent plus rapidement que les phobies installées depuis des mois. La régularité des exercices et la patience du propriétaire influencent directement la vitesse de récupération.</p>
 
     <h3>Peut-on forcer un chien à marcher quand il refuse ?</h3>
-    <p>Non, forcer un chien aggrave systématiquement le problème et peut causer des blessures. La contrainte physique renforce les associations négatives avec la promenade. Privilégiez toujours la motivation positive et l'encouragement pour restaurer l'envie naturelle de marcher.</p>
+    <p>Non, forcer un chien aggrave presque toujours le problème et peut le blesser. La contrainte physique renforce les associations négatives avec la promenade. Privilégiez toujours la motivation positive et l'encouragement pour restaurer l'envie naturelle de marcher.</p>
 
     <h3>Quels sont les signes qui distinguent une cause médicale d'un problème comportemental ?</h3>
     <p>Les causes médicales s'accompagnent souvent de boiterie, de léchage excessif des pattes, ou de changements dans les habitudes alimentaires. Les problèmes comportementaux se manifestent plutôt par des signes de stress : tremblements, halètements, ou tentatives de fuite. Seul un vétérinaire peut établir un diagnostic définitif.</p>
@@ -143,9 +143,9 @@ const article = {
 
     <h2>Conclusion</h2>
     
-    <p>Un <strong>chien ne veut pas marcher</strong> pour des raisons variées allant des problèmes de santé aux troubles comportementaux. L'identification précise de la cause permet d'adapter la solution la plus efficace pour résoudre durablement le problème.</p>
+    <p>Quand un <strong>chien ne veut pas marcher</strong>, les raisons vont de la douleur à la peur. L'identification précise de la cause permet d'adapter la solution la plus efficace pour résoudre durablement le problème.</p>
     
-    <p>La patience, le renforcement positif et l'accompagnement vétérinaire constituent les piliers d'une rééducation réussie. Chaque chien progresse à son rythme, mais 85% retrouvent une marche normale avec un accompagnement approprié.</p>
+    <p>La patience, le renforcement positif et l'accompagnement vétérinaire constituent les piliers d'une rééducation réussie. Chaque chien progresse à son rythme, mais la grande majorité retrouve le plaisir de marcher avec un accompagnement adapté.</p>
     
     <p>N'hésitez jamais à consulter un professionnel si le comportement persiste. Un diagnostic précoce et des conseils personnalisés maximisent les chances de succès pour retrouver des promenades agréables avec votre compagnon.</p>
   `

@@ -6,45 +6,43 @@ const article = {
   color: '#7a5c1e',
   excerpt: 'Découvrez tout sur la santé du Cavalier King Charles : maladies courantes, poids idéal, besoins d\'exercice et conseils préventifs pour votre compagnon.',
   contentHtml: `
-    <p>Le <strong>Cavalier King Charles santé</strong> est une préoccupation majeure pour les propriétaires de cette race adorable mais fragile. Ces petits épagneuls au tempérament doux sont malheureusement prédisposés à plusieurs affections spécifiques qui nécessitent une attention particulière.</p>
+    <p>La <strong>santé du Cavalier King Charles</strong> est le premier sujet d'inquiétude des propriétaires de cette race adorable mais fragile. Ces petits épagneuls au tempérament doux sont malheureusement prédisposés à plusieurs affections spécifiques qui nécessitent une attention particulière.</p>
     
-    <p>Avec une espérance de vie moyenne de 12 à 15 ans, le Cavalier King Charles Spaniel peut vivre une vie épanouie à condition de bénéficier des soins appropriés. La surveillance de son poids, l'adaptation de son activité physique et la prévention des maladies héréditaires constituent les piliers d'une santé optimale.</p>
+    <p>Son espérance de vie se situe le plus souvent entre 9 et 14 ans, et la façon dont on gère son poids, son activité et son suivi vétérinaire pèse lourd dans la balance. La surveillance de son poids, l'adaptation de son activité physique et la prévention des maladies héréditaires constituent les piliers d'une santé optimale.</p>
     
-    <p>Cet article vous guide à travers tous les aspects essentiels de la <strong>Cavalier King Charles santé</strong> : des pathologies <a href="/blog/age-chien-sante">cardiaques</a> aux troubles neurologiques, en passant par la gestion du poids et les recommandations d'exercice. Vous découvrirez également les signes d'alerte à surveiller et les mesures préventives à adopter pour préserver le bien-être de votre compagnon tout au long de sa vie.</p>
+    <p>Ce guide passe en revue les points à connaître : des pathologies <a href="/blog/age-chien-sante">cardiaques</a> aux troubles neurologiques, en passant par la gestion du poids et les recommandations d'exercice. Vous découvrirez également les signes d'alerte à surveiller et les mesures préventives à adopter pour préserver le bien-être de votre compagnon tout au long de sa vie.</p>
 
-    <h2>Les principales maladies du Cavalier King Charles santé</h2>
+    <h2>Les principales maladies du Cavalier King Charles</h2>
     
-    <p>Le Cavalier King Charles Spaniel présente une prédisposition génétique à plusieurs affections graves. Selon les études vétérinaires, <strong>95% des Cavaliers développent une maladie cardiaque avant l'âge de 10 ans</strong>, ce qui en fait la race la plus touchée par les problèmes cardiovasculaires.</p>
+    <p>Le Cavalier King Charles Spaniel est génétiquement prédisposé à plusieurs affections graves, au premier rang desquelles une maladie cardiaque : <strong>la quasi-totalité des Cavaliers finissent par développer une atteinte de la valve mitrale</strong>, souvent bien plus tôt que les autres races.</p>
     
     <h3>Maladies cardiaques : le fléau de la race</h3>
     
-    <p>La maladie valvulaire mitrale représente la pathologie cardiaque la plus fréquente chez cette race. Elle affecte <strong>50% des Cavaliers dès l'âge de 5 ans</strong> et pratiquement tous les individus de plus de 10 ans selon le Kennel Club britannique.</p>
+    <p>La maladie valvulaire mitrale représente la pathologie cardiaque la plus fréquente chez cette race. On estime qu'environ la moitié des Cavaliers ont déjà un souffle cardiaque vers 5 ans, et presque tous après 10 ans.</p>
     
-    <p>Les symptômes incluent une toux persistante, un essoufflement rapide et une intolérance à l'effort. Un suivi cardiologique annuel dès l'âge de 2 ans est recommandé par l'Association Vétérinaire Européenne de Cardiologie.</p>
+    <p>Les symptômes incluent une toux persistante, un essoufflement rapide et une intolérance à l'effort. Une auscultation cardiaque chaque année, dès le plus jeune âge, permet de repérer le souffle avant les premiers symptômes.</p>
     
-    <p>La cardiomyopathie dilatée constitue la seconde affection cardiaque la plus courante. Elle touche principalement les mâles entre 4 et 8 ans, avec une prévalence de 8% selon les données du Collège Européen de Médecine Vétérinaire Interne.</p>
+        <h3>Troubles neurologiques spécifiques</h3>
     
-    <h3>Troubles neurologiques spécifiques</h3>
-    
-    <p>La syringomyélie affecte <strong>70% des Cavaliers King Charles</strong> selon l'Université de Cambridge. Cette malformation congénitale provoque la formation de cavités remplies de liquide dans la moelle épinière.</p>
+    <p>La plupart des Cavaliers ont une malformation de l'arrière du crâne (malformation de type Chiari) qui peut entraîner une <strong>syringomyélie</strong> : la formation de cavités remplies de liquide dans la moelle épinière. Elle est très fréquente à l'IRM chez les chiens adultes, même si beaucoup ne présentent aucun symptôme.</p>
     
     <p>Les signes cliniques incluent des grattages excessifs sans raison apparente, une sensibilité au toucher au niveau du cou et des douleurs cervicales. Le diagnostic nécessite un IRM, examen coûteux mais indispensable.</p>
     
-    <p>L'épilepsie idiopathique touche environ 5% de la population selon l'Association Française de Neurologie Vétérinaire. Les crises apparaissent généralement entre 6 mois et 6 ans, nécessitant un traitement médicamenteux à vie.</p>
+    <p>La race est aussi concernée par l'épilepsie idiopathique, dont les crises apparaissent en général entre 6 mois et 6 ans et demandent souvent un traitement au long cours.</p>
     
     <h3>Problèmes ophtalmologiques fréquents</h3>
     
-    <p>La cataracte héréditaire se manifeste chez <strong>15% des Cavaliers avant l'âge de 8 ans</strong>. Le dépistage génétique des reproducteurs permet de réduire significativement cette incidence.</p>
+    <p>La cataracte héréditaire peut apparaître dès le jeune âge. Le dépistage oculaire des reproducteurs aide à limiter sa transmission.</p>
     
-    <p>L'atrophie progressive de la rétine et le glaucome complètent le tableau des affections oculaires courantes. Un examen ophtalmologique annuel est recommandé dès l'âge de 2 ans.</p>
+    <p>D'autres affections oculaires, comme la sécheresse de l'œil ou les anomalies de la rétine, sont aussi décrites dans la race. Un examen ophtalmologique annuel est recommandé dès l'âge de 2 ans.</p>
 
-    <h2>Poids idéal et gestion nutritionnelle du Cavalier King Charles santé</h2>
+    <h2>Poids idéal et alimentation du Cavalier King Charles</h2>
     
-    <p>Le maintien d'un poids optimal constitue un facteur clé pour préserver la <strong>Cavalier King Charles santé</strong>. Un <a href="/blog/labrador-exercice-alimentation-gestion-poids">surpoids</a> aggrave considérablement les problèmes cardiaques déjà présents chez cette race.</p>
+    <p>Garder un Cavalier à son poids idéal est l'un des leviers les plus efficaces pour sa santé. Un <a href="/blog/labrador-exercice-alimentation-gestion-poids">surpoids</a> aggrave considérablement les problèmes cardiaques déjà présents chez cette race.</p>
     
     <h3>Standards de poids selon l'âge</h3>
     
-    <p>Le poids idéal d'un Cavalier adulte se situe entre <strong>5,5 et 8,5 kg selon le standard FCI</strong>. Les femelles pèsent généralement 500g à 1kg de moins que les mâles de même lignée.</p>
+    <p>Le poids idéal d'un Cavalier adulte se situe entre <strong>5,5 et 8,5 kg selon le standard FCI</strong>. Les femelles sont souvent un peu plus légères que les mâles.</p>
     
     <p>Voici les repères de poids par tranche d'âge :</p>
     <ul>
@@ -54,27 +52,27 @@ const article = {
       <li><strong>12 mois :</strong> 5,5 à 8 kg (poids adulte atteint)</li>
     </ul>
     
-    <p>Un écart de plus de 15% par rapport à ces valeurs nécessite un ajustement alimentaire. La pesée mensuelle permet un suivi précis de l'évolution pondérale.</p>
+    <p>Ces repères varient selon les lignées : si votre chiot s'en écarte nettement, parlez-en à votre vétérinaire. Une pesée par mois suffit pour suivre son évolution.</p>
     
     <h3>Besoins nutritionnels spécifiques</h3>
     
-    <p>Les besoins énergétiques d'un Cavalier adulte s'élèvent à <strong>60 à 80 kcal par kg de poids corporel</strong> selon l'Association Française de Nutrition Animale. Cette valeur varie selon l'âge, l'activité et l'état de santé.</p>
+    <p>Un Cavalier adulte a besoin d'environ <strong>60 à 80 kcal par kilo de poids corporel</strong> et par jour, selon son âge, son activité et son état de santé.</p>
     
-    <p>Les chiottes en croissance nécessitent 90 à 120 kcal/kg, tandis que les seniors (plus de 8 ans) se contentent de 50 à 65 kcal/kg. L'adaptation de la ration évite les déséquilibres nutritionnels.</p>
+    <p>Les chiots en croissance ont des besoins plus élevés par kilo, tandis que les seniors moins actifs en ont moins. La ration doit donc être revue à chaque étape de vie.</p>
     
-    <p>Les acides gras oméga-3 (EPA/DHA) soutiennent la santé cardiaque. Un apport de 40 mg/kg de poids corporel est recommandé par le Collège Américain de Médecine Vétérinaire Interne.</p>
+    <p>Les acides gras oméga-3 (EPA/DHA) sont souvent conseillés aux chiens cardiaques. Demandez la dose adaptée à votre vétérinaire, surtout si votre chien suit déjà un traitement.</p>
     
     <h3>Prévention de l'obésité</h3>
     
-    <p><strong>35% des Cavaliers King Charles présentent un surpoids</strong> selon l'enquête nationale de l'Ordre des Vétérinaires français. Cette tendance s'explique par leur appétit développé et leur sédentarité croissante.</p>
+    <p>Le Cavalier fait partie des races qui prennent facilement du poids : il est gourmand, sait réclamer, et vit souvent en appartement avec des sorties limitées.</p>
     
     <p>La méthode de notation corporelle (Body Condition Score) permet d'évaluer objectivement l'état d'embonpoint. Un score de 3/5 correspond au poids idéal, avec les côtes facilement palpables sous une fine couche de graisse.</p>
     
     <p>La distribution de la ration en 2 à 3 repas quotidiens améliore la digestion et limite les variations glycémiques. L'utilisation de gamelles anti-glouton ralentit la prise alimentaire.</p>
 
-    <h2>Besoins en activité physique pour optimiser la Cavalier King Charles santé</h2>
+    <h2>Quelle activité physique pour un Cavalier King Charles ?</h2>
     
-    <p>L'exercice régulier contribue significativement à maintenir une bonne <strong>Cavalier King Charles santé</strong>. Cependant, les spécificités cardiaques de cette race nécessitent une approche adaptée de l'activité physique.</p>
+    <p>L'exercice régulier est indispensable au Cavalier, mais sa fragilité cardiaque impose de doser l'effort.</p>
     
     <h3>Recommandations d'exercice par âge</h3>
     
@@ -104,15 +102,15 @@ const article = {
     
     <p>Les signes d'intolérance à l'effort incluent un halètement excessif persistant plus de 10 minutes après l'arrêt, des muqueuses bleutées et une léthargie inhabituelle. Ces manifestations nécessitent un bilan cardiologique complet.</p>
     
-    <p>La mesure de la fréquence cardiaque au repos (70 à 120 battements/minute chez l'adulte sain) constitue un indicateur fiable de la condition physique. Une augmentation de plus de 20% peut révéler un problème cardiaque naissant.</p>
+    <p>Un indicateur simple à suivre à la maison : la fréquence respiratoire pendant le sommeil. Comptez les respirations sur une minute quand votre chien dort profondément. Chez un chien cardiaque, une valeur qui dépasse régulièrement 30 par minute doit vous amener à appeler votre vétérinaire.</p>
 
     <h2>Prévention et suivi médical spécialisé</h2>
     
-    <p>La prévention reste le meilleur moyen de préserver la <strong>Cavalier King Charles santé</strong> sur le long terme. Un protocole de surveillance adapté permet de détecter précocement les affections courantes de cette race.</p>
+    <p>Les maladies de la race ne se préviennent pas toutes, mais la plupart se repèrent tôt avec un suivi régulier, ce qui change la prise en charge.</p>
     
     <h3>Calendrier de dépistage recommandé</h3>
     
-    <p>Le suivi préventif commence dès l'âge de 12 mois avec un bilan cardiologique complet. <strong>80% des problèmes cardiaques détectés précocement bénéficient d'un meilleur pronostic</strong> selon l'European College of Veterinary Internal Medicine.</p>
+    <p>Le suivi commence dès la première année avec une auscultation cardiaque. Repérer un souffle tôt permet de surveiller l'évolution du cœur et de démarrer un traitement au bon moment.</p>
     
     <p>Le calendrier de surveillance optimal comprend :</p>
     <ul>
@@ -126,11 +124,11 @@ const article = {
     
     <h3>Traitements préventifs et curatifs</h3>
     
-    <p>Les inhibiteurs de l'enzyme de conversion (IEC) prescrits précocement ralentissent l'évolution de l'insuffisance cardiaque. Le pimobendane améliore la qualité de vie des chiens en stade avancé.</p>
+    <p>Pour la maladie mitrale, le pimobendane, prescrit lorsque le cœur commence à grossir mais avant les symptômes, retarde l'apparition de l'insuffisance cardiaque (étude EPIC, 2016). D'autres médicaments s'ajoutent lorsque l'insuffisance est déclarée.</p>
     
-    <p>Pour la syringomyélie, les corticoïdes et la gabapentine soulagent la douleur neuropathique. Dans les cas sévères, la chirurgie de décompression crânio-cervicale offre de bons résultats chez 70% des patients selon l'Université Vétérinaire de Londres.</p>
+    <p>Pour la syringomyélie, les corticoïdes et la gabapentine soulagent la douleur neuropathique. Dans les cas sévères, une chirurgie de décompression peut être proposée par un neurologue vétérinaire.</p>
     
-    <p>Les compléments nutritionnels riches en antioxydants (vitamine E, sélénium) et en acides gras oméga-3 soutiennent la fonction cardiaque. L'efficacité de ces suppléments est documentée dans plusieurs études cliniques récentes.</p>
+    <p>Les compléments (oméga-3, antioxydants) peuvent accompagner le traitement, mais ne le remplacent jamais.</p>
 
     <h2>Questions fréquentes</h2>
     
@@ -149,13 +147,13 @@ const article = {
     <h3>Les problèmes de santé du Cavalier sont-ils tous héréditaires ?</h3>
     <p>La majorité des affections courantes (maladies cardiaques, syringomyélie, cataracte) ont une composante génétique forte. C'est pourquoi il est essentiel de choisir un éleveur qui effectue les dépistages recommandés sur ses reproducteurs.</p>
 
-    <h2>Conclusion : Préserver la Cavalier King Charles santé au quotidien</h2>
+    <h2>Conclusion : préserver la santé de votre Cavalier au quotidien</h2>
     
-    <p>La <strong>Cavalier King Charles santé</strong> nécessite une approche proactive et informée de la part des propriétaires. Bien que cette race présente des prédispositions importantes à diverses pathologies, une surveillance adaptée et des soins préventifs permettent d'optimiser la qualité de vie de ces compagnons exceptionnels.</p>
+    <p>La <strong>santé du Cavalier King Charles</strong> demande des propriétaires attentifs. La race est prédisposée à des maladies sérieuses, en particulier cardiaques, mais un suivi régulier permet de les repérer tôt et de préserver longtemps sa qualité de vie.</p>
     
     <p>La gestion du poids, l'adaptation de l'activité physique et le respect du calendrier de dépistage constituent les piliers d'une stratégie de santé efficace. La collaboration étroite avec un vétérinaire expérimenté dans les spécificités de cette race s'avère indispensable pour détecter précocement les affections courantes.</p>
     
-    <p>Malgré les défis liés à la <strong>Cavalier King Charles santé</strong>, ces chiens peuvent vivre une vie épanouie et prolongée grâce aux avancées thérapeutiques récentes. L'investissement dans les soins préventifs et la surveillance régulière représente la meilleure garantie pour profiter pleinement de la compagnie de ces épagneuls au tempérament si attachant.</p>
+    <p>Un poids maîtrisé, des sorties régulières mais sans excès et une auscultation cardiaque chaque année : c'est la base pour profiter longtemps de ce compagnon au tempérament si attachant.</p>
   `
 };
 

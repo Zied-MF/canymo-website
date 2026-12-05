@@ -150,7 +150,7 @@ const article = {
 
 <h3>Le contrôle du poids</h3>
 
-<p>L'obésité est le principal problème de santé évitable chez le chien adulte. Elle touche 40 % des chiens en France et réduit l'espérance de vie de 2 ans en moyenne.</p>
+<p>L'obésité est le principal problème de santé évitable chez le chien adulte. Elle est très fréquente et peut réduire l'espérance de vie jusqu'à 2 ans et demi selon une étude de l'Université de Liverpool (2019).</p>
 
 <p>Indicateurs d'un poids sain :</p>
 
@@ -247,8 +247,8 @@ const article = {
 <p>Les maladies les plus courantes chez le chien très âgé sont :</p>
 
 <ul>
-  <li><strong><a href="/blog/arthrose-chien-symptomes-exercices-adaptes">Arthrose</a></strong> : touche 80 % des chiens de plus de 8 ans, traitement multimodal (anti-inflammatoires, physiothérapie, suppléments)</li>
-  <li><strong>Insuffisance rénale chronique</strong> : 10 % des chiens de plus de 10 ans, détectable par bilan sanguin</li>
+  <li><strong><a href="/blog/arthrose-chien-symptomes-exercices-adaptes">Arthrose</a></strong> : très fréquente chez le chien âgé, traitement multimodal (anti-inflammatoires, physiothérapie, suppléments)</li>
+  <li><strong>Insuffisance rénale chronique</strong> : fréquente chez le chien âgé, détectable par bilan sanguin et urinaire</li>
   <li><strong>Insuffisance cardiaque</strong> : surtout chez les petites races (maladie valvulaire)</li>
   <li><strong>Tumeurs</strong> : 50 % des chiens de plus de 10 ans développent un cancer</li>
   <li><strong>Dysfonctionnement cognitif</strong> : équivalent canin de la maladie d'Alzheimer, touche 28 % des chiens de 11-12 ans et 68 % des chiens de 15-16 ans</li>

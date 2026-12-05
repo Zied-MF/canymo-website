@@ -7,7 +7,7 @@ const article = {
   excerpt:
     "Croquettes, viande crue, restes de table : découvrez 5 idées reçues sur l'alimentation du chien et ce que dit vraiment la science vétérinaire.",
   contentHtml: `
-<p>La nutrition canine fait l'objet de nombreuses croyances transmises entre propriétaires de chiens. Certaines de ces idées reçues sont non seulement fausses mais peuvent nuire à la santé de l'animal. Une enquête menée par l'American Kennel Club en 2022 révèle que 67 % des propriétaires de chiens croient en au moins un mythe alimentaire concernant leur animal.</p>
+<p>La nutrition canine fait l'objet de nombreuses croyances transmises entre propriétaires de chiens. Certaines de ces idées reçues sont non seulement fausses mais peuvent nuire à la santé de l'animal.</p>
 
 <p>Cet article examine 5 mythes répandus sur l'alimentation du chien et présente les données scientifiques et vétérinaires qui les contredisent. L'objectif est de fournir des repères fiables pour nourrir son chien de manière adaptée à ses besoins réels.</p>
 
@@ -79,7 +79,7 @@ const article = {
 
 <h2>Mythe n°3 : Le chien peut manger les restes de table</h2>
 
-<p>Cette pratique est déconseillée par les vétérinaires. Les <a href="/blog/aliments-toxiques-chien-liste-complete">restes de table</a> sont souvent trop salés, trop gras et peuvent contenir des aliments toxiques pour le chien. Le Centre Antipoison Animal de l'École Nationale Vétérinaire d'Alfort reçoit environ 20 000 appels par an, dont 15 % concernent des intoxications alimentaires.</p>
+<p>Cette pratique est déconseillée par les vétérinaires. Les <a href="/blog/aliments-toxiques-chien-liste-complete">restes de table</a> sont souvent trop salés, trop gras et peuvent contenir des aliments toxiques pour le chien. Les intoxications alimentaires font d'ailleurs partie des motifs d'appel fréquents des centres antipoison vétérinaires.</p>
 
 <h3>Les aliments toxiques pour le chien</h3>
 
@@ -163,7 +163,7 @@ const article = {
 <p>La littérature scientifique documente plusieurs risques liés au BARF :</p>
 
 <ul>
-  <li><strong>Contamination bactérienne</strong> : une étude néerlandaise (2018) a détecté des Salmonelles dans 20 % des échantillons de viande crue pour chiens, et E. coli dans 28 %</li>
+  <li><strong>Contamination bactérienne</strong> : une étude néerlandaise (2018) a détecté des Salmonelles dans 20 % des échantillons de viande crue pour chiens, et des E. coli O157, dangereuses pour l'humain, dans près d'un quart</li>
   <li><strong>Transmission à l'humain</strong> : les chiens nourris au BARF excrètent des bactéries pathogènes dans leurs selles pendant 7 jours après un repas contaminé</li>
   <li><strong>Déséquilibres nutritionnels</strong> : 60 % des rations BARF maison analysées présentent des carences (calcium, zinc, vitamines) selon une étude de l'Université de Munich</li>
   <li><strong>Risques osseux</strong> : perforation œsophagienne ou intestinale, obstruction, fractures dentaires</li>

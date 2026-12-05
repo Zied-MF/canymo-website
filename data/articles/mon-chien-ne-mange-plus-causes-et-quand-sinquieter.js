@@ -6,21 +6,21 @@ const article = {
   color: '#7a5c1e',
   excerpt: 'Découvrez pourquoi votre chien ne mange plus, les causes possibles et les signaux d\'alarme qui nécessitent une consultation vétérinaire urgente.',
   contentHtml: `
-    <p>Voir son chien refuser sa gamelle peut être particulièrement inquiétant pour tout propriétaire attentionné. L'<strong>anorexie canine</strong> touche environ 15% des chiens au moins une fois dans leur vie selon les données vétérinaires. Cette situation peut avoir de multiples origines, allant du simple caprice alimentaire à des problèmes de santé plus sérieux.</p>
+    <p>Voir son chien refuser sa gamelle est toujours inquiétant. La perte d'appétit (ou <strong>anorexie</strong>, en langage vétérinaire) est pourtant un motif de consultation fréquent, aux causes très variées : simple stress, douleur dentaire, trouble digestif ou maladie plus sérieuse.</p>
 
-    <p>Contrairement aux humains qui peuvent jeûner plusieurs jours sans danger, un <strong>chien ne mange plus</strong> pendant 48h nécessite une attention particulière. Les chiots, chiens âgés et animaux de petite taille sont encore plus vulnérables face à cette situation. Comprendre les causes possibles et savoir identifier les signaux d'alarme vous permettra de réagir rapidement et efficacement.</p>
+    <p>Quand votre <strong>chien ne mange plus</strong> depuis 48 heures, il faut s'en occuper sérieusement. Les chiots, chiens âgés et animaux de petite taille sont encore plus vulnérables face à cette situation. Comprendre les causes possibles et savoir identifier les signaux d'alarme vous permettra de réagir rapidement et efficacement.</p>
 
-    <p>Dans cet article, nous explorerons les différentes raisons qui peuvent expliquer pourquoi votre compagnon boude sa nourriture, les symptômes associés à surveiller, et les moments où une consultation vétérinaire devient indispensable pour préserver sa santé.</p>
+    <p>Voici les causes possibles, les symptômes qui doivent vous alerter et les délais au-delà desquels il faut consulter.</p>
 
-    <h2>Les principales causes quand un chien ne mange plus</h2>
+    <h2>Pourquoi un chien ne mange plus : les principales causes</h2>
 
-    <p><strong>Les problèmes de santé représentent 60% des cas d'anorexie canine</strong> selon une étude menée par l'Association Française des Vétérinaires. Les causes peuvent être classées en trois catégories principales : médicales, comportementales et environnementales.</p>
+    <p><strong>Un chien qui arrête brutalement de manger a souvent une raison médicale</strong>, mais pas toujours. On distingue trois grandes familles de causes : médicales, comportementales et environnementales.</p>
 
     <h3>Causes médicales fréquentes</h3>
 
     <p>Les troubles digestifs constituent la première cause d'anorexie chez le chien. Une inflammation de l'estomac, des intestins ou du foie peut provoquer une perte d'appétit immédiate. Les infections bactériennes ou virales affectent également l'envie de manger.</p>
 
-    <p>Les <a href="/blog/age-chien-sante">problèmes dentaires</a> touchent près de 80% des chiens de plus de 3 ans. Une dent cassée, une gingivite ou un abcès rendent la mastication douloureuse. Le chien associe alors la douleur à l'acte de manger et évite sa gamelle.</p>
+    <p>Les <a href="/blog/age-chien-sante">problèmes dentaires</a> concernent une grande majorité des chiens adultes, souvent dès 3 ans. Une dent cassée, une gingivite ou un abcès rendent la mastication douloureuse. Le chien associe alors la douleur à l'acte de manger et évite sa gamelle.</p>
 
     <p>D'autres pathologies peuvent expliquer cette perte d'appétit :</p>
     
@@ -36,7 +36,7 @@ const article = {
 
     <p>Le stress représente une cause majeure d'anorexie chez nos compagnons. Un déménagement, l'arrivée d'un nouvel animal, ou l'absence du maître peuvent perturber l'appétit. Les chiens sont des animaux sensibles aux changements d'environnement.</p>
 
-    <p>La dépression canine, bien que moins documentée que chez l'humain, existe réellement. Elle se manifeste notamment par une perte d'intérêt pour la nourriture accompagnée d'une baisse d'activité générale.</p>
+    <p>Un deuil (perte d'un compagnon animal ou humain) ou un changement important de vie peut aussi entraîner un abattement et une perte d'intérêt pour la nourriture.</p>
 
     <h2>Comment identifier les signaux d'alarme</h2>
 
@@ -71,9 +71,9 @@ const article = {
 
     <h3>Délais critiques selon l'âge et la taille</h3>
 
-    <p>Les petits chiens (moins de 10 kg) développent plus rapidement une hypoglycémie. Leurs réserves de glycogène s'épuisent en 12 à 18 heures. Les races toy comme le Yorkshire ou le Chihuahua nécessitent une surveillance renforcée.</p>
+    <p>Les petits chiens, et surtout les chiots de races toy, peuvent faire une hypoglycémie s'ils restent sans manger : leurs réserves sont faibles. Les races toy comme le Yorkshire ou le Chihuahua nécessitent une surveillance renforcée.</p>
 
-    <p>Les chiens seniors (plus de 7 ans) présentent souvent des pathologies sous-jacentes. Leur système immunitaire affaibli tolère moins bien le jeûne prolongé. Une consultation précoce permet d'éviter les complications.</p>
+    <p>Chez les chiens âgés, une perte d'appétit révèle plus souvent une maladie sous-jacente (reins, foie, tumeur, douleur). Une consultation précoce permet d'éviter les complications.</p>
 
     <p>Délais de consultation recommandés :</p>
 
@@ -89,7 +89,7 @@ const article = {
 
     <p>Certaines circonstances transforment l'anorexie en urgence vitale. La suspicion d'ingestion d'un corps étranger, les signes de torsion gastrique ou l'état de choc nécessitent une intervention immédiate sans attendre.</p>
 
-    <p>La torsion-dilatation gastrique touche principalement les grands chiens. L'estomac se dilate et se retourne, bloquant la circulation sanguine. Sans chirurgie d'urgence, l'issue peut être fatale en quelques heures.</p>
+    <p>La dilatation-torsion de l'estomac touche surtout les grands chiens à thorax profond. Ventre gonflé, efforts pour vomir sans rien rendre, agitation : c'est une urgence absolue, à traiter dans l'heure.</p>
 
     <h2>Solutions pratiques pour stimuler l'appétit</h2>
 
@@ -97,7 +97,7 @@ const article = {
 
     <h3>Modifications alimentaires efficaces</h3>
 
-    <p>Réchauffez légèrement la nourriture pour en libérer les arômes. La température idéale se situe autour de 37-40°C, proche de la température corporelle. Cette astuce simple augmente l'attractivité de l'aliment de 70% selon les études comportementales.</p>
+    <p>Réchauffez légèrement la pâtée, autour de la température corporelle : les arômes se libèrent et l'odeur devient plus attirante pour un chien qui a peu d'appétit. Vérifiez qu'elle n'est pas brûlante.</p>
 
     <p>Variez les textures en proposant de la nourriture humide si votre chien mange habituellement des croquettes. L'ajout d'un peu de bouillon de poulet sans sel peut également stimuler l'intérêt pour la gamelle.</p>
 
@@ -136,7 +136,7 @@ const article = {
 
     <h3>Combien de temps un chien peut-il rester sans manger ?</h3>
 
-    <p>Un chien adulte en bonne santé peut jeûner 3 à 5 jours sans danger mortel, mais il est recommandé de consulter un vétérinaire après 48 heures sans prise alimentaire. Les chiots, chiens âgés et de petite taille nécessitent une intervention plus rapide, généralement sous 24 heures. Le jeûne prolongé peut entraîner une hypoglycémie, une déshydratation et un affaiblissement du système immunitaire.</p>
+    <p>Un chien adulte en bonne santé supporte un ou deux jours de jeûne, mais il est recommandé de consulter un vétérinaire au-delà de 48 heures sans manger, ou plus tôt si d'autres symptômes apparaissent. Les chiots, chiens âgés et de petite taille nécessitent une intervention plus rapide, généralement sous 24 heures. Le jeûne prolongé peut entraîner une hypoglycémie, une déshydratation et un affaiblissement du système immunitaire.</p>
 
     <h3>Mon chien boit mais ne mange plus, est-ce grave ?</h3>
 
@@ -156,11 +156,11 @@ const article = {
 
     <h2>Conclusion</h2>
 
-    <p>Quand un <strong>chien ne mange plus</strong>, cette situation nécessite une évaluation attentive des circonstances et des symptômes associés. Les causes peuvent être multiples, allant du simple stress temporaire aux pathologies nécessitant une intervention médicale urgente.</p>
+    <p>Quand un <strong>chien ne mange plus</strong>, il faut regarder attentivement le contexte et les symptômes qui accompagnent ce refus. Les causes peuvent être multiples, allant du simple stress temporaire aux pathologies nécessitant une intervention médicale urgente.</p>
 
     <p>La règle des 48 heures constitue un repère fiable pour la plupart des chiens adultes, mais les chiots, seniors et petits chiens requièrent une surveillance plus rapprochée. L'observation attentive des signes accompagnateurs permet de distinguer une situation bénigne d'une urgence vétérinaire.</p>
 
-    <p>N'hésitez jamais à contacter votre vétérinaire en cas de doute. Une consultation précoce permet souvent d'éviter les complications et de rassurer rapidement sur l'état de santé de votre compagnon. Votre vigilance et votre réactivité constituent les meilleures garanties pour préserver le bien-être de votre chien.</p>
+    <p>N'hésitez jamais à contacter votre vétérinaire en cas de doute. Une consultation précoce permet souvent d'éviter les complications et de rassurer rapidement sur l'état de santé de votre compagnon. </p>
   `
 };
 

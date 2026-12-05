@@ -5,6 +5,8 @@ import HowItWorks from '@/components/HowItWorks/HowItWorks'
 import Features from '@/components/Features/Features'
 import EarlyBird from '@/components/EarlyBird/EarlyBird'
 import CTAFinal from '@/components/CTAFinal/CTAFinal'
+import Marquee from '@/components/Marquee/Marquee'
+import MotionProvider from '@/components/Motion/MotionProvider'
 
 const Stats = dynamic(() => import('@/components/Stats/Stats'))
 
@@ -16,14 +18,15 @@ const homeBreadcrumb = {
 
 export default function Home() {
   return (
-    <>
+    <MotionProvider>
       <StructuredData data={homeBreadcrumb} />
       <Hero />
       <Stats />
+      <Marquee />
       <HowItWorks />
       <Features />
       <EarlyBird />
       <CTAFinal />
-    </>
+    </MotionProvider>
   )
 }

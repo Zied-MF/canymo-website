@@ -1,0 +1,23 @@
+.root {
+  display: block;
+}
+
+.line {
+  display: block;
+}
+
+.mask {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+  /* room for descenders and italic overhang */
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+  padding-right: 0.04em;
+}
+
+.word {
+  display: inline-block;
+  transform-origin: left bottom;
+  will-change: transform;
+}

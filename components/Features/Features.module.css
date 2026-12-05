@@ -1,26 +1,27 @@
 .section {
-  padding: 120px 0;
+  padding: 140px 0;
   background: var(--green-dark);
   position: relative;
   overflow: hidden;
+  border-radius: 48px 48px 0 0;
 }
 
-.section::before {
-  content: '';
+.glow {
   position: absolute;
-  top: -100px;
+  top: -200px;
   left: 50%;
+  width: 1000px;
+  height: 500px;
   transform: translateX(-50%);
-  width: 800px;
-  height: 300px;
-  background: radial-gradient(ellipse, rgba(201, 168, 76, 0.06) 0%, transparent 70%);
+  background: radial-gradient(ellipse, rgba(201, 168, 76, 0.16) 0%, transparent 65%);
   pointer-events: none;
 }
 
 .container {
-  max-width: 1100px;
+  position: relative;
+  max-width: var(--max-width);
   margin: 0 auto;
-  padding: 0 24px;
+  padding: 0 var(--px);
 }
 
 .header {
@@ -29,74 +30,334 @@
 }
 
 .eyebrow {
-  display: inline-block;
-  font-size: 0.82rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.78rem;
   font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.14em;
   color: var(--gold);
-  margin-bottom: 16px;
-  opacity: 0.8;
+  margin-bottom: 20px;
+}
+
+.eyebrow::before,
+.eyebrow::after {
+  content: '';
+  width: 28px;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.6;
 }
 
 .title {
-  font-size: clamp(2rem, 4vw, 2.8rem);
-  font-weight: 700;
+  font-size: clamp(2.3rem, 4.6vw, 3.6rem);
+  font-weight: 600;
   color: var(--cream);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
 }
 
 .accent {
   color: var(--gold);
+  font-style: italic;
+  font-weight: 400;
 }
 
+/* ---- Bento grid ---- */
 .grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   gap: 20px;
 }
 
+.wide { grid-column: span 3; }
+.tall { grid-column: span 2; }
+
 .card {
-  background: rgba(255, 250, 244, 0.04);
+  --x: 50%;
+  --y: 50%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 32px;
+  min-height: 340px;
+  background: rgba(255, 250, 244, 0.035);
   border: 1px solid rgba(255, 250, 244, 0.08);
-  border-radius: 24px;
-  padding: 36px 32px;
-  transition: background 0.3s ease, transform 0.25s ease, border-color 0.3s ease;
-  cursor: default;
+  border-radius: 28px;
+  padding: 36px;
+  overflow: hidden;
+  isolation: isolate;
+  transition: border-color 0.4s ease;
 }
 
-.card:hover {
-  background: rgba(255, 250, 244, 0.08);
-  border-color: rgba(255, 250, 244, 0.15);
-  transform: translateY(-3px);
+/* spotlight */
+.card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(420px circle at var(--x) var(--y), rgba(201, 168, 76, 0.13), transparent 60%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+/* spotlight on border */
+.card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: radial-gradient(300px circle at var(--x) var(--y), rgba(201, 168, 76, 0.7), transparent 60%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  pointer-events: none;
+}
+
+.card:hover::before,
+.card:hover::after {
+  opacity: 1;
+}
+
+.wide {
+  flex-direction: row;
+  align-items: flex-end;
+}
+
+.wide .cardText {
+  flex: 1;
+}
+
+.wide .visual {
+  flex: 1;
 }
 
 .iconBox {
-  width: 60px;
-  height: 60px;
-  border-radius: 16px;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.7rem;
-  margin-bottom: 20px;
+  margin-bottom: 24px;
+  background: rgba(201, 168, 76, 0.14);
+  color: var(--gold);
+  border: 1px solid rgba(201, 168, 76, 0.25);
 }
 
 .cardTitle {
-  font-size: 1.15rem;
-  font-weight: 700;
+  font-size: 1.4rem;
+  font-weight: 600;
   color: var(--cream);
-  margin-bottom: 10px;
+  margin-bottom: 12px;
 }
 
 .cardDesc {
-  font-size: 0.92rem;
+  font-size: 0.94rem;
   color: var(--cream);
   opacity: 0.6;
   line-height: 1.7;
+  max-width: 380px;
 }
 
-@media (max-width: 640px) {
+.visual {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+/* Activity bars */
+.bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  height: 160px;
+  width: 100%;
+  max-width: 260px;
+}
+
+.bar,
+.barActive {
+  flex: 1;
+  height: 100%;
+  border-radius: 8px;
+  transform-origin: bottom;
+}
+
+.bar {
+  background: rgba(255, 250, 244, 0.12);
+}
+
+.barActive {
+  background: linear-gradient(180deg, var(--gold), #a3852f);
+  box-shadow: 0 0 30px rgba(201, 168, 76, 0.4);
+}
+
+/* Ration ring */
+.ring {
+  position: relative;
+  width: 140px;
+  height: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ring svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.ringTrack {
+  fill: none;
+  stroke: rgba(255, 250, 244, 0.1);
+  stroke-width: 6;
+}
+
+.ringFill {
+  fill: none;
+  stroke: var(--gold);
+  stroke-width: 6;
+  stroke-linecap: round;
+}
+
+.ringLabel {
+  text-align: center;
+  color: var(--cream);
+}
+
+.ringLabel strong {
+  display: block;
+  font-family: var(--font-fraunces), serif;
+  font-size: 1.6rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.ringLabel span {
+  font-size: 0.72rem;
+  opacity: 0.55;
+}
+
+/* Breed number */
+.breedBig {
+  font-family: var(--font-fraunces), serif;
+  font-size: clamp(5rem, 9vw, 7.5rem);
+  font-weight: 400;
+  line-height: 0.85;
+  letter-spacing: -0.05em;
+  color: transparent;
+  -webkit-text-stroke: 1.5px rgba(201, 168, 76, 0.6);
+  transition: color 0.5s ease;
+}
+
+.breedBig span {
+  font-style: italic;
+}
+
+.card:hover .breedBig {
+  color: var(--gold);
+}
+
+/* Weather chips */
+.weather {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  max-width: 300px;
+}
+
+.weatherChip {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255, 250, 244, 0.07);
+  border: 1px solid rgba(255, 250, 244, 0.1);
+  border-radius: 16px;
+  padding: 12px 14px;
+  color: var(--cream);
+}
+
+.weatherChip strong {
+  display: block;
+  font-size: 0.86rem;
+}
+
+.weatherChip span {
+  font-size: 0.72rem;
+  opacity: 0.6;
+}
+
+.weatherChipGold {
+  background: rgba(201, 168, 76, 0.14);
+  border-color: rgba(201, 168, 76, 0.3);
+  margin-left: 24px;
+}
+
+.weatherSun,
+.weatherCheck {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 1 !important;
+  font-size: 1rem !important;
+}
+
+.weatherSun {
+  background: rgba(255, 170, 60, 0.2);
+  color: #ffb547;
+}
+
+.weatherCheck {
+  background: var(--gold);
+  color: var(--green-dark);
+  font-weight: 700;
+}
+
+@media (max-width: 960px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .wide { grid-column: span 2; }
+  .tall { grid-column: span 1; }
+}
+
+@media (max-width: 680px) {
+  .section {
+    padding: 100px 0;
+    border-radius: 32px 32px 0 0;
+  }
+
   .grid {
     grid-template-columns: 1fr;
+  }
+
+  .wide,
+  .tall {
+    grid-column: span 1;
+  }
+
+  .wide {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .card {
+    padding: 28px;
+    min-height: 0;
   }
 }

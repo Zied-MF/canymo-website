@@ -9,6 +9,7 @@ const fraunces = Fraunces({
   variable: '--font-fraunces',
   display: 'swap',
   weight: ['400', '600', '700'],
+  style: ['normal', 'italic'],
 })
 
 const dmSans = DM_Sans({

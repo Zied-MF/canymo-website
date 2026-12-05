@@ -1,82 +1,64 @@
 'use client'
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef } from 'react'
+import { animate, m, useInView } from 'motion/react'
+import { EASE } from '@/components/Motion/Reveal'
 import styles from './Stats.module.css'
 
-function useCountUp(target, decimals = 0, isVisible) {
-  const [val, setVal] = useState(0)
-  useEffect(() => {
-    if (!isVisible) return
-    let startTime = null
-    const duration = 2200
-    const step = (timestamp) => {
-      if (!startTime) startTime = timestamp
-      const progress = Math.min((timestamp - startTime) / duration, 1)
-      const eased = 1 - Math.pow(1 - progress, 3)
-      setVal(parseFloat((eased * target).toFixed(decimals)))
-      if (progress < 1) requestAnimationFrame(step)
-    }
-    requestAnimationFrame(step)
-  }, [isVisible, target, decimals])
-  return val
-}
-
-function StatItem({ prefix, value, suffix, label, decimals = 0, delay }) {
+function Counter({ value, decimals = 0 }) {
   const ref = useRef(null)
-  const [visible, setVisible] = useState(false)
-  const count = useCountUp(value, decimals, visible)
+  const inView = useInView(ref, { once: true, amount: 0.6 })
 
   useEffect(() => {
-    const el = ref.current
-    if (!el) return
-    const observer = new IntersectionObserver(
-      ([entry]) => { if (entry.isIntersecting) { setVisible(true); observer.unobserve(el) } },
-      { threshold: 0.3 }
-    )
-    observer.observe(el)
-    return () => observer.disconnect()
-  }, [])
+    if (!inView) return
+    const controls = animate(0, value, {
+      duration: 2.2,
+      ease: [0.22, 1, 0.36, 1],
+      onUpdate: (v) => {
+        if (ref.current) {
+          ref.current.textContent = v.toFixed(decimals).replace('.', ',')
+        }
+      },
+    })
+    return () => controls.stop()
+  }, [inView, value, decimals])
 
-  const display = decimals > 0 ? count.toFixed(decimals).replace('.', ',') : Math.floor(count)
-
-  return (
-    <div
-      ref={ref}
-      className={`${styles.item} ${visible ? styles.visible : ''}`}
-      style={{ transitionDelay: `${delay}ms` }}
-    >
-      <div className={styles.number}>
-        {prefix}{display}{suffix}
-      </div>
-      <div className={styles.label}>{label}</div>
-    </div>
-  )
+  // Server-render the final value so crawlers and no-JS users see it.
+  return <span ref={ref}>{value.toFixed(decimals).replace('.', ',')}</span>
 }
+
+const stats = [
+  { value: 59, suffix: '%', label: 'des chiens en France sont en surpoids' },
+  { value: 200, suffix: '+', label: 'races canines reconnues et supportées' },
+  { value: 2.5, decimals: 1, suffix: ' ans', label: 'de vie gagnés grâce à un suivi adapté' },
+]
 
 export default function Stats() {
   return (
     <section className={styles.section}>
       <div className={styles.container}>
-        <StatItem
-          value={59}
-          suffix="%"
-          label="des chiens en France sont en surpoids"
-          delay={0}
-        />
-        <div className={styles.divider} />
-        <StatItem
-          value={200}
-          suffix="+"
-          label="races canines reconnues et supportées"
-          delay={150}
-        />
-        <div className={styles.divider} />
-        <StatItem
-          value={2.5}
-          decimals={1}
-          suffix=" ans"
-          label="de vie gagnés grâce à un suivi adapté"
-          delay={300}
-        />
+        {stats.map((s, i) => (
+          <m.div
+            key={s.label}
+            className={styles.item}
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.5 }}
+            transition={{ duration: 0.9, ease: EASE, delay: i * 0.12 }}
+          >
+            <div className={styles.number}>
+              <Counter value={s.value} decimals={s.decimals} />
+              <span className={styles.suffix}>{s.suffix}</span>
+            </div>
+            <m.div
+              className={styles.rule}
+              initial={{ scaleX: 0 }}
+              whileInView={{ scaleX: 1 }}
+              viewport={{ once: true }}
+              transition={{ duration: 1.2, ease: EASE, delay: 0.3 + i * 0.12 }}
+            />
+            <div className={styles.label}>{s.label}</div>
+          </m.div>
+        ))}
       </div>
     </section>
   )

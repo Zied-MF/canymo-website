@@ -46,8 +46,10 @@ export default function ArticleHero({ title, date, excerpt, color, image, catego
               alt={image.alt}
               fill
               priority
+              fetchPriority="high"
+              loading="eager"
               sizes="100vw"
-              quality={70}
+              quality={55}
               className={styles.mediaImg}
               style={{ objectPosition: image.position }}
             />

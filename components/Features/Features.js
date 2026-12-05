@@ -1,4 +1,5 @@
 'use client'
+import Image from 'next/image'
 import { m } from 'motion/react'
 import Reveal, { EASE } from '@/components/Motion/Reveal'
 import SplitText from '@/components/Motion/SplitText'
@@ -109,6 +110,11 @@ const features = [
     desc: 'Chaque race a ses besoins propres. Un Border Collie ne se promène pas comme un Bouledogue. Canymo adapte tout automatiquement.',
     Visual: ActivityVisual,
     size: 'wide',
+    photo: {
+      src: '/images/chien-course-herbe.jpg',
+      alt: "Chien au pelage roux courant joyeusement dans les hautes herbes d'un pré",
+      position: '50% 40%',
+    },
   },
   {
     Icon: BowlIcon,
@@ -130,6 +136,11 @@ const features = [
     desc: 'Pas de balade par 35°C avec un Carlin. Canymo consulte la météo locale et ajuste les recommandations en temps réel.',
     Visual: WeatherVisual,
     size: 'wide',
+    photo: {
+      src: '/images/golden-retriever-coucher-soleil.jpg',
+      alt: 'Golden Retriever marchant sur un chemin de terre baigné par la lumière du coucher de soleil',
+      position: '60% 50%',
+    },
   },
 ]
 
@@ -152,7 +163,7 @@ export default function Features() {
         </div>
 
         <div className={styles.grid}>
-          {features.map(({ Icon, title, desc, Visual, size }, i) => (
+          {features.map(({ Icon, title, desc, Visual, size, photo }, i) => (
             <m.article
               key={title}
               className={`${styles.card} ${styles[size]}`}
@@ -162,6 +173,17 @@ export default function Features() {
               viewport={{ once: true, amount: 0.3 }}
               transition={{ duration: 1, ease: EASE, delay: (i % 2) * 0.12 }}
             >
+              {photo && (
+                <div className={styles.cardPhoto}>
+                  <Image
+                    src={photo.src}
+                    alt={photo.alt}
+                    fill
+                    sizes="(max-width: 680px) 100vw, 60vw"
+                    style={{ objectFit: 'cover', objectPosition: photo.position }}
+                  />
+                </div>
+              )}
               <div className={styles.cardText}>
                 <div className={styles.iconBox}><Icon size={22} /></div>
                 <h3 className={styles.cardTitle}>{title}</h3>

@@ -1,5 +1,6 @@
 'use client'
 import { useRef } from 'react'
+import Image from 'next/image'
 import { m, useScroll, useSpring } from 'motion/react'
 import Reveal, { EASE } from '@/components/Motion/Reveal'
 import SplitText from '@/components/Motion/SplitText'
@@ -53,6 +54,18 @@ export default function HowItWorks() {
             <Reveal as="p" className={styles.subtitle} delay={0.3}>
               Pas besoin d'être expert. Canymo fait le travail complexe,
               toi tu profites de tes moments avec ton chien.
+            </Reveal>
+            <Reveal className={styles.photo} delay={0.4} y={40}>
+              <Image
+                src="/images/golden-retriever-sourire.jpg"
+                alt="Gros plan d'un Golden Retriever souriant, la langue sortie, sur fond d'herbe verte"
+                fill
+                sizes="(max-width: 900px) 90vw, 440px"
+                className={styles.photoImg}
+              />
+              <span className={styles.photoChip}>
+                <span className={styles.chipDot} /> 5/7 jours actifs cette semaine
+              </span>
             </Reveal>
           </div>
         </div>

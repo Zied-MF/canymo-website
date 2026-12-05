@@ -240,9 +240,34 @@
   min-height: 620px;
 }
 
+/* Dog photo in an arch frame, behind the phone */
+.photoArch {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  margin-top: -200px;
+  z-index: 1;
+}
+
+.photoInner {
+  position: relative;
+  width: 270px;
+  height: 400px;
+  border-radius: 999px 999px 32px 32px;
+  overflow: hidden;
+  box-shadow: 0 40px 80px -30px rgba(28, 61, 42, 0.45);
+  border: 6px solid #fff;
+}
+
+.photoImg {
+  object-fit: cover;
+  object-position: 50% 30%;
+}
+
 .phoneWrap {
   position: relative;
   z-index: 2;
+  margin-left: 220px;
 }
 
 .phoneWrap::before {
@@ -646,6 +671,19 @@
   .floatBadge1 { right: 4%; top: 40px; }
   .floatBadge2 { left: 4%; bottom: 60px; }
 
+  .photoArch {
+    left: calc(50% - 300px);
+  }
+
+  .photoInner {
+    width: 230px;
+    height: 340px;
+  }
+
+  .phoneWrap {
+    margin-left: 170px;
+  }
+
   .scrollHint {
     display: none;
   }
@@ -653,8 +691,13 @@
 
 @media (max-width: 480px) {
   .floatBadge1,
-  .floatBadge2 {
+  .floatBadge2,
+  .photoArch {
     display: none;
+  }
+
+  .phoneWrap {
+    margin-left: 0;
   }
 
   .trust {

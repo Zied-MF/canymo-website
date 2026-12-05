@@ -1,10 +1,11 @@
 'use client'
 import { useRef } from 'react'
+import Image from 'next/image'
 import { m, useScroll, useTransform } from 'motion/react'
 import Reveal from '@/components/Motion/Reveal'
 import SplitText from '@/components/Motion/SplitText'
 import Magnetic from '@/components/Motion/Magnetic'
-import { ArrowIcon, PawIcon } from '@/components/Icons/Icons'
+import { ArrowIcon } from '@/components/Icons/Icons'
 import styles from './CTAFinal.module.css'
 
 export default function CTAFinal() {
@@ -19,8 +20,8 @@ export default function CTAFinal() {
         <div className={styles.glow} aria-hidden="true" />
 
         <div className={styles.container}>
-          <div className={styles.seal} aria-hidden="true">
-            <svg viewBox="0 0 120 120" className={styles.sealText}>
+          <div className={styles.seal}>
+            <svg viewBox="0 0 120 120" className={styles.sealText} aria-hidden="true">
               <defs>
                 <path id="cta-circle" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0" />
               </defs>
@@ -30,7 +31,15 @@ export default function CTAFinal() {
                 </textPath>
               </text>
             </svg>
-            <span className={styles.sealIcon}><PawIcon size={26} /></span>
+            <span className={styles.sealPhoto}>
+              <Image
+                src="/images/femme-calin-chien.jpg"
+                alt="Femme souriante tenant son chien dans ses bras dans un parc"
+                fill
+                sizes="110px"
+                style={{ objectFit: 'cover', objectPosition: '58% 30%' }}
+              />
+            </span>
           </div>
 
           <h2 className={styles.title}>

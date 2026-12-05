@@ -33,8 +33,8 @@
 /* Rotating seal */
 .seal {
   position: relative;
-  width: 120px;
-  height: 120px;
+  width: 180px;
+  height: 180px;
   margin: 0 auto 40px;
   display: flex;
   align-items: center;
@@ -57,15 +57,14 @@
   fill: var(--gold);
 }
 
-.sealIcon {
-  width: 64px;
-  height: 64px;
+.sealPhoto {
+  position: relative;
+  width: 106px;
+  height: 106px;
   border-radius: 50%;
-  background: var(--gold);
-  color: var(--green-dark);
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  overflow: hidden;
+  border: 3px solid var(--gold);
+  box-shadow: 0 12px 30px -10px rgba(0, 0, 0, 0.5);
 }
 
 @keyframes spin {

@@ -129,6 +129,32 @@
   align-items: flex-end;
 }
 
+/* Photo background on wide cards, fading into the card colour */
+.cardPhoto {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 62%;
+  z-index: -2;
+  opacity: 0.75;
+  transition: opacity 0.5s ease, transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.cardPhoto::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, #244331 0%, rgba(36, 67, 49, 0.55) 45%, rgba(36, 67, 49, 0.15) 100%),
+    linear-gradient(0deg, rgba(28, 61, 42, 0.7) 0%, transparent 50%);
+}
+
+.card:hover .cardPhoto {
+  opacity: 0.9;
+  transform: scale(1.03);
+}
+
 .wide .cardText {
   flex: 1;
 }
@@ -354,6 +380,17 @@
   .wide {
     flex-direction: column;
     align-items: stretch;
+  }
+
+  .cardPhoto {
+    width: 100%;
+    height: 55%;
+    top: auto;
+  }
+
+  .cardPhoto::after {
+    background: linear-gradient(0deg, rgba(28, 61, 42, 0.5) 0%, transparent 40%),
+      linear-gradient(180deg, #244331 0%, rgba(36, 67, 49, 0.35) 60%);
   }
 
   .card {

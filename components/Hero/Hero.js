@@ -1,5 +1,6 @@
 'use client'
 import { useRef } from 'react'
+import Image from 'next/image'
 import { m, useMotionValue, useScroll, useSpring, useTransform } from 'motion/react'
 import SplitText from '@/components/Motion/SplitText'
 import Magnetic from '@/components/Motion/Magnetic'
@@ -26,6 +27,7 @@ export default function Hero() {
   // Scroll parallax: the mockup drifts up and the content fades as you leave the hero.
   const { scrollYProgress } = useScroll({ target: sectionRef, offset: ['start start', 'end start'] })
   const phoneY = useTransform(scrollYProgress, [0, 1], [0, -140])
+  const photoY = useTransform(scrollYProgress, [0, 1], [0, -40])
   const badge1Y = useTransform(scrollYProgress, [0, 1], [0, -260])
   const badge2Y = useTransform(scrollYProgress, [0, 1], [0, -60])
   const contentOpacity = useTransform(scrollYProgress, [0, 0.7], [1, 0])
@@ -97,6 +99,24 @@ export default function Hero() {
         </m.div>
 
         <div className={styles.mockupArea} onPointerMove={onMove} onPointerLeave={onLeave}>
+          <m.div className={styles.photoArch} style={{ y: photoY }}>
+            <m.div
+              className={styles.photoInner}
+              initial={{ opacity: 0, scale: 0.92, rotate: -2 }}
+              animate={{ opacity: 1, scale: 1, rotate: -4 }}
+              transition={{ duration: 1.3, ease: EASE, delay: 0.1 }}
+            >
+              <Image
+                src="/images/golden-retriever-foret-lumiere.jpg"
+                alt="Golden Retriever debout dans une clairière ensoleillée, portant un harnais, le regard attentif"
+                fill
+                priority
+                sizes="(max-width: 480px) 0px, (max-width: 960px) 260px, 320px"
+                className={styles.photoImg}
+              />
+            </m.div>
+          </m.div>
+
           <m.div style={{ y: phoneY }} className={styles.phoneWrap}>
             <m.div
               className={styles.phone}

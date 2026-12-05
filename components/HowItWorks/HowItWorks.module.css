@@ -65,6 +65,46 @@
   max-width: 400px;
 }
 
+.photo {
+  position: relative;
+  margin-top: 36px;
+  width: 100%;
+  max-width: 440px;
+  aspect-ratio: 4 / 3;
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 30px 60px -25px rgba(28, 61, 42, 0.4);
+}
+
+.photoImg {
+  object-fit: cover;
+  object-position: 50% 35%;
+}
+
+.photoChip {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 100px;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--green-dark);
+}
+
+.chipDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--green-medium);
+}
+
 /* ---- Timeline ---- */
 .steps {
   position: relative;
@@ -196,6 +236,11 @@
 
   .subtitle {
     margin: 0 auto;
+  }
+
+  .photo {
+    margin-left: auto;
+    margin-right: auto;
   }
 }
 

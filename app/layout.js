@@ -11,6 +11,9 @@ const fraunces = Fraunces({
   display: 'swap',
   weight: ['400', '600', '700'],
   style: ['normal', 'italic'],
+  // Not preloaded: frees bandwidth for the LCP image/text on slow connections.
+  // Headings briefly use the size-adjusted fallback (next/font) before swapping.
+  preload: false,
 })
 
 const dmSans = DM_Sans({
@@ -18,6 +21,7 @@ const dmSans = DM_Sans({
   variable: '--font-dm-sans',
   display: 'swap',
   weight: ['400', '600'],
+  preload: true,
 })
 
 export const metadata = {

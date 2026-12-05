@@ -53,8 +53,28 @@
   font-size: 0.95rem;
   color: var(--cream);
   opacity: 0.7;
-  max-width: 240px;
+  max-width: 300px;
   line-height: 1.55;
+}
+
+.sources {
+  position: relative;
+  max-width: var(--max-width);
+  margin: 48px auto 0;
+  padding: 0 var(--px);
+  font-size: 0.78rem;
+  color: var(--cream);
+  opacity: 0.55;
+}
+
+.sources a {
+  text-decoration: underline;
+  text-decoration-color: rgba(201, 168, 76, 0.6);
+  text-underline-offset: 3px;
+}
+
+.sources a:hover {
+  color: var(--gold);
 }
 
 @media (max-width: 760px) {

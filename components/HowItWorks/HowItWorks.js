@@ -12,14 +12,14 @@ const steps = [
     Icon: PawIcon,
     number: '01',
     title: 'Crée le profil de ton chien (race, âge, poids)',
-    desc: 'Race, âge, poids, niveau d\'activité, allergies... En 2 minutes, Canymo connaît ton chien mieux que ton véto.',
+    desc: 'Race, âge, poids, niveau d\'activité, allergies... En 2 minutes, Canymo a tout ce qu\'il faut pour calculer son programme.',
     tags: ['Race', 'Âge', 'Poids', 'Activité'],
   },
   {
     Icon: SparkleIcon,
     number: '02',
     title: 'Reçois sa ration et son programme d\'exercice',
-    desc: 'Notre moteur analyse plus de 200 paramètres pour créer un programme nutrition + exercice 100% adapté à ton chien.',
+    desc: 'Canymo combine la race, l\'âge, le poids, l\'activité et la stérilisation de ton chien pour calculer sa ration et son programme d\'exercice.',
     tags: ['Nutrition', 'Exercice', 'Hydratation'],
   },
   {

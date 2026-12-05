@@ -39,7 +39,7 @@ const steps = [
       'Recommandations nutritionnelles personnalisées',
       'Alertes et conseils saisonniers',
     ],
-    desc: 'Notre moteur analyse plus de 200 paramètres : les caractéristiques de la race, le métabolisme de base, les besoins caloriques précis, les risques de santé spécifiques. Le résultat : un programme aussi précis que celui qu\'un vétérinaire nutritionniste établirait.',
+    desc: 'Canymo combine la race, l\'âge, le poids, l\'activité et la stérilisation de ton chien pour calculer sa ration et son programme d\'exercice. Tu sais exactement combien lui donner et comment le faire bouger, jour après jour.',
   },
   {
     number: '03',

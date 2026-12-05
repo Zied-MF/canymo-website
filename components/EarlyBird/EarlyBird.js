@@ -1,12 +1,10 @@
 'use client'
-import { m } from 'motion/react'
-import Reveal, { EASE } from '@/components/Motion/Reveal'
+import Reveal from '@/components/Motion/Reveal'
 import Magnetic from '@/components/Motion/Magnetic'
-import { ArrowIcon } from '@/components/Icons/Icons'
+import { ArrowIcon, CheckIcon } from '@/components/Icons/Icons'
 import styles from './EarlyBird.module.css'
 
-const TOTAL = 30
-const TAKEN = 1
+const PERKS = ['6 mois de Pro offerts', 'Pas de carte bancaire requise', 'Sans engagement, annulable à tout moment']
 
 export default function EarlyBird() {
   return (
@@ -37,32 +35,14 @@ export default function EarlyBird() {
               </div>
             </div>
 
-            <div className={styles.right}>
-              <div className={styles.spots}>
-                <span className={styles.spotsNum}>{TOTAL - TAKEN}</span>
-                <span className={styles.spotsLabel}>places<br />restantes</span>
-              </div>
-              <m.ul
-                className={styles.seats}
-                initial="hidden"
-                whileInView="show"
-                viewport={{ once: true, amount: 0.5 }}
-                variants={{ show: { transition: { staggerChildren: 0.025, delayChildren: 0.3 } } }}
-                aria-label={`${TAKEN} place prise sur ${TOTAL}`}
-              >
-                {Array.from({ length: TOTAL }, (_, i) => (
-                  <m.li
-                    key={i}
-                    className={i < TAKEN ? styles.seatTaken : styles.seat}
-                    variants={{
-                      hidden: { scale: 0, opacity: 0 },
-                      show: { scale: 1, opacity: 1, transition: { duration: 0.5, ease: EASE } },
-                    }}
-                  />
-                ))}
-              </m.ul>
-              <p className={styles.barHint}>{TAKEN} place déjà prise sur {TOTAL}</p>
-            </div>
+            <ul className={styles.right}>
+              {PERKS.map((perk) => (
+                <li key={perk} className={styles.perk}>
+                  <span className={styles.perkIcon}><CheckIcon size={14} strokeWidth={3} /></span>
+                  {perk}
+                </li>
+              ))}
+            </ul>
           </div>
         </Reveal>
       </div>

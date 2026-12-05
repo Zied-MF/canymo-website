@@ -64,8 +64,9 @@ function RationVisual() {
 
 function BreedVisual() {
   return (
-    <div className={styles.breedBig}>
-      200<span>+</span>
+    <div className={styles.breedVisual}>
+      <div className={styles.breedBig}>Toutes</div>
+      <div className={styles.breedSub}>les races, y compris les croisés</div>
     </div>
   )
 }
@@ -126,7 +127,7 @@ const features = [
   {
     Icon: DnaIcon,
     title: 'Adapté à chaque race',
-    desc: 'Prédispositions génétiques, pathologies fréquentes, rythmes naturels : notre base couvre plus de 200 races.',
+    desc: 'Prédispositions génétiques, pathologies fréquentes, rythmes naturels : Canymo prend en charge toutes les races, y compris les croisés.',
     Visual: BreedVisual,
     size: 'tall',
   },

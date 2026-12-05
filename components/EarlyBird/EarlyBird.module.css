@@ -148,66 +148,39 @@
   padding-left: 8px;
 }
 
-/* ---- Seats ---- */
+/* ---- Perks ---- */
 .right {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
   background: rgba(255, 250, 244, 0.05);
   border: 1px solid rgba(255, 250, 244, 0.1);
   border-radius: 28px;
-  padding: 36px;
+  padding: 32px;
   backdrop-filter: blur(6px);
   -webkit-backdrop-filter: blur(6px);
 }
 
-.spots {
+.perk {
   display: flex;
   align-items: center;
-  gap: 16px;
-  margin-bottom: 28px;
-}
-
-.spotsNum {
-  font-family: var(--font-fraunces), serif;
-  font-size: 5rem;
-  font-weight: 400;
-  color: var(--gold);
-  line-height: 0.9;
-  letter-spacing: -0.04em;
-}
-
-.spotsLabel {
-  font-size: 0.95rem;
+  gap: 14px;
+  font-size: 1rem;
+  font-weight: 600;
   color: var(--cream);
-  opacity: 0.75;
-  line-height: 1.3;
 }
 
-.seats {
-  display: grid;
-  grid-template-columns: repeat(10, 1fr);
-  gap: 8px;
-  list-style: none;
-  margin-bottom: 18px;
-}
-
-.seat,
-.seatTaken {
-  aspect-ratio: 1;
+.perkIcon {
+  width: 30px;
+  height: 30px;
   border-radius: 50%;
-}
-
-.seat {
-  border: 1.5px solid rgba(255, 250, 244, 0.25);
-}
-
-.seatTaken {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   background: var(--gold);
-  box-shadow: 0 0 16px rgba(201, 168, 76, 0.7);
-}
-
-.barHint {
-  font-size: 0.78rem;
-  color: var(--cream);
-  opacity: 0.45;
+  color: var(--green-dark);
 }
 
 @media (prefers-reduced-motion: reduce) {

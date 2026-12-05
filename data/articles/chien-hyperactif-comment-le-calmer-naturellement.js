@@ -2,9 +2,10 @@ const article = {
   slug: 'chien-hyperactif-comment-calmer-naturellement',
   title: 'Chien Hyperactif : Comment le Calmer Naturellement avec 7 Méthodes Efficaces',
   date: '30 mai 2026',
+  updated: '2026-12-05',
   category: 'Comportement',
   color: '#7a5c1e',
-  excerpt: '7 méthodes naturelles pour calmer votre chien hyperactif : exercice adapté, stimulation mentale, routine, environnement. Solutions pratiques et conseils de prudence.',
+  excerpt: '7 méthodes naturelles pour calmer un chien hyperactif : exercice adapté, stimulation mentale, routine, environnement et conseils de prudence.',
   contentHtml: `
     <p>Votre <strong>chien hyperactif</strong> transforme votre quotidien en véritable marathon ? Vous n'êtes pas seul : c'est l'une des difficultés les plus fréquentes chez les propriétaires de jeunes chiens et de races très énergiques.</p>
     
@@ -16,7 +17,7 @@ const article = {
 
     <h2>Comprendre l'hyperactivité chez le chien</h2>
     
-    <p>Le terme « hyperactif » est souvent utilisé pour un chien simplement très énergique ou mal dépensé. La véritable hyperactivité, appelée hypersensibilité-hyperactivité ou hyperkinésie, est plus rare et relève d'un diagnostic vétérinaire. Dans les deux cas, on retrouve surtout deux signes, plus fréquents entre 6 mois et 3 ans.</p>
+    <p>Le terme « hyperactif » est souvent utilisé pour un chien simplement très énergique ou <a href="/blog/chien-qui-s-ennuie-7-signes-comment-y-remedier">mal dépensé</a>. La véritable hyperactivité, appelée hypersensibilité-hyperactivité ou hyperkinésie, est plus rare et relève d'un diagnostic vétérinaire. Dans les deux cas, on retrouve surtout deux signes, plus fréquents entre 6 mois et 3 ans.</p>
     
     <p>Le premier est l'agitation : le chien ne reste pas immobile plus de quelques minutes. Il tourne en rond, saute constamment et semble incapable de se poser.</p>
     
@@ -68,7 +69,7 @@ const article = {
     
     <p>L'activité physique est le premier levier pour apaiser un chien hyperactif. Mais attention : chercher à l'épuiser à tout prix (lancers de balle à répétition, courses effrénées) entretient souvent l'excitation. Mieux vaut des exercices structurés.</p>
     
-    <p>Plusieurs sorties réparties dans la journée valent mieux qu'une seule longue promenade : votre chien n'accumule pas autant d'énergie entre deux sorties.</p>
+    <p>Plusieurs <a href="/blog/promener-son-chien-frequence-duree-erreurs-a-eviter">sorties réparties dans la journée</a> valent mieux qu'une seule longue promenade : votre chien n'accumule pas autant d'énergie entre deux sorties.</p>
     
     <p>Privilégiez les activités sollicitant concentration et obéissance : marche en laisse, rappel, exercices de pistage. Ces disciplines canalisent l'énergie tout en renforçant la complicité maître-chien.</p>
     
@@ -130,7 +131,7 @@ const article = {
     
     <h3>7. Routine structurée et cohérence éducative</h3>
     
-    <p>Une routine stable rassure un chien hyperactif : il sait ce qui l'attend et apprend plus facilement à patienter.</p>
+    <p>Une <a href="/blog/routine-quotidienne-chien-importance-horaires">routine stable</a> rassure un chien hyperactif : il sait ce qui l'attend et apprend plus facilement à patienter.</p>
     
     <p>Établissez des horaires fixes pour les repas, sorties et séances d'éducation. La prévisibilité aide l'animal à anticiper les événements et réduit son niveau de stress chronique.</p>
     

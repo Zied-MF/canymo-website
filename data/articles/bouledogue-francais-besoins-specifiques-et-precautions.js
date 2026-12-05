@@ -2,9 +2,10 @@ const article = {
   slug: 'bouledogue-francais-besoins-specifiques-precautions',
   title: 'Bouledogue Français : Besoins Spécifiques et Précautions pour sa Santé',
   date: '2 juin 2026',
+  updated: '2026-12-05',
   category: 'Santé',
   color: '#7a5c1e',
-  excerpt: 'Guide complet sur les besoins spécifiques du bouledogue français : problèmes respiratoires, soins préventifs et précautions essentielles pour préserver sa santé.',
+  excerpt: 'Respiration, chaleur, digestion : les besoins spécifiques du bouledogue français et les précautions essentielles pour préserver sa santé.',
   contentHtml: `
     <p>La <strong>santé du bouledogue français</strong> demande une attention particulière à cause de sa morphologie. Comme toutes les races brachycéphales (à face écrasée), il est très exposé aux problèmes respiratoires : une grande partie des bouledogues présentent des signes du syndrome brachycéphale, plus ou moins marqués.</p>
     
@@ -74,15 +75,15 @@ const article = {
 
     <h2>Exercice physique adapté : trouver l'équilibre parfait</h2>
     
-    <p><strong>Le bouledogue a besoin de bouger</strong>, notamment pour ne pas prendre de poids (ce qui aggraverait sa respiration), mais l'effort doit rester modéré.</p>
+    <p><strong>Le bouledogue a besoin de bouger</strong>, notamment pour ne pas <a href="/blog/surpoids-chien-dangers">prendre de poids</a> (ce qui aggraverait sa respiration), mais l'effort doit rester modéré.</p>
     
     <h3>Adaptation des activités selon les capacités</h3>
     
-    <p>Les séances courtes et fréquentes optimisent les bénéfices tout en préservant le système respiratoire. Des promenades de 15 à 20 minutes, répétées 3 fois par jour, maintiennent la condition physique sans surcharge. L'intensité doit être modulée selon la température et l'état de santé individuel.</p>
+    <p>Les séances courtes et fréquentes optimisent les bénéfices tout en préservant le système respiratoire. Des <a href="/blog/promener-son-chien-frequence-duree-erreurs-a-eviter">promenades</a> de 15 à 20 minutes, répétées 3 fois par jour, maintiennent la condition physique sans surcharge. L'intensité doit être modulée selon la température et l'état de santé individuel.</p>
     
     <h3>Activités recommandées et interdites</h3>
     
-    <p>Certains exercices conviennent particulièrement aux bouledogues français tandis que d'autres présentent des risques. Attention à la natation : la plupart des bouledogues nagent très mal (tête lourde, corps massif, respiration difficile) et peuvent se noyer en quelques secondes. Ne le laissez jamais près d'une piscine sans surveillance, et seulement avec un gilet de sauvetage s'il va dans l'eau. Les sports intensifs et les efforts prolongés sont à proscrire ; préférez la marche tranquille et les jeux de flair.</p>
+    <p>Certains exercices conviennent particulièrement aux bouledogues français tandis que d'autres présentent des risques. Attention à la <a href="/blog/natation-chien-bienfaits-precautions">natation</a> : la plupart des bouledogues nagent très mal (tête lourde, corps massif, respiration difficile) et peuvent se noyer en quelques secondes. Ne le laissez jamais près d'une piscine sans surveillance, et seulement avec un gilet de sauvetage s'il va dans l'eau. Les sports intensifs et les efforts prolongés sont à proscrire ; préférez la marche tranquille et les jeux de flair.</p>
 
     <h2>Soins préventifs et suivi vétérinaire spécialisé</h2>
     

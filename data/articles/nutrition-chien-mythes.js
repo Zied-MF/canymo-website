@@ -3,6 +3,7 @@ const article = {
   category: 'Nutrition',
   title: '5 Mythes sur la Nutrition Canine à Oublier Définitivement',
   date: '26 février 2025',
+  updated: '2026-12-05',
   color: '#1C3D2A',
   excerpt:
     "Croquettes, viande crue, restes de table : découvrez 5 idées reçues sur l'alimentation du chien et ce que dit vraiment la science vétérinaire.",

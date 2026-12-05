@@ -7,7 +7,7 @@ import { CheckIcon, ArrowIcon } from '@/components/Icons/Icons'
 import styles from './page.module.css'
 
 export const metadata = {
-  title: 'Tarifs',
+  title: "Tarifs de l'app Canymo : gratuit ou Pro",
   description: 'Découvrez les plans Canymo : Free, Pro mensuel et Pro annuel. Commencez gratuitement.',
   alternates: {
     canonical: 'https://www.canymo.com/tarifs',
@@ -92,6 +92,7 @@ export default function Tarifs() {
         eyebrow="Tarifs"
         title="Commence gratuit."
         accent="Évolue à ton rythme."
+        h1="Tarifs de l'app Canymo : gratuit ou Pro à 5,99 €/mois"
         subtitle="Pas de carte bancaire pour commencer. Annule quand tu veux. On a confiance en notre produit."
       />
 

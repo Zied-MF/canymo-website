@@ -11,7 +11,7 @@ import styles from './ArticleHero.module.css'
  * (preloaded, AVIF/WebP, responsive). Falls back to the category colour
  * when an article has no photo.
  */
-export default function ArticleHero({ title, date, excerpt, color, image, category, readingTime }) {
+export default function ArticleHero({ title, date, excerpt, color, image, category, readingTime, updated }) {
   const titleRef = useRef(null)
   const [bannerVisible, setBannerVisible] = useState(false)
 
@@ -71,6 +71,12 @@ export default function ArticleHero({ title, date, excerpt, color, image, catego
               <>
                 <span className={styles.dot} aria-hidden="true" />
                 <span className={styles.metaText}>{readingTime} min de lecture</span>
+              </>
+            )}
+            {updated && (
+              <>
+                <span className={styles.dot} aria-hidden="true" />
+                <span className={styles.metaText}>Mis à jour le {updated}</span>
               </>
             )}
           </div>

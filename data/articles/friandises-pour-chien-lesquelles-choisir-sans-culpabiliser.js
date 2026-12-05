@@ -2,13 +2,14 @@ const article = {
   slug: 'friandises-pour-chien-lesquelles-choisir-sans-culpabiliser',
   title: 'Friandises pour Chien : Lesquelles Choisir Sans Culpabiliser',
   date: '27 mai 2026',
+  updated: '2026-12-05',
   category: 'Nutrition',
   color: '#7a5c1e',
   excerpt: 'Découvrez comment choisir les meilleures friandises pour récompenser votre compagnon sans compromettre sa santé. Guide expert avec conseils pratiques.',
   contentHtml: `
     <p>Les <strong>friandises pour chien</strong> représentent bien plus qu'une simple gourmandise : elles constituent un outil éducatif essentiel et un moyen d'exprimer notre affection. Pourtant, face à l'explosion de l'offre commerciale, choisir devient un véritable casse-tête pour les propriétaires soucieux du bien-être de leur compagnon.</p>
 
-    <p>Le problème, c'est que les friandises sont souvent oubliées dans le calcul de la ration. Quelques biscuits par-ci, un morceau de fromage par-là : sur une journée, cela peut représenter une part non négligeable des calories, et contribuer au surpoids sans qu'on s'en rende compte.</p>
+    <p>Le problème, c'est que les friandises sont souvent oubliées dans le calcul de la ration. Quelques biscuits par-ci, un morceau de fromage par-là : sur une journée, cela peut représenter une part non négligeable des calories, et contribuer au <a href="/blog/surpoids-chien-dangers">surpoids</a> sans qu'on s'en rende compte.</p>
 
     <p>Entre friandises industrielles, naturelles et maison, comment faire le tri entre les bons produits et les arguments marketing ? Voici les critères à regarder et les quantités à respecter.</p>
 
@@ -25,7 +26,7 @@ const article = {
     <ul>
       <li><strong>Conservateurs chimiques</strong> : BHA, BHT, éthoxyquine</li>
       <li><strong>Colorants artificiels</strong> : Rouge allura, Jaune sunset</li>
-      <li><strong>Édulcorants</strong> : xylitol (très toxique pour le chien), sucres ajoutés</li>
+      <li><strong>Édulcorants</strong> : <a href="/blog/aliments-toxiques-chien-liste-complete">xylitol (très toxique pour le chien)</a>, sucres ajoutés</li>
       <li><strong>Exhausteurs de goût</strong> : Glutamate monosodique</li>
       <li><strong>Céréales raffinées</strong> : Blé, maïs en première position</li>
     </ul>
@@ -134,7 +135,7 @@ const article = {
       <li><strong>Stimulation mentale</strong> : 20% cachées ou dans des jouets</li>
     </ul>
 
-    <p>Les jouets distributeurs prolongent le plaisir et occupent votre chien : la même quantité de friandises dure beaucoup plus longtemps.</p>
+    <p>Les jouets distributeurs prolongent le plaisir et <a href="/blog/chien-qui-s-ennuie-7-signes-comment-y-remedier">occupent votre chien</a> : la même quantité de friandises dure beaucoup plus longtemps.</p>
 
     <h3>Signaux d'alarme de la suralimentation</h3>
 

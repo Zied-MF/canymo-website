@@ -3,6 +3,7 @@ slug: 'natation-chien-bienfaits-precautions',
   category: 'Exercice',
 title: 'Natation pour Chien : Bienfaits et Précautions Essentielles',
 date: '13 mai 2026',
+updated: '2026-12-05',
 color: '#7a5c1e',
 excerpt: 'Découvrez tous les bienfaits de la natation pour votre chien et les précautions indispensables pour une pratique sécurisée de cette activité aquatique.',
 contentHtml: `

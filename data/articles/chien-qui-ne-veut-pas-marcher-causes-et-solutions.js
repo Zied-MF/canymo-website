@@ -2,6 +2,7 @@ const article = {
   slug: 'chien-qui-ne-veut-pas-marcher-causes-et-solutions',
   title: 'Chien qui Ne Veut Pas Marcher : Causes et Solutions Efficaces',
   date: '06 juin 2026',
+  updated: '2026-12-05',
   category: 'Comportement',
   color: '#7a5c1e',
   excerpt: 'Découvrez pourquoi votre chien ne veut pas marcher et les solutions pratiques pour résoudre ce problème comportemental ou médical.',
@@ -10,7 +11,7 @@ const article = {
     
     <p>Comprendre les raisons derrière ce refus de marcher est essentiel pour apporter la bonne solution. Un chien qui s'arrête subitement ou refuse d'avancer peut exprimer un malaise physique, une anxiété ou un apprentissage défaillant de la laisse.</p>
     
-    <p>Voici les principales causes, médicales et comportementales, et les solutions pour retrouver des promenades agréables.</p>
+    <p>Voici les principales causes, médicales et comportementales, et les solutions pour retrouver des <a href="/blog/promener-son-chien-frequence-duree-erreurs-a-eviter">promenades agréables</a>.</p>
 
     <h2>Principales causes médicales d'un chien qui ne veut pas marcher</h2>
     
@@ -18,7 +19,7 @@ const article = {
 
     <h3>Problèmes articulaires et musculaires</h3>
     
-    <p>L'arthrose, très fréquente chez les chiens âgés, provoque des douleurs qui s'accentuent à l'effort. Les signes révélateurs incluent une boiterie légère, une raideur matinale ou une réticence à monter les escaliers.</p>
+    <p>L'<a href="/blog/arthrose-chien-symptomes-exercices-adaptes">arthrose</a>, très fréquente chez les chiens âgés, provoque des douleurs qui s'accentuent à l'effort. Les signes révélateurs incluent une boiterie légère, une raideur matinale ou une réticence à monter les escaliers.</p>
     
     <p>La dysplasie de la hanche affecte particulièrement les grandes races comme le Berger Allemand ou le Labrador. Cette malformation articulaire génère des douleurs chroniques qui découragent l'activité physique.</p>
 
@@ -42,7 +43,7 @@ const article = {
 
     <h2>Causes comportementales : quand un chien ne veut pas marcher par peur</h2>
     
-    <p>Quand aucune cause médicale n'est trouvée, la peur est souvent en jeu : socialisation insuffisante, mauvaise expérience passée ou anxiété peuvent bloquer complètement un chien.</p>
+    <p>Quand aucune cause médicale n'est trouvée, la peur est souvent en jeu : socialisation insuffisante, mauvaise expérience passée ou anxiété peuvent bloquer complètement un chien. Chez un chien récemment adopté, ce blocage fait souvent partie de la période d'adaptation : la <a href="/blog/regle-333-adoption-chien">règle du 3-3-3</a> aide à savoir à quoi s'attendre.</p>
 
     <h3>Peur de l'environnement extérieur</h3>
     

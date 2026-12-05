@@ -3,6 +3,7 @@ const article = {
   category: 'Santé',
   title: "Santé du Chien Selon l'Âge : Ce Qui Change à Chaque Étape",
   date: '18 février 2025',
+  updated: '2026-12-05',
   color: '#7a5c1e',
   excerpt:
     "Chiot, adulte ou senior : découvrez les besoins de santé spécifiques à chaque âge du chien, les examens recommandés et les signes à surveiller.",

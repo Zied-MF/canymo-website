@@ -41,7 +41,7 @@ const faqs = [
 ]
 
 export const metadata = {
-  title: 'FAQ',
+  title: "FAQ : l'app Canymo et la perte de poids du chien",
   description: 'Toutes les réponses à vos questions sur Canymo, l\'app de santé et bien-être pour chiens.',
   alternates: {
     canonical: 'https://www.canymo.com/faq',
@@ -71,6 +71,7 @@ export default function FAQPage() {
           eyebrow="FAQ"
           title="Toutes tes questions."
           accent="Des réponses claires."
+          h1="Questions fréquentes sur l'app Canymo et le poids de ton chien"
           subtitle="Tu n'as pas trouvé la réponse que tu cherches ? Écris-nous, on répond vite."
         />
       </div>

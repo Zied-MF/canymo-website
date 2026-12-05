@@ -3,9 +3,10 @@ const article = {
   category: 'Comportement',
   title: "Règle du 3-3-3 Chien : Comprendre l'Adaptation Après Adoption",
   date: '11 mars 2025',
+  updated: '2026-12-05',
   color: '#3d6b8e',
   excerpt:
-    "Découvrez la règle du 3-3-3 pour les chiens adoptés : 3 jours, 3 semaines, 3 mois. Les étapes clés de l'adaptation et comment accompagner votre nouveau compagnon.",
+    "La règle du 3-3-3 pour un chien adopté : 3 jours, 3 semaines, 3 mois. Les étapes de son adaptation et comment bien l'accompagner.",
   contentHtml: `
 <p>La règle du 3-3-3 est un repère temporel utilisé par les professionnels de l'adoption canine pour décrire les phases d'adaptation d'un chien dans son nouveau foyer. Elle se divise en trois périodes clés : 3 jours de décompression, 3 semaines d'apprentissage et 3 mois d'intégration complète.</p>
 

@@ -30,6 +30,8 @@ export async function generateMetadata({ params }) {
     },
     openGraph: {
       type: 'article',
+      publishedTime: toISODate(article.date),
+      ...(article.updated && { modifiedTime: article.updated }),
       title: article.title,
       description: article.excerpt,
       url: `https://www.canymo.com/blog/${slug}`,
@@ -103,6 +105,13 @@ function toISODate(frenchDate) {
   return frenchDate
 }
 
+// "2026-12-05" -> "5 décembre 2026"
+function formatFrenchDate(iso) {
+  const months = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre']
+  const [y, m, d] = iso.split('-').map(Number)
+  return `${d} ${months[m - 1]} ${y}`
+}
+
 function renderContent(raw) {
   const lines = raw.trim().split('\n')
   const elements = []
@@ -149,6 +158,8 @@ export default async function ArticlePage({ params }) {
   }
 
   const isoDate = toISODate(article.date)
+  const isoModified = article.updated || isoDate
+  const updatedLabel = article.updated ? formatFrenchDate(article.updated) : null
   const image = getArticleImage(article.slug)
   const plainText = (article.contentHtml || article.content || '').replace(/<[^>]+>/g, ' ')
   const readingTime = Math.max(1, Math.round(plainText.split(/\s+/).filter(Boolean).length / 220))
@@ -161,8 +172,12 @@ export default async function ArticlePage({ params }) {
     author: { '@type': 'Organization', name: 'Canymo' },
     publisher: { '@type': 'Organization', name: 'Canymo', url: 'https://www.canymo.com' },
     datePublished: isoDate,
-    dateModified: isoDate,
+    dateModified: isoModified,
     url: `https://www.canymo.com/blog/${article.slug}`,
+    mainEntityOfPage: {
+      '@type': 'WebPage',
+      '@id': `https://www.canymo.com/blog/${article.slug}`,
+    },
     ...(image && { image: `https://www.canymo.com${image.src}` }),
   }
 
@@ -196,6 +211,7 @@ export default async function ArticlePage({ params }) {
         image={image}
         category={article.category}
         readingTime={readingTime}
+        updated={updatedLabel}
       />
 
       {/* Article Body */}

@@ -3,6 +3,7 @@ const article = {
   category: 'Race',
   title: 'Berger Allemand et Exercice : Guide pour Prévenir les Problèmes Articulaires',
   date: '23 avril 2026',
+  updated: '2026-12-05',
   color: '#7a5c1e',
   excerpt: 'Découvrez comment adapter l\'exercice de votre Berger Allemand pour préserver ses articulations. Conseils d\'experts et programmes d\'activités adaptés.',
   contentHtml: `

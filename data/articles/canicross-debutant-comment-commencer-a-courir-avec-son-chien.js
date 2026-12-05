@@ -2,6 +2,7 @@ const article = {
   slug: 'canicross-debutant-comment-commencer-courir-avec-son-chien',
   category: 'Exercice',
   title: 'Canicross Débutant : Comment Commencer à Courir avec son Chien',
+  seoTitle: "Canicross Débutant : Bien Commencer à Courir avec son Chien",
   date: '21 avril 2026',
   updated: '2026-12-05',
   color: '#7a5c1e',

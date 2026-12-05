@@ -2,6 +2,7 @@ const article = {
   slug: 'arthrose-chien-symptomes-exercices-adaptes',
   category: 'Santé',
   title: 'Arthrose du Chien : Symptômes et Exercices Adaptés pour Soulager la Douleur',
+  seoTitle: "Arthrose du Chien : Symptômes et Exercices pour le Soulager",
   date: '14 avril 2026',
   updated: '2026-12-05',
   color: '#7a5c1e',

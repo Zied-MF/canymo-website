@@ -2,6 +2,7 @@ const article = {
 slug: 'beagle-surpoids-pourquoi-cette-race-grossit-facilement',
   category: 'Race',
 title: 'Beagle Surpoids : Pourquoi Cette Race Grossit Facilement et Comment L\'Éviter',
+seoTitle: "Beagle en Surpoids : Pourquoi il Grossit et Comment l'Éviter",
 date: '19 avril 2026',
 updated: '2026-12-05',
 color: '#7a5c1e',

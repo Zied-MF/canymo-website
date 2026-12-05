@@ -107,10 +107,11 @@
 }
 
 .title {
+  font-family: var(--font-fraunces), serif;
   font-size: clamp(2.8rem, 6.2vw, 5rem);
   font-weight: 600;
   color: var(--green-dark);
-  margin-bottom: 28px;
+  margin-bottom: 24px;
   line-height: 1.02;
   letter-spacing: -0.035em;
 }
@@ -121,8 +122,25 @@
   font-weight: 400;
 }
 
+.h1 {
+  font-family: var(--font-fraunces), serif;
+  font-size: clamp(1.2rem, 1.8vw, 1.45rem);
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  color: var(--green-medium);
+  margin: -8px 0 16px;
+  max-width: 480px;
+  animation: heroRise 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.35s both;
+}
+
+@keyframes heroRise {
+  from { transform: translateY(16px); }
+  to { transform: translateY(0); }
+}
+
 .subtitle {
-  font-size: 1.12rem;
+  font-size: 1.05rem;
   color: var(--green-dark);
   opacity: 0.72;
   margin-bottom: 40px;
@@ -700,6 +718,11 @@
   .subtitle {
     max-width: 100%;
     margin: 0 auto 36px;
+  }
+
+  .h1 {
+    margin-left: auto;
+    margin-right: auto;
   }
 
   .buttons,

@@ -20,6 +20,7 @@ const dmSans = DM_Sans({
 })
 
 export const metadata = {
+  metadataBase: new URL('https://www.canymo.com'),
   title: 'Programme nutrition et exercices personnalisés pour chien - Canymo',
   description:
     "L'app de santé et bien-être pour chiens. Plans personnalisés, nutrition adaptée, suivi intelligent.",

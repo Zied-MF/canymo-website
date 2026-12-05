@@ -6,9 +6,19 @@ import Features from '@/components/Features/Features'
 import EarlyBird from '@/components/EarlyBird/EarlyBird'
 import CTAFinal from '@/components/CTAFinal/CTAFinal'
 import Marquee from '@/components/Marquee/Marquee'
+import HomeGuides from '@/components/HomeGuides/HomeGuides'
+import HomePricing from '@/components/HomePricing/HomePricing'
+import HomeFAQ from '@/components/HomeFAQ/HomeFAQ'
 import MotionProvider from '@/components/Motion/MotionProvider'
 
 const Stats = dynamic(() => import('@/components/Stats/Stats'))
+
+export const metadata = {
+  title: { absolute: "App pour faire maigrir son chien : ration, exercice et suivi | Canymo" },
+  description:
+    "Canymo calcule la ration de ton chien, adapte ses sorties à sa race et à la météo, et suit son poids semaine après semaine. Gratuit pour commencer.",
+  alternates: { canonical: '/' },
+}
 
 const homeBreadcrumb = {
   '@context': 'https://schema.org',
@@ -26,6 +36,9 @@ export default function Home() {
       <HowItWorks />
       <Features />
       <EarlyBird />
+      <HomeGuides />
+      <HomePricing />
+      <HomeFAQ />
       <CTAFinal />
     </MotionProvider>
   )

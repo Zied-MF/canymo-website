@@ -18,10 +18,10 @@ export default function EarlyBird() {
 
             <div className={styles.left}>
               <div className={styles.badge}>Offre Early Bird</div>
-              <h2 className={styles.title}>
+              <p className={styles.title}>
                 Les 30 premiers inscrits<br />
                 <span className={styles.accent}>6 mois d'accès Pro offerts</span>
-              </h2>
+              </p>
               <p className={styles.desc}>
                 Tu fais partie des premiers à découvrir Canymo ? On t'offre 6 mois Pro
                 sans engagement. Pas de carte bancaire requise.

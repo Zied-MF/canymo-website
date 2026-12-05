@@ -106,7 +106,7 @@ function WeatherVisual() {
 const features = [
   {
     Icon: RunIcon,
-    title: 'Exercice personnalisé',
+    title: 'Des sorties adaptées à sa race et à son âge',
     desc: 'Chaque race a ses besoins propres. Un Border Collie ne se promène pas comme un Bouledogue. Canymo adapte tout automatiquement.',
     Visual: ActivityVisual,
     size: 'wide',
@@ -118,7 +118,7 @@ const features = [
   },
   {
     Icon: BowlIcon,
-    title: 'Nutrition adaptative',
+    title: 'Une ration de croquettes calculée pour lui',
     desc: 'Rations calculées au gramme près selon le poids actuel, le poids cible et le niveau d\'activité.',
     Visual: RationVisual,
     size: 'tall',
@@ -155,8 +155,8 @@ export default function Features() {
             <SplitText
               inView
               lines={[
-                { text: 'Tout ce dont ton chien' },
-                { text: 'a vraiment besoin.', className: styles.accent },
+                { text: 'Ration, exercice, météo :' },
+                { text: 'tout est adapté à ton chien', className: styles.accent },
               ]}
             />
           </h2>

@@ -2,8 +2,10 @@
 
 import { useState } from 'react'
 import Link from 'next/link'
+import Image from 'next/image'
 import FadeUp from '@/components/FadeUp/FadeUp'
 import { CATEGORIES, CATEGORY_COLORS } from '@/data/categories'
+import { getArticleImage } from '@/data/articleImages'
 import styles from './page.module.css'
 
 export default function BlogClient({ articles }) {
@@ -33,13 +35,31 @@ export default function BlogClient({ articles }) {
       <div className={styles.grid}>
         {filtered.map((article, i) => {
           const color = CATEGORY_COLORS[article.category] || article.color
+          const image = getArticleImage(article.slug)
           return (
             <FadeUp key={article.slug} delay={i * 80}>
               <Link href={`/blog/${article.slug}`} className={styles.card}>
                 <div className={styles.cardImage} style={{ background: color }}>
-                  <div className={styles.cardEmoji}>🐾</div>
+                  {image ? (
+                    <Image
+                      src={image.src}
+                      alt={image.alt}
+                      fill
+                      sizes="(max-width: 768px) 100vw, 560px"
+                      priority={i < 2}
+                      className={styles.cardPhoto}
+                      style={{ objectPosition: image.position }}
+                    />
+                  ) : (
+                    <div className={styles.cardEmoji}>🐾</div>
+                  )}
                   {article.category && (
-                    <span className={styles.cardCategory}>{article.category}</span>
+                    <span
+                      className={`${styles.cardCategory} ${image ? styles.cardCategoryOnPhoto : ''}`}
+                      style={image ? { background: color } : undefined}
+                    >
+                      {article.category}
+                    </span>
                   )}
                 </div>
                 <div className={styles.cardBody}>

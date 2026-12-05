@@ -1,0 +1,115 @@
+// Cover photo for each blog article, keyed by slug.
+// Photos: Pexels (free commercial use, no attribution required).
+// Articles without an entry fall back to the coloured category block.
+// `position` = CSS object-position, to keep the dog in frame when cropped.
+
+const articleImages = {
+  'surpoids-chien-dangers': {
+    alt: "Chien blanc trapu et enveloppé, debout sur le sol d'un marché",
+  },
+  'nutrition-chien-mythes': {
+    alt: 'Chien au pelage fauve mangeant des croquettes dans une gamelle blanche',
+  },
+  'age-chien-sante': {
+    alt: "Vétérinaire auscultant un petit Spitz avec un stéthoscope sur une table d'examen",
+  },
+  'exercice-selon-race': {
+    src: '/images/chien-course-herbe.jpg',
+    alt: "Chien au pelage roux courant joyeusement dans les hautes herbes d'un pré",
+  },
+  'regle-333-adoption-chien': {
+    src: '/images/femme-calin-chien.jpg',
+    alt: 'Femme souriante serrant son chien contre elle dans un parc',
+    position: '55% 35%',
+  },
+  'mon-chien-ne-mange-plus-causes-et-quand-sinquieter': {
+    alt: "Chien roux couché au sol, la tête posée sur ses pattes, à côté d'une gamelle",
+    position: '50% 70%',
+  },
+  'arthrose-chien-symptomes-exercices-adaptes': {
+    alt: "Beagle âgé au museau grisonnant couché dans l'herbe",
+  },
+  'promener-son-chien-frequence-duree-erreurs-a-eviter': {
+    alt: 'Femme promenant un Labrador chocolat en laisse sur un chemin par temps de brouillard',
+  },
+  'beagle-surpoids-pourquoi-cette-race-grossit-facilement': {
+    alt: "Beagle portant un foulard rouge en promenade sur une allée de parc",
+  },
+  'canicross-debutant-comment-commencer-courir-avec-son-chien': {
+    alt: 'Coureur relié à son Berger Allemand pendant une course de canicross',
+    position: '50% 30%',
+  },
+  'berger-allemand-exercice-problemes-articulaires': {
+    alt: "Berger Allemand assis dans les hautes herbes d'une prairie",
+  },
+  'barf-pour-chien-guide-complet-debutants': {
+    alt: "Shiba Inu observant la vitrine d'une boucherie remplie de viande crue",
+  },
+  'routine-quotidienne-chien-importance-horaires': {
+    alt: "Shiba Inu en harnais bleu, dressé contre la porte d'entrée, attendant sa promenade",
+    position: '50% 30%',
+  },
+  'poids-ideal-chien-race-tableau-complet': {
+    alt: 'Plusieurs chiens de races et de gabarits différents, dont un Carlin, assis côte à côte',
+  },
+  'labrador-exercice-alimentation-gestion-poids': {
+    alt: "Labrador noir marchant dans un champ d'herbe",
+  },
+  'aliments-toxiques-chien-liste-complete': {
+    alt: 'Chien au pelage roux et blanc regardant avec envie de la nourriture posée sur une table',
+    position: '50% 40%',
+  },
+  'cavalier-king-charles-sante-poids-activite': {
+    alt: 'Cavalier King Charles tricolore debout sur une pelouse devant un treillage en bois',
+  },
+  'comment-savoir-si-mon-chien-est-en-surpoids-test-visuel': {
+    alt: 'Chien blanc vu de profil, debout sur une pelouse',
+  },
+  'chien-qui-mange-trop-vite-dangers-et-solutions': {
+    alt: 'Jeune chien au pelage doré mangeant des croquettes éparpillées sur le sol',
+  },
+  'natation-chien-bienfaits-precautions': {
+    alt: 'Chien noir nageant dans une rivière calme',
+  },
+  'chien-senior-adapter-exercice-alimentation-apres-7-ans': {
+    alt: 'Portrait en gros plan d’un vieux Labrador chocolat au museau blanchi',
+    position: '50% 35%',
+  },
+  'chien-qui-s-ennuie-7-signes-comment-y-remedier': {
+    alt: 'Deux Beagles allongés sur un canapé, l’air désœuvré',
+  },
+  'golden-retriever-programme-exercice-ideal': {
+    src: '/images/golden-retriever-foret-lumiere.jpg',
+    alt: 'Golden Retriever debout dans une clairière ensoleillée, le regard attentif',
+    position: '50% 30%',
+  },
+  'friandises-pour-chien-lesquelles-choisir-sans-culpabiliser': {
+    alt: 'Shiba Inu prenant délicatement une friandise dans la main de son maître',
+    position: '50% 55%',
+  },
+  'chien-hyperactif-comment-calmer-naturellement': {
+    alt: "Chien roux courant dans un parc, plein d'énergie",
+    position: '50% 55%',
+  },
+  'bouledogue-francais-besoins-specifiques-precautions': {
+    alt: "Bouledogue français noir et blanc debout sur l'herbe",
+  },
+  'chien-qui-ne-veut-pas-marcher-causes-et-solutions': {
+    alt: 'Berger Allemand en harnais couché sur un chemin pavé, refusant d’avancer',
+    position: '50% 45%',
+  },
+  'faire-maigrir-son-chien-programme-8-semaines': {
+    alt: 'Homme marchant avec son chien sur un sentier forestier',
+    position: '50% 25%',
+  },
+}
+
+export function getArticleImage(slug) {
+  const entry = articleImages[slug]
+  if (!entry) return null
+  return {
+    src: entry.src || `/images/blog/${slug}.jpg`,
+    alt: entry.alt,
+    position: entry.position || '50% 50%',
+  }
+}

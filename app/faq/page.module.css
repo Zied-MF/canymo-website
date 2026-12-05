@@ -1,5 +1,5 @@
 .page {
-  padding-top: 80px;
+  background: var(--cream);
 }
 
 .container {
@@ -8,58 +8,33 @@
   padding: 0 24px;
 }
 
-.hero {
-  background: var(--green-dark);
-  padding: 100px 0 80px;
-  text-align: center;
-}
-
-.eyebrow {
-  display: inline-block;
-  font-size: 0.82rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: var(--gold);
-  margin-bottom: 16px;
-}
-
-.heroTitle {
-  font-size: clamp(2.2rem, 5vw, 3.2rem);
-  font-weight: 700;
-  color: var(--cream);
-  margin-bottom: 16px;
-}
-
-.accent {
-  color: var(--gold);
-}
-
-.heroSub {
-  font-size: 1rem;
-  color: var(--cream);
-  opacity: 0.6;
-}
-
 .faqSection {
-  padding: 80px 0 120px;
+  padding: 24px 0 120px;
   background: var(--cream);
 }
 
 .faqList {
   display: flex;
   flex-direction: column;
-  gap: 0;
+  gap: 12px;
   margin-bottom: 64px;
 }
 
 .item {
-  border-bottom: 1px solid rgba(28, 61, 42, 0.1);
+  background: #fff;
+  border: 1px solid rgba(28, 61, 42, 0.08);
+  border-radius: 22px;
   overflow: hidden;
+  transition: box-shadow 0.35s ease, border-color 0.35s ease;
 }
 
-.item:first-child {
-  border-top: 1px solid rgba(28, 61, 42, 0.1);
+.item:hover {
+  border-color: rgba(28, 61, 42, 0.16);
+}
+
+.itemOpen {
+  border-color: transparent;
+  box-shadow: 0 24px 50px -28px rgba(28, 61, 42, 0.35);
 }
 
 .question {
@@ -67,97 +42,123 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 22px 0;
+  padding: 22px 24px 22px 28px;
   background: none;
   border: none;
   text-align: left;
-  font-family: inherit;
-  font-size: 1.02rem;
+  font-family: var(--font-fraunces), serif;
+  font-size: 1.15rem;
   font-weight: 600;
+  letter-spacing: -0.01em;
   color: var(--green-dark);
   cursor: pointer;
   gap: 16px;
-  transition: color 0.2s ease;
-}
-
-.question:hover {
-  color: var(--green-medium);
-}
-
-.itemOpen .question {
-  color: var(--green-medium);
 }
 
 .chevron {
   flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--green-light);
   color: var(--green-dark);
-  opacity: 0.5;
-  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: transform 0.4s var(--ease-out), background 0.3s ease, color 0.3s ease;
 }
 
 .chevronOpen {
   transform: rotate(180deg);
-  opacity: 1;
-  color: var(--green-medium);
+  background: var(--green-dark);
+  color: var(--gold);
 }
 
 .answer {
   max-height: 0;
   overflow: hidden;
-  transition: max-height 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: max-height 0.45s var(--ease-out);
 }
 
 .itemOpen .answer {
-  max-height: 300px;
+  max-height: 320px;
 }
 
 .answer p {
-  padding-bottom: 22px;
-  font-size: 0.95rem;
-  color: var(--green-dark);
-  opacity: 0.7;
+  padding: 0 28px 24px;
+  font-size: 1rem;
+  color: #3f5e4c;
   line-height: 1.75;
 }
 
 /* Contact block */
 .contact {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
   text-align: center;
-  background: var(--green-dark);
-  border-radius: 28px;
-  padding: 56px 40px;
+  background: linear-gradient(140deg, #1C3D2A 0%, #24503a 55%, #2D6444 100%);
+  border-radius: 36px;
+  padding: 60px 40px;
   color: var(--cream);
+  box-shadow: 0 40px 80px -40px rgba(28, 61, 42, 0.6);
 }
 
-.contactEmoji {
-  display: block;
-  font-size: 2.5rem;
-  margin-bottom: 16px;
+.contact::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  width: 420px;
+  height: 420px;
+  top: -200px;
+  right: -120px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(201, 168, 76, 0.3) 0%, transparent 65%);
+}
+
+.contactIcon {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 20px;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--gold);
+  color: var(--green-dark);
 }
 
 .contact h3 {
-  font-size: 1.5rem;
-  font-weight: 700;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
   margin-bottom: 10px;
 }
 
+.contact h3 em {
+  font-style: italic;
+  font-weight: 400;
+  color: var(--gold);
+}
+
 .contact p {
-  font-size: 0.95rem;
-  opacity: 0.65;
-  margin-bottom: 28px;
+  font-size: 1rem;
+  opacity: 0.7;
+  margin-bottom: 30px;
 }
 
-.contactBtn {
-  display: inline-block;
-  background: var(--gold);
-  color: var(--green-dark);
-  padding: 14px 32px;
-  border-radius: 12px;
-  font-weight: 700;
-  font-size: 0.95rem;
-  transition: opacity 0.2s ease, transform 0.2s ease;
-}
+@media (max-width: 600px) {
+  .question {
+    font-size: 1.02rem;
+    padding: 18px 18px 18px 22px;
+  }
 
-.contactBtn:hover {
-  opacity: 0.88;
-  transform: translateY(-2px);
+  .answer p {
+    padding: 0 22px 20px;
+  }
+
+  .contact {
+    padding: 44px 22px;
+    border-radius: 28px;
+  }
 }

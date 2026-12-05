@@ -7,6 +7,9 @@ import ArticleHero from '@/components/ArticleHero/ArticleHero'
 import Breadcrumb from '@/components/Breadcrumb/Breadcrumb'
 import styles from './page.module.css'
 import Link from 'next/link'
+import Image from 'next/image'
+import { getArticleImage } from '@/data/articleImages'
+import { PawIcon, ArrowIcon } from '@/components/Icons/Icons'
 
 const TableOfContents = dynamic(() => import('@/components/TableOfContents/TableOfContents'))
 
@@ -18,11 +21,19 @@ export async function generateMetadata({ params }) {
   const { slug } = await params
   const article = articles.find(a => a.slug === slug)
   if (!article) return {}
+  const image = getArticleImage(slug)
   return {
     title: `${article.title} — Canymo Blog`,
     description: article.excerpt,
     alternates: {
       canonical: `https://www.canymo.com/blog/${slug}`,
+    },
+    openGraph: {
+      type: 'article',
+      title: article.title,
+      description: article.excerpt,
+      url: `https://www.canymo.com/blog/${slug}`,
+      ...(image && { images: [{ url: `https://www.canymo.com${image.src}`, alt: image.alt }] }),
     },
   }
 }
@@ -138,6 +149,9 @@ export default async function ArticlePage({ params }) {
   }
 
   const isoDate = toISODate(article.date)
+  const image = getArticleImage(article.slug)
+  const plainText = (article.contentHtml || article.content || '').replace(/<[^>]+>/g, ' ')
+  const readingTime = Math.max(1, Math.round(plainText.split(/\s+/).filter(Boolean).length / 220))
 
   const articleSchema = {
     '@context': 'https://schema.org',
@@ -149,6 +163,7 @@ export default async function ArticlePage({ params }) {
     datePublished: isoDate,
     dateModified: isoDate,
     url: `https://www.canymo.com/blog/${article.slug}`,
+    ...(image && { image: `https://www.canymo.com${image.src}` }),
   }
 
   const faqSchema = faqItems.length > 0 ? {
@@ -178,6 +193,9 @@ export default async function ArticlePage({ params }) {
         date={article.date}
         excerpt={article.excerpt}
         color={CATEGORY_COLORS[article.category] || article.color}
+        image={image}
+        category={article.category}
+        readingTime={readingTime}
       />
 
       {/* Article Body */}
@@ -198,7 +216,7 @@ export default async function ArticlePage({ params }) {
             </div>
 
             <div className={styles.author}>
-              <div className={styles.authorAvatar}>🐾</div>
+              <div className={styles.authorAvatar}><PawIcon size={22} /></div>
               <div>
                 <strong>L'équipe Canymo</strong>
                 <p>Passionnés de santé canine, on écrit pour t'aider à faire les bons choix pour ton compagnon.</p>
@@ -212,9 +230,16 @@ export default async function ArticlePage({ params }) {
       <section className={styles.ctaSection}>
         <div className={styles.ctaContainer}>
           <div className={styles.cta}>
-            <h2>Prêt à passer à l'action ?</h2>
-            <p>Télécharge Canymo et commence le programme santé de ton chien aujourd'hui.</p>
-            <Link href="/tarifs" className={styles.ctaBtn}>Voir les plans →</Link>
+            <span className={`eyebrow ${styles.ctaEyebrow}`}>Passe à l'action</span>
+            <h2>Un programme sur-mesure <em>pour ton chien.</em></h2>
+            <p>Nutrition, exercice et suivi adaptés à sa race, son âge et son poids. Gratuit pour commencer.</p>
+            <div className={styles.ctaButtons}>
+              <a href="https://app.canymo.com" className="btn btn--gold btn--arrow">
+                <span>Essayer gratuitement</span>
+                <span className="btn__arrow"><ArrowIcon size={18} /></span>
+              </a>
+              <Link href="/tarifs" className="btn btn--ghost-light btn--plain">Voir les plans</Link>
+            </div>
           </div>
         </div>
       </section>
@@ -223,18 +248,34 @@ export default async function ArticlePage({ params }) {
       {others.length > 0 && (
         <section className={styles.others}>
           <div className={styles.othersContainer}>
-            <h2 className={styles.othersTitle}>À lire aussi</h2>
+            <span className="eyebrow">Continuer la lecture</span>
+            <h2 className={`display ${styles.othersTitle}`}>À lire <em>aussi</em></h2>
             <div className={styles.othersGrid}>
-              {others.map(a => (
+              {others.map(a => {
+                const otherImage = getArticleImage(a.slug)
+                return (
                 <Link key={a.slug} href={`/blog/${a.slug}`} className={styles.otherCard}>
-                  <div className={styles.otherImg} style={{ background: CATEGORY_COLORS[a.category] || a.color }} />
+                  <div className={styles.otherImg} style={{ background: CATEGORY_COLORS[a.category] || a.color }}>
+                    {otherImage && (
+                      <Image
+                        src={otherImage.src}
+                        alt={otherImage.alt}
+                        fill
+                        sizes="(max-width: 640px) calc(100vw - 48px), 540px"
+                        quality={55}
+                        className={styles.otherPhoto}
+                        style={{ objectPosition: otherImage.position }}
+                      />
+                    )}
+                  </div>
                   <div className={styles.otherBody}>
                     <span className={styles.otherDate}>{a.date}</span>
                     <h3 className={styles.otherTitle}>{a.title}</h3>
-                    <span className={styles.otherCta}>Lire →</span>
+                    <span className={styles.otherCta}>Lire l'article <ArrowIcon size={14} /></span>
                   </div>
                 </Link>
-              ))}
+                )
+              })}
             </div>
           </div>
         </section>

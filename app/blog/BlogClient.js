@@ -45,8 +45,9 @@ export default function BlogClient({ articles }) {
                       src={image.src}
                       alt={image.alt}
                       fill
-                      sizes="(max-width: 768px) 100vw, 560px"
-                      priority={i < 2}
+                      sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1148px) 50vw, 540px"
+                      quality={55}
+                      priority={i === 0}
                       className={styles.cardPhoto}
                       style={{ objectPosition: image.position }}
                     />

@@ -71,3 +71,173 @@ button {
   margin: 0 auto;
   padding: 0 var(--px);
 }
+
+/* ===================================================================
+   Shared design system (used across all pages)
+   =================================================================== */
+
+:root {
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Pill buttons with round arrow, same as the homepage */
+.btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  border-radius: 100px;
+  font-weight: 600;
+  font-size: 0.97rem;
+  line-height: 1;
+  overflow: hidden;
+  isolation: isolate;
+  transition: box-shadow 0.3s ease, background 0.25s ease, border-color 0.25s ease;
+}
+
+.btn--arrow {
+  padding: 8px 8px 8px 26px;
+}
+
+.btn--plain {
+  padding: 16px 26px;
+}
+
+.btn--primary {
+  background: var(--green-dark);
+  color: var(--cream);
+  box-shadow: 0 10px 30px -10px rgba(28, 61, 42, 0.55);
+}
+
+.btn--gold {
+  background: var(--gold);
+  color: var(--green-dark);
+  box-shadow: 0 12px 30px -10px rgba(201, 168, 76, 0.6);
+}
+
+.btn--light {
+  background: var(--cream);
+  color: var(--green-dark);
+}
+
+.btn--ghost {
+  background: transparent;
+  color: var(--green-dark);
+  border: 1.5px solid rgba(28, 61, 42, 0.2);
+}
+
+.btn--ghost:hover {
+  background: rgba(28, 61, 42, 0.05);
+  border-color: rgba(28, 61, 42, 0.45);
+}
+
+.btn--ghost-light {
+  background: transparent;
+  color: var(--cream);
+  border: 1.5px solid rgba(255, 250, 244, 0.3);
+}
+
+.btn--ghost-light:hover {
+  background: rgba(255, 250, 244, 0.08);
+}
+
+/* sliding fill on hover */
+.btn--primary::before,
+.btn--gold::before,
+.btn--light::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  transform: translateY(101%);
+  transition: transform 0.45s var(--ease-out);
+}
+
+.btn--primary::before { background: var(--green-medium); }
+.btn--gold::before { background: #d8b95f; }
+.btn--light::before { background: var(--gold); }
+
+.btn:hover::before {
+  transform: translateY(0);
+}
+
+.btn__arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  transition: transform 0.45s var(--ease-out);
+}
+
+.btn--primary .btn__arrow { background: var(--gold); color: var(--green-dark); }
+.btn--gold .btn__arrow { background: var(--green-dark); color: var(--gold); }
+.btn--light .btn__arrow { background: var(--green-dark); color: var(--cream); }
+
+.btn:hover .btn__arrow {
+  transform: rotate(-45deg);
+}
+
+/* Section eyebrow: small caps with a gold rule */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--green-medium);
+}
+
+.eyebrow::before {
+  content: '';
+  width: 28px;
+  height: 1px;
+  background: var(--gold);
+}
+
+/* Display heading with italic gold accent */
+.display {
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  color: var(--green-dark);
+}
+
+.display em,
+.accent-italic {
+  font-style: italic;
+  font-weight: 400;
+  color: var(--gold);
+}
+
+/* Entrance animation that never hides content (transform only, LCP-safe) */
+@keyframes rise {
+  from { transform: translateY(24px); }
+  to { transform: translateY(0); }
+}
+
+.rise {
+  animation: rise 1s var(--ease-out) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rise { animation: none; }
+  .btn::before, .btn__arrow { transition: none; }
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

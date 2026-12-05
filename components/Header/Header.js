@@ -1,6 +1,7 @@
 'use client'
 import { useState, useEffect } from 'react'
 import Link from 'next/link'
+import { PawIcon } from '@/components/Icons/Icons'
 import styles from './Header.module.css'
 
 export default function Header() {
@@ -23,7 +24,8 @@ export default function Header() {
       <header className={`${styles.header} ${scrolled ? styles.scrolled : ''}`}>
         <div className={styles.container}>
           <Link href="/" className={styles.logo} onClick={close}>
-            🐾 Canymo
+            <span className={styles.logoMark}><PawIcon size={16} strokeWidth={2} /></span>
+            Canymo
           </Link>
 
           <nav className={`${styles.nav} ${menuOpen ? styles.open : ''}`}>

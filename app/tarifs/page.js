@@ -1,5 +1,7 @@
 import FadeUp from '@/components/FadeUp/FadeUp'
 import Breadcrumb from '@/components/Breadcrumb/Breadcrumb'
+import PageHero from '@/components/PageHero/PageHero'
+import { CheckIcon, ArrowIcon } from '@/components/Icons/Icons'
 import styles from './page.module.css'
 
 export const metadata = {
@@ -85,21 +87,12 @@ export default function Tarifs() {
   return (
     <div className={styles.page}>
       <Breadcrumb items={[{ label: 'Accueil', href: '/' }, { label: 'Tarifs', href: '/tarifs' }]} />
-      <section className={styles.hero}>
-        <div className={styles.container}>
-          <FadeUp>
-            <span className={styles.eyebrow}>Tarifs</span>
-            <h1 className={styles.heroTitle}>
-              Commence gratuit.<br />
-              <span className={styles.accent}>Évolue à ton rythme.</span>
-            </h1>
-            <p className={styles.heroSub}>
-              Pas de carte bancaire pour commencer. Annule quand tu veux.
-              On a confiance en notre produit.
-            </p>
-          </FadeUp>
-        </div>
-      </section>
+      <PageHero
+        eyebrow="Tarifs"
+        title="Commence gratuit."
+        accent="Évolue à ton rythme."
+        subtitle="Pas de carte bancaire pour commencer. Annule quand tu veux. On a confiance en notre produit."
+      />
 
       <section className={styles.plansSection}>
         <div className={styles.container}>
@@ -110,7 +103,7 @@ export default function Tarifs() {
                   className={`${styles.planCard} ${plan.popular ? styles.popular : ''}`}
                   style={{ background: plan.color, color: plan.textColor }}
                 >
-                  {plan.popular && <div className={styles.popularBadge}>⭐ Le plus populaire</div>}
+                  {plan.popular && <div className={styles.popularBadge}>Le plus populaire</div>}
                   {plan.badge && <div className={styles.saveBadge}>{plan.badge}</div>}
 
                   <div className={styles.planName}>{plan.name}</div>
@@ -121,7 +114,12 @@ export default function Tarifs() {
                   <ul className={styles.featureList}>
                     {plan.features.map(f => (
                       <li key={f.label} className={`${styles.feature} ${!f.ok ? styles.featureMuted : ''}`}>
-                        <span className={styles.featureIcon}>{f.ok ? '✓' : '×'}</span>
+                        <span className={styles.featureIcon} aria-hidden="true">
+                          {f.ok ? <CheckIcon size={12} strokeWidth={3} /> : (
+                            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round"><path d="M6 6l12 12M18 6L6 18" /></svg>
+                          )}
+                        </span>
+                        <span className="sr-only">{f.ok ? 'Inclus :' : 'Non inclus :'}</span>
                         {f.label}
                       </li>
                     ))}
@@ -131,7 +129,8 @@ export default function Tarifs() {
                     href="#"
                     className={`${styles.planCta} ${styles[`cta_${plan.ctaStyle}`]}`}
                   >
-                    {plan.cta}
+                    <span>{plan.cta}</span>
+                    <span className={styles.planCtaArrow}><ArrowIcon size={16} /></span>
                   </a>
                 </div>
               </FadeUp>

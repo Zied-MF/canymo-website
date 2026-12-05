@@ -27,22 +27,6 @@ function FAQItem({ faq, index }) {
 export default function FAQClient({ faqs }) {
   return (
     <div className={styles.page}>
-      <section className={styles.hero}>
-        <div className={styles.container}>
-          <FadeUp>
-            <span className={styles.eyebrow}>FAQ</span>
-            <h1 className={styles.heroTitle}>
-              Toutes tes questions.<br />
-              <span className={styles.accent}>Des réponses claires.</span>
-            </h1>
-            <p className={styles.heroSub}>
-              Tu n'as pas trouvé la réponse que tu cherches ?
-              Écris-nous, on répond vite.
-            </p>
-          </FadeUp>
-        </div>
-      </section>
-
       <section className={styles.faqSection}>
         <div className={styles.container}>
           <div className={styles.faqList}>
@@ -53,10 +37,17 @@ export default function FAQClient({ faqs }) {
 
           <FadeUp delay={500}>
             <div className={styles.contact}>
-              <span className={styles.contactEmoji}>💬</span>
-              <h3>Tu as une autre question ?</h3>
+              <span className={styles.contactIcon}>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.7A8 8 0 1 1 21 12z" /></svg>
+              </span>
+              <h3>Tu as une autre <em>question ?</em></h3>
               <p>Notre équipe répond généralement dans l'heure en journée.</p>
-              <a href="#" className={styles.contactBtn}>Nous contacter</a>
+              <a href="/contact" className="btn btn--gold btn--arrow">
+                <span>Nous contacter</span>
+                <span className="btn__arrow">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+                </span>
+              </a>
             </div>
           </FadeUp>
         </div>

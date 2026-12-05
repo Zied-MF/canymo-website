@@ -1,6 +1,10 @@
 import FadeUp from '@/components/FadeUp/FadeUp'
 import Breadcrumb from '@/components/Breadcrumb/Breadcrumb'
+import PageHero from '@/components/PageHero/PageHero'
+import { PawIcon, SparkleIcon, ChartIcon, CheckIcon, ArrowIcon } from '@/components/Icons/Icons'
 import styles from './page.module.css'
+
+const STEP_ICONS = { '01': PawIcon, '02': SparkleIcon, '03': ChartIcon }
 
 export const metadata = {
   title: 'Comment ça marche — Canymo',
@@ -13,7 +17,6 @@ export const metadata = {
 const steps = [
   {
     number: '01',
-    icon: '🐾',
     title: 'Crée le profil de ton chien',
     duration: '2 minutes',
     details: [
@@ -27,7 +30,6 @@ const steps = [
   },
   {
     number: '02',
-    icon: '✨',
     title: 'Canymo génère un plan sur-mesure',
     duration: 'Instantané',
     details: [
@@ -41,7 +43,6 @@ const steps = [
   },
   {
     number: '03',
-    icon: '📈',
     title: 'Tu suis et ajustes la progression',
     duration: 'Au quotidien',
     details: [
@@ -75,51 +76,46 @@ export default function CommentCaMarche() {
     <div className={styles.page}>
       <Breadcrumb items={[{ label: 'Accueil', href: '/' }, { label: 'Comment ça marche', href: '/comment-ca-marche' }]} />
       {/* Hero */}
-      <section className={styles.hero}>
-        <div className={styles.container}>
-          <FadeUp>
-            <span className={styles.eyebrow}>Comment ça marche</span>
-            <h1 className={styles.heroTitle}>
-              3 étapes.<br />
-              <span className={styles.accent}>Un chien en pleine forme.</span>
-            </h1>
-            <p className={styles.heroSubtitle}>
-              Canymo transforme des données complexes en actions simples du quotidien.
-              Tu n'as pas besoin d'être expert — juste d'être là pour ton chien.
-            </p>
-          </FadeUp>
-        </div>
-      </section>
+      <PageHero
+        eyebrow="Comment ça marche"
+        title="3 étapes."
+        accent="Un chien en pleine forme."
+        subtitle="Canymo transforme des données complexes en actions simples du quotidien. Tu n'as pas besoin d'être expert — juste d'être là pour ton chien."
+      />
 
       {/* Steps */}
       <section className={styles.steps}>
         <div className={styles.container}>
-          {steps.map((step, i) => (
+          {steps.map((step, i) => {
+            const StepIcon = STEP_ICONS[step.number]
+            return (
             <FadeUp key={step.number} delay={0}>
               <div className={`${styles.step} ${i % 2 === 1 ? styles.stepReverse : ''}`}>
                 <div className={styles.stepVisual}>
                   <div className={styles.stepCard}>
                     <div className={styles.stepNum}>{step.number}</div>
-                    <div className={styles.stepIcon}>{step.icon}</div>
+                    <div className={styles.stepIcon}><StepIcon size={26} /></div>
                     <div className={styles.stepMeta}>
-                      <span className={styles.stepDuration}>⏱ {step.duration}</span>
+                      <span className={styles.stepDuration}>{step.duration}</span>
                     </div>
                     <ul className={styles.stepList}>
                       {step.details.map(d => (
                         <li key={d}>
-                          <span className={styles.check}>✓</span> {d}
+                          <span className={styles.check}><CheckIcon size={12} strokeWidth={3} /></span> {d}
                         </li>
                       ))}
                     </ul>
                   </div>
                 </div>
                 <div className={styles.stepContent}>
+                  <span className="eyebrow">Étape {step.number}</span>
                   <h2 className={styles.stepTitle}>{step.title}</h2>
                   <p className={styles.stepDesc}>{step.desc}</p>
                 </div>
               </div>
             </FadeUp>
-          ))}
+            )
+          })}
         </div>
       </section>
 
@@ -127,7 +123,10 @@ export default function CommentCaMarche() {
       <section className={styles.faqSection}>
         <div className={styles.container}>
           <FadeUp>
-            <h2 className={styles.faqTitle}>Questions fréquentes</h2>
+            <div className={styles.faqHeader}>
+              <span className="eyebrow">FAQ</span>
+              <h2 className={`display ${styles.faqTitle}`}>Questions <em>fréquentes</em></h2>
+            </div>
           </FadeUp>
           <div className={styles.faqList}>
             {faqs.map((faq, i) => (
@@ -146,11 +145,16 @@ export default function CommentCaMarche() {
       <section className={styles.cta}>
         <div className={styles.container}>
           <FadeUp>
-            <h2 className={styles.ctaTitle}>Prêt à commencer ?</h2>
-            <p className={styles.ctaSub}>Gratuit, sans carte bancaire.</p>
-            <div className={styles.ctaButtons}>
-              <a href="https://app.canymo.com" className={styles.btnPrimary}>Essayer gratuitement →</a>
-              <a href="/tarifs" className={styles.btnSecondary}>Voir les tarifs</a>
+            <div className={styles.ctaCard}>
+              <h2 className={styles.ctaTitle}>Prêt à <em>commencer ?</em></h2>
+              <p className={styles.ctaSub}>Gratuit, sans carte bancaire.</p>
+              <div className={styles.ctaButtons}>
+                <a href="https://app.canymo.com" className="btn btn--gold btn--arrow">
+                  <span>Essayer gratuitement</span>
+                  <span className="btn__arrow"><ArrowIcon size={18} /></span>
+                </a>
+                <a href="/tarifs" className="btn btn--ghost-light btn--plain">Voir les tarifs</a>
+              </div>
             </div>
           </FadeUp>
         </div>

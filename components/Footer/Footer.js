@@ -1,17 +1,29 @@
 import Link from 'next/link'
+import { ArrowIcon, HeartIcon, PawIcon } from '@/components/Icons/Icons'
 import styles from './Footer.module.css'
 
 export default function Footer() {
   return (
     <footer className={styles.footer}>
+      <div className={styles.glow} aria-hidden="true" />
       <div className={styles.container}>
+        <div className={styles.statement}>
+          <p className={styles.statementText}>
+            Ton chien mérite <em>d'être au top.</em>
+          </p>
+          <a href="https://app.canymo.com" className="btn btn--gold btn--arrow">
+            <span>Essayer gratuitement</span>
+            <span className="btn__arrow"><ArrowIcon size={18} /></span>
+          </a>
+        </div>
+
         <div className={styles.top}>
           <div className={styles.brand}>
-            <span className={styles.logo}>🐾 Canymo</span>
-            <p>L'app de santé pensée pour ton chien.</p>
-            <div className={styles.stores}>
-              <a href="https://app.canymo.com" className={styles.storeBtn}>Essayer gratuitement →</a>
-            </div>
+            <span className={styles.logo}>
+              <span className={styles.logoMark}><PawIcon size={16} strokeWidth={2} /></span>
+              Canymo
+            </span>
+            <p>L'app de santé pensée pour ton chien : nutrition, exercice et suivi sur-mesure.</p>
           </div>
 
           <div className={styles.cols}>
@@ -38,7 +50,9 @@ export default function Footer() {
 
         <div className={styles.bottom}>
           <span>© 2026 Canymo. Tous droits réservés.</span>
-          <span>Fait avec ❤️ pour les chiens de France</span>
+          <span className={styles.made}>
+            Fait avec <HeartIcon size={14} className={styles.heart} /> pour les chiens de France
+          </span>
         </div>
       </div>
     </footer>

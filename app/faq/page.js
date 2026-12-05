@@ -1,6 +1,7 @@
 import dynamic from 'next/dynamic'
 import StructuredData from '@/components/StructuredData/StructuredData'
 import Breadcrumb from '@/components/Breadcrumb/Breadcrumb'
+import PageHero from '@/components/PageHero/PageHero'
 
 const FAQClient = dynamic(() => import('./FAQClient'))
 
@@ -64,7 +65,15 @@ export default function FAQPage() {
   return (
     <>
       <StructuredData data={faqSchema} />
-      <Breadcrumb items={[{ label: 'Accueil', href: '/' }, { label: 'FAQ', href: '/faq' }]} />
+      <div style={{ paddingTop: 80, background: 'var(--cream)' }}>
+        <Breadcrumb items={[{ label: 'Accueil', href: '/' }, { label: 'FAQ', href: '/faq' }]} />
+        <PageHero
+          eyebrow="FAQ"
+          title="Toutes tes questions."
+          accent="Des réponses claires."
+          subtitle="Tu n'as pas trouvé la réponse que tu cherches ? Écris-nous, on répond vite."
+        />
+      </div>
       <FAQClient faqs={faqs} />
     </>
   )

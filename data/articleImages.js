@@ -14,11 +14,9 @@ const articleImages = {
     alt: "Vétérinaire auscultant un petit Spitz avec un stéthoscope sur une table d'examen",
   },
   'exercice-selon-race': {
-    src: '/images/chien-course-herbe.jpg',
     alt: "Chien au pelage roux courant joyeusement dans les hautes herbes d'un pré",
   },
   'regle-333-adoption-chien': {
-    src: '/images/femme-calin-chien.jpg',
     alt: 'Femme souriante serrant son chien contre elle dans un parc',
     position: '55% 35%',
   },
@@ -73,13 +71,12 @@ const articleImages = {
   },
   'chien-senior-adapter-exercice-alimentation-apres-7-ans': {
     alt: 'Portrait en gros plan d’un vieux Labrador chocolat au museau blanchi',
-    position: '50% 35%',
+    position: '50% 45%',
   },
   'chien-qui-s-ennuie-7-signes-comment-y-remedier': {
     alt: 'Deux Beagles allongés sur un canapé, l’air désœuvré',
   },
   'golden-retriever-programme-exercice-ideal': {
-    src: '/images/golden-retriever-foret-lumiere.jpg',
     alt: 'Golden Retriever debout dans une clairière ensoleillée, le regard attentif',
     position: '50% 30%',
   },

@@ -1,6 +1,6 @@
 'use client'
 import { useRef } from 'react'
-import Image from 'next/image'
+import HeroVideo from './HeroVideo'
 import { m, useMotionValue, useScroll, useSpring, useTransform } from 'motion/react'
 import SplitText from '@/components/Motion/SplitText'
 import Magnetic from '@/components/Motion/Magnetic'
@@ -104,13 +104,12 @@ export default function Hero() {
               animate={{ opacity: 1, scale: 1, rotate: -4 }}
               transition={{ duration: 1.3, ease: EASE, delay: 0.1 }}
             >
-              <Image
-                src="/images/golden-retriever-foret-lumiere.jpg"
-                alt="Golden Retriever debout dans une clairière ensoleillée, portant un harnais, le regard attentif"
-                fill
-                priority
-                sizes="(max-width: 480px) 0px, (max-width: 960px) 260px, 320px"
-                className={styles.photoImg}
+              <HeroVideo
+                src="/videos/golden-retriever-herbe.mp4"
+                poster="/images/golden-retriever-herbe-poster.jpg"
+                alt="Golden Retriever souriant, la langue sortie, debout dans l'herbe d'un jardin"
+                sizes="(max-width: 480px) 0px, (max-width: 960px) 240px, 280px"
+                imgClassName={styles.photoImg}
               />
             </m.div>
             <m.span

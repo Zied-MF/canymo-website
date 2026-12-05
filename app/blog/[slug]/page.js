@@ -9,6 +9,7 @@ import styles from './page.module.css'
 import Link from 'next/link'
 import Image from 'next/image'
 import { getArticleImage } from '@/data/articleImages'
+import { frenchTypo } from '@/lib/frenchTypography'
 import { PawIcon, ArrowIcon } from '@/components/Icons/Icons'
 
 const TableOfContents = dynamic(() => import('@/components/TableOfContents/TableOfContents'))
@@ -24,7 +25,7 @@ export async function generateMetadata({ params }) {
   const image = getArticleImage(slug)
   return {
     // seoTitle: shorter <title> for search results; the H1 keeps article.title
-    title: article.seoTitle || article.title,
+    title: frenchTypo(article.seoTitle || article.title),
     description: article.excerpt,
     alternates: {
       canonical: `https://www.canymo.com/blog/${slug}`,
@@ -33,7 +34,7 @@ export async function generateMetadata({ params }) {
       type: 'article',
       publishedTime: toISODate(article.date),
       ...(article.updated && { modifiedTime: article.updated }),
-      title: article.seoTitle || article.title,
+      title: frenchTypo(article.seoTitle || article.title),
       description: article.excerpt,
       url: `https://www.canymo.com/blog/${slug}`,
       ...(image && { images: [{ url: `https://www.canymo.com${image.src}`, alt: image.alt }] }),
@@ -205,7 +206,7 @@ export default async function ArticlePage({ params }) {
 
       {/* Article Header with sticky band */}
       <ArticleHero
-        title={article.title}
+        title={frenchTypo(article.title)}
         date={article.date}
         excerpt={article.excerpt}
         color={CATEGORY_COLORS[article.category] || article.color}

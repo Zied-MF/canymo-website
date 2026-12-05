@@ -1,6 +1,6 @@
 const article = {
   slug: 'friandises-pour-chien-lesquelles-choisir-sans-culpabiliser',
-  title: 'Friandises pour Chien : Lesquelles Choisir Sans Culpabiliser',
+  title: "Friandises pour chien : lesquelles choisir sans culpabiliser",
   date: '27 mai 2026',
   updated: '2026-12-05',
   category: 'Nutrition',

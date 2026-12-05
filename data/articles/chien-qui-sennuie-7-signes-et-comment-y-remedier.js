@@ -1,7 +1,7 @@
 const article = {
   slug: 'chien-qui-s-ennuie-7-signes-comment-y-remedier',
   category: 'Comportement',
-  title: 'Chien qui S\'ennuie : 7 Signes et Comment y Remédier',
+  title: "Chien qui s'ennuie : 7 signes et comment y remédier",
   date: '17 mai 2026',
   updated: '2026-12-05',
   color: '#7a5c1e',

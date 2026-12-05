@@ -1,8 +1,8 @@
 const article = {
   slug: 'aliments-toxiques-chien-liste-complete',
   category: 'Nutrition',
-  title: 'Aliments Toxiques pour Chien : Liste Complète à Connaître Absolument',
-  seoTitle: "Aliments Toxiques pour Chien : Liste et Gestes d'Urgence",
+  title: "Aliments toxiques pour chien : liste complète à connaître absolument",
+  seoTitle: "Aliments toxiques pour chien : liste et gestes d'urgence",
   date: '3 mai 2026',
   updated: '2026-12-05',
   color: '#7a5c1e',

@@ -1,7 +1,7 @@
 const article = {
   slug: 'golden-retriever-programme-exercice-ideal',
-  title: 'Golden Retriever Exercice : Programme Complet pour une Santé Optimale',
-  seoTitle: "Golden Retriever et Exercice : Programme Selon son Âge",
+  title: "Golden retriever et exercice : programme complet pour une santé optimale",
+  seoTitle: "Golden retriever et exercice : programme selon son âge",
   date: '23 mai 2026',
   updated: '2026-12-05',
   category: 'Exercice',

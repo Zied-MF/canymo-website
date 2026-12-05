@@ -1,8 +1,8 @@
 const article = {
   slug: 'labrador-exercice-alimentation-gestion-poids',
   category: 'Race',
-  title: 'Labrador : Guide Complet Exercice, Alimentation et Gestion du Poids',
-  seoTitle: "Labrador : Exercice, Alimentation et Gestion du Poids",
+  title: "Labrador : guide complet exercice, alimentation et gestion du poids",
+  seoTitle: "Labrador : exercice, alimentation et gestion du poids",
   date: '1 mai 2026',
   updated: '2026-12-05',
   color: '#7a5c1e',

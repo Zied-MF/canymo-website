@@ -1,7 +1,7 @@
 const article = {
   slug: 'barf-pour-chien-guide-complet-debutants',
   category: 'Nutrition',
-  title: 'BARF pour Chien : Guide Complet pour Débutants en 2026',
+  title: "BARF pour chien : guide complet pour débutants",
   date: '25 avril 2026',
   updated: '2026-12-05',
   color: '#7a5c1e',

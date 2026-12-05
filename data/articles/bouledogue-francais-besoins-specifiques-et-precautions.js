@@ -1,7 +1,7 @@
 const article = {
   slug: 'bouledogue-francais-besoins-specifiques-precautions',
-  title: 'Bouledogue Français : Besoins Spécifiques et Précautions pour sa Santé',
-  seoTitle: "Bouledogue Français : Problèmes de Santé et Précautions",
+  title: "Bouledogue français : besoins spécifiques et précautions pour sa santé",
+  seoTitle: "Bouledogue français : problèmes de santé et précautions",
   date: '2 juin 2026',
   updated: '2026-12-05',
   category: 'Santé',

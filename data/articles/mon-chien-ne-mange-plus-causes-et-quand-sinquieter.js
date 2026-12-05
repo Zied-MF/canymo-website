@@ -1,7 +1,7 @@
 const article = {
   slug: 'mon-chien-ne-mange-plus-causes-et-quand-sinquieter',
   category: 'Santé',
-  title: 'Mon Chien Ne Mange Plus : Causes et Quand S\'inquiéter',
+  title: "Mon chien ne mange plus : causes et quand s'inquiéter",
   date: '12 avril 2026',
   updated: '2026-12-05',
   color: '#7a5c1e',

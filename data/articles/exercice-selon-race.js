@@ -1,7 +1,7 @@
 const article = {
   slug: 'exercice-selon-race',
   category: 'Exercice',
-  title: 'Exercice Chien : Combien de Temps Selon la Race ?',
+  title: "Exercice du chien : combien de temps selon la race ?",
   date: '5 mars 2025',
   updated: '2026-12-05',
   color: '#C9A84C',

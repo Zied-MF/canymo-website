@@ -1,8 +1,8 @@
 const article = {
   slug: 'promener-son-chien-frequence-duree-erreurs-a-eviter',
   category: 'Exercice',
-  title: 'Promener son Chien : Guide Complet sur la Fréquence, Durée et Erreurs à Éviter',
-  seoTitle: "Promener son Chien : Fréquence, Durée et Erreurs à Éviter",
+  title: "Promener son chien : guide complet sur la fréquence, durée et erreurs à éviter",
+  seoTitle: "Promener son chien : fréquence, durée et erreurs à éviter",
   date: '17 avril 2026',
   updated: '2026-12-05',
   color: '#7a5c1e',

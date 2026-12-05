@@ -1,7 +1,7 @@
 const article = {
   slug: 'surpoids-chien-dangers',
   category: 'Santé',
-  title: 'Chien en Surpoids : Dangers et Solutions Efficaces',
+  title: "Chien en surpoids : dangers et solutions efficaces",
   date: '12 mars 2025',
   updated: '2026-12-05',
   color: '#2D6444',

@@ -1,7 +1,8 @@
 const article = {
   slug: 'regle-333-adoption-chien',
   category: 'Comportement',
-  title: "Règle du 3-3-3 Chien : Comprendre l'Adaptation Après Adoption",
+  title: "La règle du 3-3-3 chez le chien : comprendre l'adaptation après adoption",
+  seoTitle: "Règle du 3-3-3 chez le chien : l'adaptation après adoption",
   date: '11 mars 2025',
   updated: '2026-12-05',
   color: '#3d6b8e',

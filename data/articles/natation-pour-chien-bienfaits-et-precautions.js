@@ -1,7 +1,7 @@
 const article = {
 slug: 'natation-chien-bienfaits-precautions',
   category: 'Exercice',
-title: 'Natation pour Chien : Bienfaits et Précautions Essentielles',
+title: "Natation pour chien : bienfaits et précautions essentielles",
 date: '13 mai 2026',
 updated: '2026-12-05',
 color: '#7a5c1e',

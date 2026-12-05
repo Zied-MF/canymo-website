@@ -1,7 +1,7 @@
 const article = {
   slug: 'nutrition-chien-mythes',
   category: 'Nutrition',
-  title: '5 Mythes sur la Nutrition Canine à Oublier Définitivement',
+  title: "5 mythes sur la nutrition canine à oublier définitivement",
   date: '26 février 2025',
   updated: '2026-12-05',
   color: '#1C3D2A',

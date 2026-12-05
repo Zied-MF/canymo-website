@@ -1,7 +1,7 @@
 const article = {
   slug: 'chien-hyperactif-comment-calmer-naturellement',
-  title: 'Chien Hyperactif : Comment le Calmer Naturellement avec 7 Méthodes Efficaces',
-  seoTitle: "Chien Hyperactif : 7 Méthodes Naturelles pour le Calmer",
+  title: "Chien hyperactif : comment le calmer naturellement avec 7 méthodes efficaces",
+  seoTitle: "Chien hyperactif : 7 méthodes naturelles pour le calmer",
   date: '30 mai 2026',
   updated: '2026-12-05',
   category: 'Comportement',

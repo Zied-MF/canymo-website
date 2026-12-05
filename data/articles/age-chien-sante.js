@@ -1,7 +1,7 @@
 const article = {
   slug: 'age-chien-sante',
   category: 'Santé',
-  title: "Santé du Chien Selon l'Âge : Ce Qui Change à Chaque Étape",
+  title: "Santé du chien selon l'âge : ce qui change à chaque étape",
   date: '18 février 2025',
   updated: '2026-12-05',
   color: '#7a5c1e',

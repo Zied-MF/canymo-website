@@ -1,6 +1,6 @@
 const article = {
   slug: 'chien-qui-ne-veut-pas-marcher-causes-et-solutions',
-  title: 'Chien qui Ne Veut Pas Marcher : Causes et Solutions Efficaces',
+  title: "Chien qui ne veut pas marcher : causes et solutions efficaces",
   date: '06 juin 2026',
   updated: '2026-12-05',
   category: 'Comportement',

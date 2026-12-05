@@ -1,8 +1,8 @@
 const article = {
   slug: 'chien-senior-adapter-exercice-alimentation-apres-7-ans',
   category: 'Santé',
-  title: 'Chien Senior : Adapter l\'Exercice et l\'Alimentation Après 7 Ans',
-  seoTitle: "Chien Senior : Adapter Exercice et Alimentation Après 7 Ans",
+  title: "Chien senior : adapter l'exercice et l'alimentation après 7 ans",
+  seoTitle: "Chien senior : adapter exercice et alimentation après 7 ans",
   date: '15 mai 2026',
   updated: '2026-12-05',
   color: '#7a5c1e',

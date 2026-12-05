@@ -1,6 +1,6 @@
 const article = {
   slug: 'faire-maigrir-son-chien-programme-8-semaines',
-  title: 'Faire Maigrir son Chien : Programme Complet en 8 Semaines',
+  title: "Faire maigrir son chien : programme complet en 8 semaines",
   date: '10 juin 2026',
   updated: '2026-12-05',
   category: 'Santé',

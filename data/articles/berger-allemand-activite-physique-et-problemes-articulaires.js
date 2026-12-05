@@ -1,8 +1,8 @@
 const article = {
   slug: 'berger-allemand-exercice-problemes-articulaires',
   category: 'Race',
-  title: 'Berger Allemand et Exercice : Guide pour Prévenir les Problèmes Articulaires',
-  seoTitle: "Berger Allemand et Exercice : Protéger ses Articulations",
+  title: "Berger allemand et exercice : guide pour prévenir les problèmes articulaires",
+  seoTitle: "Berger allemand et exercice : protéger ses articulations",
   date: '23 avril 2026',
   updated: '2026-12-05',
   color: '#7a5c1e',

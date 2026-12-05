@@ -1,8 +1,8 @@
 const article = {
   slug: 'cavalier-king-charles-sante-poids-activite',
   category: 'Race',
-  title: 'Cavalier King Charles : Guide Complet Santé, Poids et Activité',
-  seoTitle: "Cavalier King Charles : Santé, Poids Idéal et Activité",
+  title: "Cavalier King Charles : guide complet santé, poids et activité",
+  seoTitle: "Cavalier King Charles : santé, poids idéal et activité",
   date: '5 mai 2026',
   updated: '2026-12-05',
   color: '#7a5c1e',

@@ -1,7 +1,7 @@
 const article = {
   slug: 'poids-ideal-chien-race-tableau-complet',
   category: 'Santé',
-  title: 'Poids Idéal du Chien Selon sa Race : Tableau Complet 2026',
+  title: "Poids idéal du chien selon sa race : tableau complet",
   date: '29 avril 2026',
   updated: '2026-12-05',
   color: '#7a5c1e',

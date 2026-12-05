@@ -1,8 +1,8 @@
 const article = {
   slug: 'routine-quotidienne-chien-importance-horaires',
   category: 'Comportement',
-  title: 'Routine Quotidienne pour Chien : L\'Importance des Horaires Fixes',
-  seoTitle: "Routine du Chien : Pourquoi des Horaires Fixes l'Apaisent",
+  title: "Routine quotidienne pour chien : l'importance des horaires fixes",
+  seoTitle: "Routine du chien : pourquoi des horaires fixes l'apaisent",
   date: '27 avril 2026',
   updated: '2026-12-05',
   color: '#7a5c1e',

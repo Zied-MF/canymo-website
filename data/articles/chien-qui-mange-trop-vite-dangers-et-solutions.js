@@ -1,7 +1,7 @@
 const article = {
   slug: 'chien-qui-mange-trop-vite-dangers-et-solutions',
   category: 'Santé',
-  title: 'Chien qui Mange Trop Vite : Dangers et Solutions Efficaces',
+  title: "Chien qui mange trop vite : dangers et solutions efficaces",
   date: '9 mai 2026',
   updated: '2026-12-05',
   color: '#7a5c1e',

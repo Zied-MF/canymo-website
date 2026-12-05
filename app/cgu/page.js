@@ -2,7 +2,7 @@ import styles from './page.module.css'
 import Breadcrumb from '@/components/Breadcrumb/Breadcrumb'
 
 export const metadata = {
-  title: "Conditions Générales d'Utilisation | Canymo",
+  title: "Conditions générales d'utilisation",
   description: "Conditions générales d'utilisation de l'application Canymo - coaching bien-être pour chiens",
   alternates: {
     canonical: 'https://www.canymo.com/cgu',

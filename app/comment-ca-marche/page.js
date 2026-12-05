@@ -7,7 +7,7 @@ import styles from './page.module.css'
 const STEP_ICONS = { '01': PawIcon, '02': SparkleIcon, '03': ChartIcon }
 
 export const metadata = {
-  title: 'Comment ça marche — Canymo',
+  title: 'Comment ça marche',
   description: 'Découvrez comment Canymo crée un programme santé personnalisé pour votre chien en 3 étapes simples.',
   alternates: {
     canonical: 'https://www.canymo.com/comment-ca-marche',

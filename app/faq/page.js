@@ -41,7 +41,7 @@ const faqs = [
 ]
 
 export const metadata = {
-  title: 'FAQ — Canymo',
+  title: 'FAQ',
   description: 'Toutes les réponses à vos questions sur Canymo, l\'app de santé et bien-être pour chiens.',
   alternates: {
     canonical: 'https://www.canymo.com/faq',

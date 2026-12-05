@@ -1,11 +1,13 @@
 import FadeUp from '@/components/FadeUp/FadeUp'
 import Breadcrumb from '@/components/Breadcrumb/Breadcrumb'
 import PageHero from '@/components/PageHero/PageHero'
+import StructuredData from '@/components/StructuredData/StructuredData'
+import { softwareAppSchema } from '@/data/schemas'
 import { CheckIcon, ArrowIcon } from '@/components/Icons/Icons'
 import styles from './page.module.css'
 
 export const metadata = {
-  title: 'Tarifs — Canymo',
+  title: 'Tarifs',
   description: 'Découvrez les plans Canymo : Free, Pro mensuel et Pro annuel. Commencez gratuitement.',
   alternates: {
     canonical: 'https://www.canymo.com/tarifs',
@@ -84,6 +86,7 @@ const plans = [
 export default function Tarifs() {
   return (
     <div className={styles.page}>
+      <StructuredData data={softwareAppSchema} />
       <Breadcrumb items={[{ label: 'Accueil', href: '/' }, { label: 'Tarifs', href: '/tarifs' }]} />
       <PageHero
         eyebrow="Tarifs"
@@ -124,7 +127,7 @@ export default function Tarifs() {
                   </ul>
 
                   <a
-                    href="#"
+                    href="https://app.canymo.com"
                     className={`${styles.planCta} ${styles[`cta_${plan.ctaStyle}`]}`}
                   >
                     <span>{plan.cta}</span>

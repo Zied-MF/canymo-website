@@ -2,7 +2,7 @@ import styles from '../cgu/page.module.css'
 import Breadcrumb from '@/components/Breadcrumb/Breadcrumb'
 
 export const metadata = {
-  title: 'Politique de Confidentialité | Canymo',
+  title: 'Politique de confidentialité',
   description: 'Politique de confidentialité de l\'application Canymo',
   alternates: {
     canonical: 'https://www.canymo.com/confidentialite',

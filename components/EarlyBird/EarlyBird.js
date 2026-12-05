@@ -26,7 +26,7 @@ export default function EarlyBird() {
               </p>
               <div className={styles.actions}>
                 <Magnetic>
-                  <a href="#" className={styles.btn}>
+                  <a href="https://app.canymo.com" className={styles.btn}>
                     <span>Réserver ma place gratuite</span>
                     <span className={styles.btnArrow}><ArrowIcon size={18} /></span>
                   </a>

@@ -23,7 +23,7 @@ export async function generateMetadata({ params }) {
   if (!article) return {}
   const image = getArticleImage(slug)
   return {
-    title: `${article.title} — Canymo Blog`,
+    title: article.title,
     description: article.excerpt,
     alternates: {
       canonical: `https://www.canymo.com/blog/${slug}`,
@@ -78,7 +78,7 @@ function extractHeadingsFromContent(content) {
 
 // Extracts FAQ { question, answer } pairs from the "Questions fréquentes" section
 function extractFaqFromHtml(html) {
-  const faqMatch = html.match(/<h2[^>]*>Questions fréquentes<\/h2>([\s\S]*?)(?:<h2|$)/)
+  const faqMatch = html.match(/<h2[^>]*>Questions fréquentes<\/h2>([\s\S]*?)(?:<h2|$)/i)
   if (!faqMatch) return []
   const section = faqMatch[1]
   return [...section.matchAll(/<h3>([\s\S]*?)<\/h3>[\s\S]*?<p>([\s\S]*?)<\/p>/g)].map(

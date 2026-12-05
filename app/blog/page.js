@@ -7,7 +7,7 @@ import PageHero from '@/components/PageHero/PageHero'
 import styles from './page.module.css'
 
 export const metadata = {
-  title: 'Blog — Canymo',
+  title: 'Blog',
   description: 'Conseils santé, nutrition et bien-être pour ton chien. Écrits par des passionnés.',
   alternates: {
     canonical: 'https://www.canymo.com/blog',

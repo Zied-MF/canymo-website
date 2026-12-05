@@ -1,5 +1,6 @@
 import dynamic from 'next/dynamic'
 import StructuredData from '@/components/StructuredData/StructuredData'
+import { softwareAppSchema } from '@/data/schemas'
 import Hero from '@/components/Hero/Hero'
 import HowItWorks from '@/components/HowItWorks/HowItWorks'
 import Features from '@/components/Features/Features'
@@ -20,16 +21,10 @@ export const metadata = {
   alternates: { canonical: '/' },
 }
 
-const homeBreadcrumb = {
-  '@context': 'https://schema.org',
-  '@type': 'BreadcrumbList',
-  itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Canymo', item: 'https://www.canymo.com' }],
-}
-
 export default function Home() {
   return (
     <MotionProvider>
-      <StructuredData data={homeBreadcrumb} />
+      <StructuredData data={softwareAppSchema} />
       <Hero />
       <Stats />
       <Marquee />

@@ -14,7 +14,7 @@ const article = {
 
     <p>Bien appliquée, cette approche prévient l'obésité et aide votre Labrador à rester vif et mobile jusqu'à un âge avancé.</p>
 
-    <h2>Besoins d'exercice spécifiques du Labrador</h2>
+    <h2>Besoins d'exercice spécifiques du labrador</h2>
 
     <p>Un Labrador adulte a besoin en moyenne de 60 à 90 minutes d'activité physique par jour. Cette race de travail possède une énergie naturellement élevée qui doit être canalisée pour éviter les comportements destructeurs et maintenir un poids optimal.</p>
 
@@ -52,7 +52,7 @@ const article = {
 
     <p>Les randonnées en terrain varié développent l'endurance et la proprioception. L'alternance entre montées, descentes et terrains plats sollicite différents groupes musculaires tout en maintenant l'intérêt du chien.</p>
 
-    <h2>Alimentation équilibrée pour le Labrador</h2>
+    <h2>Alimentation équilibrée pour le labrador</h2>
 
     <p>L'alimentation du Labrador doit être particulièrement surveillée, car la race est génétiquement prédisposée à l'obésité. Des chercheurs de l'Université de Cambridge ont découvert en 2016 une mutation du gène POMC, présente chez environ un Labrador sur quatre, qui augmente la sensation de faim. Si votre Labrador semble avoir toujours faim, ce n'est pas forcément du caprice.</p>
 
@@ -115,7 +115,7 @@ const article = {
 
     <p>Les examens sanguins annuels détectent les troubles métaboliques (diabète, hypothyroïdie) qui peuvent compliquer la gestion du poids. Ces analyses permettent d'adapter le protocole alimentaire si nécessaire.</p>
 
-    <h2>Prévention de l'obésité chez le Labrador</h2>
+    <h2>Prévention de l'obésité chez le labrador</h2>
 
     <p>La prévention reste la meilleure stratégie pour garder votre Labrador en forme. L'instauration de bonnes habitudes dès le plus jeune âge facilite grandement la gestion du poids à l'âge adulte.</p>
 
@@ -151,19 +151,19 @@ const article = {
 
     <h2>Questions fréquentes</h2>
 
-    <h3>Quelle quantité d'exercice quotidien pour un Labrador adulte ?</h3>
+    <h3>Quelle quantité d'exercice quotidien pour un labrador adulte ?</h3>
     <p>Un Labrador adulte nécessite 60 à 90 minutes d'exercice quotidien répartis en plusieurs sessions. Cette durée inclut promenades, jeux et activités physiques variées. Les chiens très actifs ou de travail peuvent nécessiter jusqu'à 2 heures d'activité quotidienne pour maintenir leur équilibre physique et mental.</p>
 
-    <h3>Comment savoir si mon Labrador est en surpoids ?</h3>
+    <h3>Comment savoir si mon labrador est en surpoids ?</h3>
     <p>Palpez les côtes de votre Labrador : elles doivent être facilement perceptibles sans pression excessive mais non visibles. Vue de profil, la taille doit être légèrement marquée derrière les côtes. Un score de condition corporelle entre 4 et 5 sur 9 indique un poids optimal. En cas de doute, consultez votre vétérinaire pour une évaluation professionnelle.</p>
 
-    <h3>Quelle alimentation choisir pour un Labrador senior ?</h3>
+    <h3>Quelle alimentation choisir pour un labrador senior ?</h3>
     <p>Les Labradors seniors nécessitent une alimentation adaptée avec 20-30% de calories en moins que les adultes actifs. Privilégiez des croquettes "senior" enrichies en glucosamine, chondroïtine et antioxydants. Le taux de protéines doit rester élevé (22-26%) pour préserver la masse musculaire, tandis que les matières grasses peuvent être réduites (8-12%).</p>
 
-    <h3>La natation est-elle bénéfique pour tous les Labradors ?</h3>
+    <h3>La natation est-elle bénéfique pour tous les labradors ?</h3>
     <p>La natation constitue l'exercice idéal pour la majorité des Labradors, particulièrement ceux souffrant de problèmes articulaires. Cet exercice à faible impact sollicite tous les groupes musculaires sans stress articulaire. Cependant, tous les chiens ne sont pas naturellement à l'aise dans l'eau : une introduction progressive et sécurisée est indispensable.</p>
 
-    <h3>À quelle fréquence peser mon Labrador ?</h3>
+    <h3>À quelle fréquence peser mon labrador ?</h3>
     <p>Pesez votre Labrador adulte mensuellement pour détecter rapidement les variations de poids. En période de croissance, une pesée hebdomadaire est recommandée. Les chiens en surpoids ou suivant un régime nécessitent un contrôle hebdomadaire. Utilisez toujours la même balance et pesez à jeun pour des résultats cohérents.</p>
 
     <h2>Conclusion</h2>

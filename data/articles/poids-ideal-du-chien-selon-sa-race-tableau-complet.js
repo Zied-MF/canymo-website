@@ -21,7 +21,7 @@ const article = {
 
     <p>Les écarts sont énormes : les races toy pèsent entre 1 et 4 kg, les races moyennes entre 15 et 30 kg, et certaines races géantes dépassent 80 kg.</p>
 
-    <h3>Facteurs Déterminants du Poids de Race</h3>
+    <h3>Facteurs déterminants du poids de race</h3>
 
     <p>Au sein d'une même race, plusieurs facteurs expliquent qu'un chien soit plus lourd qu'un autre sans être gros pour autant.</p>
 
@@ -32,11 +32,11 @@ const article = {
       <li><strong>Ossature et musculature :</strong> un chien très musclé peut dépasser la fourchette sans être en surpoids</li>
     </ul>
 
-    <h2>Tableau Complet du Poids Idéal par Race</h2>
+    <h2>Tableau complet du poids idéal par race</h2>
 
     <p>Les fourchettes ci-dessous sont des repères pour des adultes. Quand le standard distingue mâles et femelles, les deux sont indiqués.</p>
 
-    <h3>Races Toy et Naines (1-10 kg)</h3>
+    <h3>Races toy et naines (1-10 kg)</h3>
 
     <ul>
       <li><strong>Chihuahua :</strong> 1,5-3 kg (mâles et femelles)</li>
@@ -49,7 +49,7 @@ const article = {
       <li><strong>Shih Tzu :</strong> 4-7,5 kg</li>
     </ul>
 
-    <h3>Petites et Moyennes Races (5-25 kg)</h3>
+    <h3>Petites et moyennes races (5-25 kg)</h3>
 
     <ul>
       <li><strong>Jack Russell Terrier :</strong> 5-8 kg</li>
@@ -61,7 +61,7 @@ const article = {
       <li><strong>Épagneul Breton :</strong> 13-18 kg</li>
     </ul>
 
-    <h3>Races Moyennes à Grandes (20-45 kg)</h3>
+    <h3>Races moyennes à grandes (20-45 kg)</h3>
 
     <ul>
       <li><strong>Labrador Retriever :</strong> 25-32 kg (femelles), 30-36 kg (mâles)</li>
@@ -72,7 +72,7 @@ const article = {
       <li><strong>Pointer :</strong> 20-30 kg (femelles), 25-34 kg (mâles)</li>
     </ul>
 
-    <h3>Races Géantes (45-90 kg)</h3>
+    <h3>Races géantes (45-90 kg)</h3>
 
     <ul>
       <li><strong>Dogue Allemand :</strong> 45-60 kg (femelles), 55-90 kg (mâles)</li>
@@ -82,13 +82,13 @@ const article = {
       <li><strong>Léonberg :</strong> 45-60 kg (femelles), 60-77 kg (mâles)</li>
     </ul>
 
-    <h2>Comment Évaluer le Poids Idéal de Votre Chien</h2>
+    <h2>Comment évaluer le poids idéal de votre chien</h2>
 
     <p>La balance ne suffit pas : il faut la compléter par l'observation et la palpation. Les vétérinaires utilisent pour cela la note d'état corporel, ou <a href="/blog/comment-savoir-si-mon-chien-est-en-surpoids-test-visuel">Body Condition Score (BCS)</a>, une échelle de 1 à 9.</p>
 
     <p>Elle permet de repérer un surpoids avant qu'il ne pose problème. Un score de 4-5/9 correspond au poids optimal, tandis que 6-7 indique un surpoids et 8-9 une obésité clinique.</p>
 
-    <h3>Examen Tactile à Domicile</h3>
+    <h3>Examen tactile à domicile</h3>
 
     <p>Vous pouvez faire une première évaluation vous-même, en palpant doucement votre chien. Voici ce que vous devez constater chez un chien au bon poids :</p>
 
@@ -99,13 +99,13 @@ const article = {
       <li><strong>Base de la queue :</strong> Os palpables sans accumulation graisseuse</li>
     </ul>
 
-    <h2>Variations du Poids Idéal Selon l'Âge et le Sexe</h2>
+    <h2>Variations du poids idéal selon l'âge et le sexe</h2>
 
     <p>Le poids évolue avec l'âge. Les chiots atteignent environ la moitié de leur poids adulte vers 4-5 mois pour les petites races, et plus tard pour les grandes races.</p>
 
     <p>Chez les seniors (dès 7 ans pour les grandes races, vers 10 ans pour les petites), le métabolisme ralentit et la prise de poids devient plus facile : pesez-les plus souvent.</p>
 
-    <h3>Impact du Dimorphisme Sexuel</h3>
+    <h3>Impact du dimorphisme sexuel</h3>
 
     <p>L'écart de poids entre mâles et femelles varie selon la race. En règle générale, il est faible chez les petits chiens et marqué chez les grandes races :</p>
 
@@ -115,7 +115,7 @@ const article = {
       <li><strong>Grandes et géantes races :</strong> écart marqué, parfois plus de 10 kg</li>
     </ul>
 
-    <h2>Conséquences Sanitaires des Écarts Pondéraux</h2>
+    <h2>Conséquences sanitaires des écarts pondéraux</h2>
 
     <p>S'éloigner durablement de son poids idéal a des conséquences sur la santé. Le surpoids est le cas le plus fréquent, et il raccourcit la vie : jusqu'à 2 ans et demi de moins selon l'étude de Liverpool citée plus haut, selon la race.</p>
 
@@ -123,7 +123,7 @@ const article = {
 
     <p>L'insuffisance pondérale, moins fréquente, fragilise le système immunitaire et altère la thermorégulation. Chez le chiot, une alimentation insuffisante peut aussi perturber la croissance.</p>
 
-    <h3>Races à Risque Spécifique</h3>
+    <h3>Races à risque spécifique</h3>
 
     <p>Certaines races sont plus exposées que d'autres et méritent une surveillance plus rapprochée.</p>
 
@@ -133,13 +133,13 @@ const article = {
       <li><strong>Variations saisonnières :</strong> Races nordiques (Husky, Malamute)</li>
     </ul>
 
-    <h2>Stratégies de Maintien du Poids Optimal</h2>
+    <h2>Stratégies de maintien du poids optimal</h2>
 
     <p>Maintenir son chien au bon poids, c'est équilibrer ce qu'il mange et ce qu'il dépense. Dans la pratique, la ration pèse plus lourd que l'exercice : il est bien plus facile de donner trop de calories que de les faire brûler.</p>
 
     <p>Rapportés au kilo, les besoins caloriques sont beaucoup plus élevés chez les petits chiens que chez les grands : environ 50 kcal par kilo et par jour pour un chien géant peu actif, plus du double pour un chien toy actif. Une ration se calcule donc au cas par cas.</p>
 
-    <h3>Adaptation Nutritionnelle par Race</h3>
+    <h3>Adaptation nutritionnelle par race</h3>
 
     <p>Plus un chien est petit, plus son métabolisme est rapide par rapport à sa taille, ce qui change aussi le rythme des repas.</p>
 
@@ -150,7 +150,7 @@ const article = {
       <li><strong>Races actives :</strong> Supplémentation énergétique selon l'effort</li>
     </ul>
 
-    <h2>Questions Fréquentes</h2>
+    <h2>Questions fréquentes</h2>
 
     <h3>Comment savoir si mon chien a le poids idéal pour sa race ?</h3>
 

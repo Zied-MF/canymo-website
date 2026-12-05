@@ -14,7 +14,7 @@ const article = {
     
     <p>Ce guide passe en revue les points à connaître : des pathologies cardiaques aux troubles neurologiques, en passant par la <a href="/blog/poids-ideal-chien-race-tableau-complet">gestion du poids</a> et les recommandations d'exercice. Vous découvrirez également les signes d'alerte à surveiller et les mesures préventives à adopter pour préserver le bien-être de votre compagnon tout au long de sa vie.</p>
 
-    <h2>Les principales maladies du Cavalier King Charles</h2>
+    <h2>Les principales maladies du cavalier King Charles</h2>
     
     <p>Le Cavalier King Charles Spaniel est génétiquement prédisposé à plusieurs affections graves, au premier rang desquelles une maladie cardiaque : <strong>la quasi-totalité des Cavaliers finissent par développer une atteinte de la valve mitrale</strong>, souvent bien plus tôt que les autres races.</p>
     
@@ -38,7 +38,7 @@ const article = {
     
     <p>D'autres affections oculaires, comme la sécheresse de l'œil ou les anomalies de la rétine, sont aussi décrites dans la race. Un examen ophtalmologique annuel est recommandé dès l'âge de 2 ans.</p>
 
-    <h2>Poids idéal et alimentation du Cavalier King Charles</h2>
+    <h2>Poids idéal et alimentation du cavalier King Charles</h2>
     
     <p>Garder un Cavalier à son poids idéal est l'un des leviers les plus efficaces pour sa santé. Un <a href="/blog/surpoids-chien-dangers">surpoids</a> aggrave considérablement les problèmes cardiaques déjà présents chez cette race.</p>
     
@@ -72,7 +72,7 @@ const article = {
     
     <p>La distribution de la ration en 2 à 3 repas quotidiens améliore la digestion et limite les variations glycémiques. L'utilisation de gamelles anti-glouton ralentit la prise alimentaire.</p>
 
-    <h2>Quelle activité physique pour un Cavalier King Charles ?</h2>
+    <h2>Quelle activité physique pour un cavalier King Charles ?</h2>
     
     <p>L'exercice régulier est indispensable au Cavalier, mais sa fragilité cardiaque impose de doser l'effort.</p>
     
@@ -134,22 +134,22 @@ const article = {
 
     <h2>Questions fréquentes</h2>
     
-    <h3>À quel âge apparaissent les premiers problèmes de santé chez le Cavalier King Charles ?</h3>
+    <h3>À quel âge apparaissent les premiers problèmes de santé chez le cavalier King Charles ?</h3>
     <p>Les premières manifestations cardiaques peuvent apparaître dès l'âge de 2-3 ans, bien que les symptômes cliniques se développent généralement vers 5-6 ans. Un dépistage précoce permet une prise en charge optimale avant l'apparition des signes cliniques.</p>
     
-    <h3>Comment reconnaître les signes d'une maladie cardiaque chez mon Cavalier ?</h3>
+    <h3>Comment reconnaître les signes d'une maladie cardiaque chez mon cavalier King Charles ?</h3>
     <p>Les signes d'alerte incluent une toux persistante (surtout la nuit), un essoufflement rapide lors des promenades, une fatigue inhabituelle et parfois des syncopes. Une consultation vétérinaire s'impose dès l'apparition de ces symptômes.</p>
     
-    <h3>Mon Cavalier peut-il faire du sport malgré ses prédispositions cardiaques ?</h3>
+    <h3>Mon cavalier King Charles peut-il faire du sport malgré ses prédispositions cardiaques ?</h3>
     <p>Un exercice modéré est bénéfique et recommandé, mais les sports intensifs sont déconseillés. Après un bilan cardiologique, votre vétérinaire pourra établir un programme d'activité adapté aux capacités individuelles de votre chien.</p>
     
-    <h3>Quelle est l'espérance de vie d'un Cavalier King Charles avec des problèmes cardiaques ?</h3>
+    <h3>Quelle est l'espérance de vie d'un cavalier King Charles avec des problèmes cardiaques ?</h3>
     <p>Avec un traitement adapté et un suivi régulier, un Cavalier atteint de maladie cardiaque peut vivre 3 à 5 ans supplémentaires après le diagnostic. La précocité du traitement et l'observance thérapeutique influencent significativement le pronostic.</p>
     
-    <h3>Les problèmes de santé du Cavalier sont-ils tous héréditaires ?</h3>
+    <h3>Les problèmes de santé du cavalier King Charles sont-ils tous héréditaires ?</h3>
     <p>La majorité des affections courantes (maladies cardiaques, syringomyélie, cataracte) ont une composante génétique forte. C'est pourquoi il est essentiel de choisir un éleveur qui effectue les dépistages recommandés sur ses reproducteurs.</p>
 
-    <h2>Conclusion : préserver la santé de votre Cavalier au quotidien</h2>
+    <h2>Conclusion : préserver la santé de votre cavalier King Charles au quotidien</h2>
     
     <p>La <strong>santé du Cavalier King Charles</strong> demande des propriétaires attentifs. La race est prédisposée à des maladies sérieuses, en particulier cardiaques, mais un suivi régulier permet de les repérer tôt et de préserver longtemps sa qualité de vie.</p>
     

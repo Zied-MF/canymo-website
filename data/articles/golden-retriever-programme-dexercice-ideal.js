@@ -14,11 +14,11 @@ const article = {
 
     <p>L'exercice du Golden Retriever ne se limite pas à une simple promenade. Il doit combiner activité physique intense, stimulation mentale et exercices spécifiques à la race. Voici un programme complet, à adapter à l'âge et à la forme de votre chien.</p>
 
-    <h2>Besoins d'Exercice du Golden Retriever par Âge</h2>
+    <h2>Besoins d'exercice du golden retriever par âge</h2>
 
     <p>Les besoins d'exercice d'un Golden Retriever évoluent beaucoup avec l'âge. Une approche personnalisée garantit un développement harmonieux et prévient les <a href="/blog/age-chien-sante">blessures</a>.</p>
 
-    <h3>Chiot Golden Retriever (2-6 mois)</h3>
+    <h3>Chiot golden retriever (2-6 mois)</h3>
 
     <p>Pour un chiot, on cite souvent le repère de 5 minutes de promenade structurée par mois d'âge, une à deux fois par jour : à 3 mois, environ 15 minutes. Le jeu libre, où il s'arrête quand il veut, vient en plus.</p>
 
@@ -30,7 +30,7 @@ const article = {
       <li>Stimulation mentale avec des jouets adaptés</li>
     </ul>
 
-    <h3>Jeune Adulte (6 mois - 2 ans)</h3>
+    <h3>Jeune adulte (6 mois - 2 ans)</h3>
 
     <p>Cette période critique nécessite 45 à 60 minutes d'exercice quotidien réparties en plusieurs sessions. L'énergie débordante des jeunes Golden Retrievers doit être canalisée progressivement.</p>
 
@@ -54,11 +54,11 @@ const article = {
 
     <p>L'adaptation du programme inclut des exercices à faible impact comme la natation thérapeutique et les promenades sur terrain stable.</p>
 
-    <h2>Programme d'Exercice Quotidien pour Golden Retriever</h2>
+    <h2>Programme d'exercice quotidien pour golden retriever</h2>
 
     <p>Voici un exemple de journée type, qui combine effort physique et stimulation mentale. Cette routine adaptable convient à la plupart des Golden Retrievers adultes en bonne santé.</p>
 
-    <h3>Routine Matinale (30-40 minutes)</h3>
+    <h3>Routine matinale (30-40 minutes)</h3>
 
     <p>Le matin, quand il fait encore frais, c'est le bon moment pour la sortie la plus active.</p>
 
@@ -69,7 +69,7 @@ const article = {
       <li><strong>Récupération :</strong> 5 minutes de marche lente</li>
     </ul>
 
-    <h3>Session Après-midi (15-20 minutes)</h3>
+    <h3>Session après-midi (15-20 minutes)</h3>
 
     <p>Une sortie plus calme en milieu de journée coupe les longues heures d'inactivité.</p>
 
@@ -79,7 +79,7 @@ const article = {
       <li>Socialisation avec d'autres chiens</li>
     </ul>
 
-    <h3>Activité Vespérale (20-30 minutes)</h3>
+    <h3>Activité vespérale (20-30 minutes)</h3>
 
     <p>Le soir, privilégiez le calme et le flair : votre chien se couchera détendu.</p>
 
@@ -89,11 +89,11 @@ const article = {
       <li>Exercices de relaxation et d'étirement</li>
     </ul>
 
-    <h2>Activités Spécialisées pour Golden Retriever</h2>
+    <h2>Activités spécialisées pour golden retriever</h2>
 
     <p>Les meilleures activités pour un Golden Retriever sont celles qui exploitent ses aptitudes naturelles de chien de rapport.</p>
 
-    <h3>Sports Aquatiques</h3>
+    <h3>Sports aquatiques</h3>
 
     <p>La plupart des Golden Retrievers adorent l'eau : sélectionnés pour rapporter le gibier d'eau, ils ont un pelage qui résiste bien à l'humidité. La natation est l'exercice idéal pour eux.</p>
 
@@ -107,13 +107,13 @@ const article = {
 
     <p>La nage est un effort intense : commencez par des séances courtes et augmentez progressivement.</p>
 
-    <h3>Agility et Parcours d'Obstacles</h3>
+    <h3>Agility et parcours d'obstacles</h3>
 
     <p>L'agility développe la coordination, la confiance et l'obéissance du Golden Retriever. Cette discipline combine exercice physique intense et stimulation mentale maximale.</p>
 
     <p>Les parcours comprennent tunnels, slaloms, sauts et passerelles. Pratiquée en club et sur sol souple, c'est une activité très stimulante, à éviter avant la fin de la croissance.</p>
 
-    <h3>Recherche et Pistage</h3>
+    <h3>Recherche et pistage</h3>
 
     <p>Les exercices de pistage exploitent l'excellent odorat du Golden Retriever. Ces activités mentalement exigeantes fatiguent efficacement le chien sans stress articulaire.</p>
 
@@ -125,11 +125,11 @@ const article = {
       <li>Dans des clubs spécialisés en détection</li>
     </ul>
 
-    <h2>Signaux d'Alerte et Précautions d'Exercice</h2>
+    <h2>Signaux d'alerte et précautions d'exercice</h2>
 
     <p>Reconnaître les limites de votre Golden Retriever prévient les blessures et l'épuisement. Certains signaux indiquent qu'il faut adapter ou interrompre l'exercice immédiatement.</p>
 
-    <h3>Signes de Fatigue Excessive</h3>
+    <h3>Signes de fatigue excessive</h3>
 
     <p>Un essoufflement excessif, une salivation importante ou une démarche chancelante indiquent une fatigue dangereuse. Le Golden Retriever a tendance à continuer à jouer malgré la fatigue : c'est à vous de savoir arrêter.</p>
 
@@ -140,7 +140,7 @@ const article = {
       <li>Démarche raide ou boiterie légère</li>
     </ul>
 
-    <h3>Conditions Météorologiques</h3>
+    <h3>Conditions météorologiques</h3>
 
     <p>Les Golden Retrievers supportent mal les fortes chaleurs en raison de leur pelage dense. Au-dessus de 25°C, l'exercice doit être adapté.</p>
 
@@ -152,23 +152,23 @@ const article = {
       <li>Pas d'effort intense par forte chaleur</li>
     </ul>
 
-    <h3>Prévention des Blessures</h3>
+    <h3>Prévention des blessures</h3>
 
     <p>Les Golden Retrievers sont prédisposés aux dysplasies et aux ruptures du ligament croisé. Un échauffement systématique, une progression graduelle et un poids maîtrisé limitent ces risques.</p>
 
     <p>Les mesures préventives comprennent un examen vétérinaire annuel, des surfaces d'exercice variées et l'évitement des mouvements brusques répétés.</p>
 
-    <h2>Questions Fréquentes</h2>
+    <h2>Questions fréquentes</h2>
 
-    <h3>Combien de temps d'exercice par jour pour un Golden Retriever ?</h3>
+    <h3>Combien de temps d'exercice par jour pour un golden retriever ?</h3>
 
     <p>Un Golden Retriever adulte nécessite 60 à 90 minutes d'exercice quotidien réparties en plusieurs sessions. Cette durée inclut promenades actives, jeux et stimulation mentale. Les chiots ont besoin de sessions plus courtes mais plus fréquentes.</p>
 
-    <h3>Peut-on faire du jogging avec un Golden Retriever ?</h3>
+    <h3>Peut-on faire du jogging avec un golden retriever ?</h3>
 
     <p>Oui, un Golden Retriever adulte peut accompagner un joggeur sur des distances modérées de 5-8 km. Il faut attendre l'âge de 18 mois minimum et progresser graduellement. La natation reste préférable pour préserver les articulations.</p>
 
-    <h3>Comment savoir si mon Golden Retriever fait assez d'exercice ?</h3>
+    <h3>Comment savoir si mon golden retriever fait assez d'exercice ?</h3>
 
     <p>Un Golden Retriever bien exercé est calme à la maison, maintient un poids stable et ne présente pas de comportements destructeurs. Il doit être fatigué mais récupérer rapidement après l'effort.</p>
 
@@ -176,7 +176,7 @@ const article = {
 
     <p>Les exercices d'intérieur incluent la recherche de friandises, les jeux de rapport dans un couloir, les exercices d'obéissance et les puzzles alimentaires. Ces activités complètent l'exercice extérieur par mauvais temps.</p>
 
-    <h3>À quel âge arrêter l'exercice intense pour un Golden Retriever senior ?</h3>
+    <h3>À quel âge arrêter l'exercice intense pour un golden retriever senior ?</h3>
 
     <p>Vers 7-8 ans, il faut réduire progressivement l'intensité tout en maintenant la régularité. L'exercice modéré quotidien reste bénéfique jusqu'à un âge avancé. Consultez votre vétérinaire pour adapter le programme selon l'état de santé.</p>
 

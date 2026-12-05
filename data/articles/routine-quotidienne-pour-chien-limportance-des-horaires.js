@@ -14,7 +14,7 @@ const article = {
     
     <p>À l'inverse, une vie sans aucun repère peut favoriser l'agitation, l'anxiété et certains comportements gênants. Attention toutefois à l'excès inverse : un chien réglé à la minute près supporte mal le moindre retard. L'objectif est la régularité, pas la rigidité.</p>
     
-    <h2>Pourquoi les Chiens ont-ils Besoin d'une Routine Quotidienne</h2>
+    <h2>Pourquoi les chiens ont-ils besoin d'une routine quotidienne</h2>
     
     <p>Comme nous, les chiens ont une horloge biologique qui règle leur sommeil, leur faim et leur niveau d'activité.</p>
     
@@ -22,7 +22,7 @@ const article = {
     
     <p>Un chien qui sait que sa promenade arrive n'a pas besoin de la réclamer en permanence : il peut se reposer en attendant.</p>
     
-    <h3>Ce Qu'une Routine Apporte à Votre Chien</h3>
+    <h3>Ce qu'une routine apporte à votre chien</h3>
     
     <p>Concrètement, une journée bien rythmée aide sur plusieurs plans :</p>
     
@@ -34,13 +34,13 @@ const article = {
       <li><strong>Moins de sollicitations :</strong> il réclame moins quand ses besoins sont satisfaits à heures régulières</li>
     </ul>
     
-    <h2>Les Éléments Clés d'une Routine Équilibrée pour Votre Chien</h2>
+    <h2>Les éléments clés d'une routine équilibrée pour votre chien</h2>
     
     <p>Une bonne routine repose sur quelques temps forts : les repas, les sorties, le jeu et le repos.</p>
     
     <p>Raisonnez en créneaux plutôt qu'en heures précises : une marge d'une demi-heure à une heure garde la journée prévisible pour le chien, tout en restant vivable pour vous.</p>
     
-    <h3>Les Repas à Heures Fixes</h3>
+    <h3>Les repas à heures fixes</h3>
     
     <p>L'alimentation constitue l'ancrage temporel principal de la journée canine. Les chiens adultes bénéficient idéalement de deux <a href="/blog/nutrition-chien-mythes">repas</a> quotidiens espacés de 8 à 12 heures.</p>
     
@@ -53,7 +53,7 @@ const article = {
       <li><strong>Seniors :</strong> Possibilité de fractionner en 3 repas</li>
     </ul>
     
-    <h3>Les Sorties et l'Exercice Physique</h3>
+    <h3>Les sorties et l'exercice physique</h3>
     
     <p>L'activité physique régulière maintient la santé cardiovasculaire et musculaire tout en évacuant l'énergie accumulée. Les besoins varient selon la race, l'âge et la condition physique individuelle.</p>
     
@@ -66,19 +66,19 @@ const article = {
       <li><strong>Jeux interactifs :</strong> 2-3 sessions de 10 minutes</li>
     </ul>
     
-    <h3>Les Moments de Repos et de Sommeil</h3>
+    <h3>Les moments de repos et de sommeil</h3>
     
     <p>Un chien adulte dort en moyenne 12 à 14 heures par jour, entre la nuit et les siestes, et un chiot bien davantage. Ce repos est indispensable à sa récupération et à ses apprentissages.</p>
     
     <p>L'environnement de repos doit rester constant : même lieu, même température, même niveau sonore. Un coin calme, à l'écart des passages, où personne ne le dérange quand il dort, l'aide à vraiment se reposer.</p>
     
-    <h2>Comment Établir une Routine Adaptée à Votre Chien</h2>
+    <h2>Comment établir une routine adaptée à votre chien</h2>
     
     <p>Une bonne routine part de l'observation de votre chien. Chaque animal présente des particularités liées à son âge, sa race, son tempérament et son environnement.</p>
     
     <p>Comptez en général 2 à 3 semaines pour qu'une nouvelle organisation devienne une habitude. Pendant cette période, la cohérence compte plus que la perfection.</p>
     
-    <h3>Évaluation des Besoins Individuels</h3>
+    <h3>Évaluation des besoins individuels</h3>
     
     <p>L'observation comportementale permet d'identifier les rythmes naturels du chien. Notez ses préférences spontanées concernant les repas, les sorties et les périodes d'activité sur une semaine.</p>
     
@@ -91,19 +91,19 @@ const article = {
       <li><strong>Chiot :</strong> Sorties toutes les 2-3 heures</li>
     </ul>
     
-    <h3>Mise en Place Progressive</h3>
+    <h3>Mise en place progressive</h3>
     
     <p>L'introduction graduelle évite le stress du changement brutal. Commencez par fixer un seul élément, généralement l'heure du repas principal, puis ajoutez progressivement les autres composantes.</p>
     
     <p>Utilisez des signaux cohérents pour chaque activité : même ton de voix, mêmes gestes, mêmes objets associés. Cette constance facilite l'apprentissage et renforce l'association positive avec chaque moment de la routine.</p>
     
-    <h2>Exemples de Routine pour Chien selon l'Âge</h2>
+    <h2>Exemples de routine pour chien selon l'âge</h2>
     
     <p>Les besoins évoluent avec l'âge et varient selon les races. Voici des exemples de journées types, à adapter à votre chien et à votre emploi du temps.</p>
     
     <p>Un chien de race sportive n'aura évidemment pas les mêmes besoins d'exercice qu'un petit chien de compagnie.</p>
     
-    <h3>Routine pour Chiot (2-12 mois)</h3>
+    <h3>Routine pour chiot (2-12 mois)</h3>
     
     <p>Les chiots requièrent une structure plus flexible mais néanmoins prévisible. Leur développement rapide impose des ajustements fréquents de la routine établie.</p>
     
@@ -119,7 +119,7 @@ const article = {
       <li><strong>20h00 :</strong> Dernière sortie avant la nuit</li>
     </ul>
     
-    <h3>Routine pour Chien Adulte (1-7 ans)</h3>
+    <h3>Routine pour chien adulte (1-7 ans)</h3>
     
     <p>L'âge adulte permet l'établissement d'une routine stable et prévisible. C'est la période optimale pour consolider les habitudes qui perdureront toute la vie.</p>
     
@@ -135,7 +135,7 @@ const article = {
       <li><strong>22h00 :</strong> Coucher</li>
     </ul>
     
-    <h3>Adaptation pour Chien Senior (+7 ans)</h3>
+    <h3>Adaptation pour chien senior (+7 ans)</h3>
     
     <p>Le vieillissement impose des modifications graduelles de la routine établie. Les besoins physiologiques évoluent : digestion plus lente, articulations moins mobiles, sommeil plus fragmenté.</p>
     
@@ -148,13 +148,13 @@ const article = {
       <li><strong>Repos :</strong> Respecter les siestes plus fréquentes</li>
     </ul>
     
-    <h2>Gérer les Perturbations de la Routine</h2>
+    <h2>Gérer les perturbations de la routine</h2>
     
     <p>Les imprévus font partie de la vie. Un écart ponctuel ne remet pas en cause une routine bien installée.</p>
     
     <p>Un chien qui a des repères solides supporte généralement bien les changements occasionnels. Varier un peu les horaires de temps en temps l'aide même à rester souple.</p>
     
-    <h3>Voyages et Déplacements</h3>
+    <h3>Voyages et déplacements</h3>
     
     <p>Les déplacements représentent le défi majeur pour maintenir une routine cohérente. La préparation anticipée et l'adaptation graduelle minimisent le stress lié au changement d'environnement.</p>
     
@@ -167,13 +167,13 @@ const article = {
       <li><strong>Rassurer :</strong> Présence renforcée les premiers jours</li>
     </ul>
     
-    <h3>Changements de Saison</h3>
+    <h3>Changements de saison</h3>
     
     <p>Les saisons obligent à adapter la routine, de préférence progressivement.</p>
     
     <p>L'hiver raccourcit les promenades extérieures mais peut les multiplier. L'été décale les sorties principales vers les heures fraîches pour préserver le confort thermique.</p>
     
-    <h2>Questions Fréquentes</h2>
+    <h2>Questions fréquentes</h2>
     
     <h3>À quel âge peut-on établir une routine pour son chiot ?</h3>
     

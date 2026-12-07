@@ -99,6 +99,13 @@ const articleImages = {
     alt: 'Homme marchant avec son chien sur un sentier forestier',
     position: '50% 25%',
   },
+  'application-chien-sante-outils-suivi': {
+    alt: "Jeune femme allongée dans l'herbe d'un parc consultant son smartphone, à côté de son petit chien blanc et noir assis",
+    position: '70% 50%',
+  },
+  'quantite-croquettes-chien-calculer-ration': {
+    alt: "Beagle au pelage tricolore le museau dans une gamelle en métal remplie de croquettes, sur l'herbe",
+  },
 }
 
 export function getArticleImage(slug) {

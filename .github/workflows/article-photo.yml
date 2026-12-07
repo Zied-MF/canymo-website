@@ -1,0 +1,100 @@
+name: Photo de couverture des nouveaux articles
+
+# Quand n8n publie un article (fichier dans data/articles/), Claude Code
+# choisit une photo Pexels, l'optimise et ouvre une PR à valider.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/articles/*.js'
+      - '!data/articles/index.js'
+  workflow_dispatch:
+
+concurrency:
+  group: article-photo
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pull-requests: write
+  id-token: write
+
+jobs:
+  photo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Lister les articles sans photo
+        id: missing
+        run: |
+          node -e "
+          const fs = require('fs');
+          const images = fs.readFileSync('data/articleImages.js', 'utf8');
+          const missing = [];
+          for (const f of fs.readdirSync('data/articles')) {
+            if (!f.endsWith('.js') || f === 'index.js') continue;
+            const src = fs.readFileSync('data/articles/' + f, 'utf8');
+            const m = src.match(/slug:\s*['\"]([^'\"]+)['\"]/);
+            if (!m) continue;
+            if (!images.includes(\"'\" + m[1] + \"'\")) missing.push(m[1] + ' (fichier data/articles/' + f + ')');
+          }
+          fs.appendFileSync(process.env.GITHUB_OUTPUT, 'count=' + missing.length + '\n');
+          fs.appendFileSync(process.env.GITHUB_OUTPUT, 'list<<EOF\n' + missing.join('\n') + '\nEOF\n');
+          console.log(missing.length ? missing.join('\n') : 'Aucun article sans photo');
+          "
+
+      - name: Installer sharp pour optimiser les photos
+        if: steps.missing.outputs.count != '0'
+        run: npm install --no-save sharp@0.33
+
+      - name: Choisir les photos avec Claude Code
+        if: steps.missing.outputs.count != '0'
+        uses: anthropics/claude-code-action@v1
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          claude_args: |
+            --allowedTools "Bash,Read,Write,Edit,Glob,Grep"
+          prompt: |
+            Tu ajoutes une photo de couverture aux articles du blog canymo.com qui n'en ont pas encore.
+
+            Articles sans photo (slug, puis fichier) :
+            ${{ steps.missing.outputs.list }}
+
+            Pour chaque article :
+            1. Lis le fichier de l'article pour comprendre son sujet et la race citée, s'il y en a une.
+            2. Cherche 8 à 10 photos sur l'API Pexels avec curl :
+               curl -s -H "Authorization: $PEXELS_API_KEY" "https://api.pexels.com/v1/search?query=<requête en anglais>&per_page=10&orientation=landscape"
+               Fais plusieurs requêtes si les résultats ne conviennent pas.
+            3. Télécharge les meilleures candidates (taille "large2x") dans /tmp et REGARDE-LES avec l'outil Read avant de choisir.
+               Critères obligatoires : un chien bien visible ; la bonne race si l'article en cite une ; une scène cohérente avec le sujet ; pas de chat, pas de texte incrusté, pas de filigrane, pas de photo de mauvaise qualité.
+            4. Optimise la photo retenue avec sharp (node), comme les photos existantes de public/images/blog/ :
+               JPEG, 1600 px sur le côté le plus long, qualité 82, mozjpeg, environ 150 à 300 Ko.
+               Enregistre-la sous public/images/blog/<slug>.jpg (le slug est celui du champ slug de l'article).
+            5. Ajoute l'entrée dans data/articleImages.js, dans l'objet articleImages, au même format que les autres :
+               '<slug>': { alt: "<texte alternatif descriptif en français, sans « photo de »>" },
+               Ajoute position: 'X% Y%' seulement si le chien risque d'être coupé au recadrage.
+            6. Si aucune photo ne convient après plusieurs recherches, n'ajoute rien pour cet article.
+
+            À la fin, écris dans /tmp/pr-body.md un résumé en français : pour chaque article, le slug, le lien Pexels de la photo choisie (url de la page Pexels) et le texte alternatif, ou la raison pour laquelle aucune photo n'a été retenue.
+            Ne fais aucun commit et ne pousse rien : la PR est créée par l'étape suivante.
+
+      - name: Vérifier la description de la PR
+        if: steps.missing.outputs.count != '0'
+        run: test -s /tmp/pr-body.md || echo "Photos de couverture ajoutées automatiquement pour les nouveaux articles." > /tmp/pr-body.md
+
+      - name: Ouvrir la PR
+        if: steps.missing.outputs.count != '0'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: photos/auto
+          delete-branch: true
+          commit-message: 'Photos : couverture des nouveaux articles'
+          title: 'Photo de couverture : nouveaux articles'
+          body-path: /tmp/pr-body.md
+          add-paths: |
+            public/images/blog/*.jpg
+            data/articleImages.js

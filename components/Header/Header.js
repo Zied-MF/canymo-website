@@ -30,7 +30,7 @@ export default function Header() {
 
           <nav className={`${styles.nav} ${menuOpen ? styles.open : ''}`}>
             <Link href="/comment-ca-marche" onClick={close}>Comment ça marche</Link>
-            <Link href="/tarifs" onClick={close}>Tarifs</Link>
+            <Link href="/calculateur-ration-chien" onClick={close}>Calculateur de ration</Link>
             <Link href="/blog" onClick={close}>Blog</Link>
             <Link href="/faq" onClick={close}>FAQ</Link>
             <Link href="https://app.canymo.com" className={styles.ctaBtn} onClick={close}>Essayer</Link>

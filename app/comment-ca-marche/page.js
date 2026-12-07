@@ -148,13 +148,13 @@ export default function CommentCaMarche() {
           <FadeUp>
             <div className={styles.ctaCard}>
               <h2 className={styles.ctaTitle}>Prêt à <em>commencer ?</em></h2>
-              <p className={styles.ctaSub}>Gratuit, sans carte bancaire.</p>
+              <p className={styles.ctaSub}>100 % gratuit, sans carte bancaire.</p>
               <div className={styles.ctaButtons}>
                 <a href="https://app.canymo.com" className="btn btn--gold btn--arrow">
                   <span>Essayer gratuitement</span>
                   <span className="btn__arrow"><ArrowIcon size={18} /></span>
                 </a>
-                <a href="/tarifs" className="btn btn--ghost-light btn--plain">Voir les tarifs</a>
+                <a href="/calculateur-ration-chien" className="btn btn--ghost-light btn--plain">Calculer sa ration</a>
               </div>
             </div>
           </FadeUp>

@@ -7,7 +7,7 @@ const baseUrl = 'https://www.canymo.com'
 const STATIC_LAST_MODIFIED = {
   '/': '2026-12-05',
   '/comment-ca-marche': '2026-12-05',
-  '/tarifs': '2026-12-05',
+  '/calculateur-ration-chien': '2026-12-07',
   '/blog': '2026-12-05',
   '/faq': '2026-12-05',
   '/contact': '2026-12-05',
@@ -32,7 +32,7 @@ export default function sitemap() {
   const staticPages = [
     { path: '/', changeFrequency: 'weekly', priority: 1 },
     { path: '/comment-ca-marche', changeFrequency: 'monthly', priority: 0.8 },
-    { path: '/tarifs', changeFrequency: 'monthly', priority: 0.8 },
+    { path: '/calculateur-ration-chien', changeFrequency: 'monthly', priority: 0.9 },
     { path: '/blog', changeFrequency: 'weekly', priority: 0.9 },
     { path: '/faq', changeFrequency: 'monthly', priority: 0.7 },
     { path: '/contact', changeFrequency: 'yearly', priority: 0.3 },

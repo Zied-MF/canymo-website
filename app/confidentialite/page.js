@@ -57,7 +57,7 @@ export default function ConfidentialitePage() {
         <p className={styles.p}>Vos données ne sont jamais vendues à des tiers.</p>
         <p className={styles.p}>Elles peuvent être partagées avec :</p>
         <ul className={styles.list}>
-          <li>Nos sous-traitants techniques (hébergement, paiement) dans le cadre strict de la fourniture du service</li>
+          <li>Nos sous-traitants techniques (hébergement, envoi d'e-mails) dans le cadre strict de la fourniture du service</li>
           <li>Les autorités compétentes si la loi l'exige</li>
         </ul>
 

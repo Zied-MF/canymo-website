@@ -15,7 +15,7 @@ export default function CGUPage() {
       <Breadcrumb items={[{ label: 'Accueil', href: '/' }, { label: 'CGU', href: '/cgu' }]} />
       <div className={styles.container}>
         <h1 className={styles.h1}>Conditions Générales d'Utilisation</h1>
-        <p className={styles.updated}>Dernière mise à jour : 24 mars 2025</p>
+        <p className={styles.updated}>Dernière mise à jour : 7 décembre 2026</p>
 
         <h2 className={styles.h2}>1. Présentation du service</h2>
         <p className={styles.p}>Canymo est une application de coaching bien-être destinée aux propriétaires de chiens. Elle propose des programmes d'exercices personnalisés, des conseils nutritionnels et un suivi du poids adapté à chaque animal.</p>
@@ -30,10 +30,7 @@ export default function CGUPage() {
         <p className={styles.p}>L'utilisation de l'application Canymo implique l'acceptation pleine et entière des présentes conditions générales d'utilisation. Si vous n'acceptez pas ces conditions, veuillez ne pas utiliser l'application.</p>
 
         <h2 className={styles.h2}>3. Accès au service</h2>
-        <h3 className={styles.h3}>3.1 Version gratuite</h3>
-        <p className={styles.p}>L'application Canymo propose une version gratuite permettant d'accéder aux fonctionnalités de base : création du profil du chien, programme d'exercices hebdomadaire et conseils généraux.</p>
-        <h3 className={styles.h3}>3.2 Abonnement Pro</h3>
-        <p className={styles.p}>L'abonnement Pro (5,99€/mois) donne accès à l'ensemble des fonctionnalités : suivi nutritionnel avancé, historique complet, rapports vétérinaires et conseils personnalisés illimités.</p>
+        <p className={styles.p}>L'application Canymo est entièrement gratuite. L'ensemble de ses fonctionnalités (profil du chien, programme d'exercices, suivi nutritionnel, suivi du poids, bilans et fiche vétérinaire) est accessible sans abonnement ni paiement.</p>
 
         <h2 className={styles.h2}>4. Inscription et compte utilisateur</h2>
         <p className={styles.p}>Pour utiliser Canymo, vous devez :</p>
@@ -45,14 +42,8 @@ export default function CGUPage() {
         </ul>
         <p className={styles.p}>Vous êtes responsable de toute activité effectuée depuis votre compte.</p>
 
-        <h2 className={styles.h2}>5. Abonnement et paiement</h2>
-        <h3 className={styles.h3}>5.1 Tarification</h3>
-        <p className={styles.p}>L'abonnement Pro est facturé mensuellement au tarif de 5,99€ TTC. Les prix peuvent être modifiés avec un préavis de 30 jours.</p>
-        <h3 className={styles.h3}>5.2 Renouvellement</h3>
-        {/* TODO(Zied): Canymo n'est pas sur les stores. Vérifier la mention « App Store, Google Play » ci-dessous (document juridique, non modifié automatiquement). */}
-        <p className={styles.p}>L'abonnement se renouvelle automatiquement chaque mois. Vous pouvez annuler à tout moment depuis les paramètres de votre compte ou la plateforme de paiement (App Store, Google Play ou Stripe).</p>
-        <h3 className={styles.h3}>5.3 Remboursement</h3>
-        <p className={styles.p}>Conformément à l'article L221-28 du Code de la consommation, vous disposez d'un droit de rétractation de 14 jours à compter de la souscription, sauf si vous avez commencé à utiliser le service.</p>
+        <h2 className={styles.h2}>5. Gratuité du service</h2>
+        <p className={styles.p}>L'utilisation de Canymo ne donne lieu à aucun paiement ni abonnement. Aucune donnée bancaire n'est demandée ni collectée. Canymo se réserve le droit de faire évoluer le service ; toute introduction d'une offre payante serait annoncée à l'avance et ne pourrait s'appliquer qu'avec votre accord explicite.</p>
 
         <h2 className={styles.h2}>6. Utilisation du service</h2>
         <h3 className={styles.h3}>6.1 Usage autorisé</h3>

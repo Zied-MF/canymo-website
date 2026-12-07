@@ -30,7 +30,7 @@ export default function Footer() {
             <div className={styles.col}>
               <span className={styles.colTitle}>Produit</span>
               <Link href="/comment-ca-marche">Comment ça marche</Link>
-              <Link href="/tarifs">Tarifs</Link>
+              <Link href="/calculateur-ration-chien">Calculateur de ration</Link>
               <Link href="/faq">FAQ</Link>
             </div>
             <div className={styles.col}>

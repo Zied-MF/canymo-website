@@ -1,7 +1,8 @@
 name: Photo de couverture des nouveaux articles
 
 # Quand n8n publie un article (fichier dans data/articles/), Claude Code
-# choisit une photo Pexels, l'optimise et ouvre une PR à valider.
+# choisit une photo Pixabay, l'optimise et ouvre une PR à valider.
+# (Pexels a suspendu la délivrance de nouvelles clés API en décembre 2026.)
 on:
   push:
     branches: [main]
@@ -53,7 +54,7 @@ jobs:
         if: steps.missing.outputs.count != '0'
         uses: anthropics/claude-code-action@v1
         env:
-          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         with:
           anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
           claude_args: |
@@ -66,20 +67,20 @@ jobs:
 
             Pour chaque article :
             1. Lis le fichier de l'article pour comprendre son sujet et la race citée, s'il y en a une.
-            2. Cherche 8 à 10 photos sur l'API Pexels avec curl :
-               curl -s -H "Authorization: $PEXELS_API_KEY" "https://api.pexels.com/v1/search?query=<requête en anglais>&per_page=10&orientation=landscape"
-               Fais plusieurs requêtes si les résultats ne conviennent pas.
-            3. Télécharge les meilleures candidates (taille "large2x") dans /tmp et REGARDE-LES avec l'outil Read avant de choisir.
+            2. Cherche des photos sur l'API Pixabay avec curl :
+               curl -s "https://pixabay.com/api/?key=$PIXABAY_API_KEY&q=<requête en anglais, mots séparés par +>&image_type=photo&orientation=horizontal&safesearch=true&per_page=20&order=popular"
+               Fais plusieurs requêtes si les résultats ne conviennent pas. N'affiche jamais la clé dans tes messages.
+            3. Télécharge les meilleures candidates (champ largeImageURL) dans /tmp et REGARDE-LES avec l'outil Read avant de choisir.
                Critères obligatoires : un chien bien visible ; la bonne race si l'article en cite une ; une scène cohérente avec le sujet ; pas de chat, pas de texte incrusté, pas de filigrane, pas de photo de mauvaise qualité.
             4. Optimise la photo retenue avec sharp (node), comme les photos existantes de public/images/blog/ :
-               JPEG, 1600 px sur le côté le plus long, qualité 82, mozjpeg, environ 150 à 300 Ko.
+               JPEG, 1600 px maximum sur le côté le plus long sans jamais agrandir l'image (les photos Pixabay font 1280 px : garde 1280), qualité 82, mozjpeg, environ 150 à 300 Ko.
                Enregistre-la sous public/images/blog/<slug>.jpg (le slug est celui du champ slug de l'article).
             5. Ajoute l'entrée dans data/articleImages.js, dans l'objet articleImages, au même format que les autres :
                '<slug>': { alt: "<texte alternatif descriptif en français, sans « photo de »>" },
                Ajoute position: 'X% Y%' seulement si le chien risque d'être coupé au recadrage.
             6. Si aucune photo ne convient après plusieurs recherches, n'ajoute rien pour cet article.
 
-            À la fin, écris dans /tmp/pr-body.md un résumé en français : pour chaque article, le slug, le lien Pexels de la photo choisie (url de la page Pexels) et le texte alternatif, ou la raison pour laquelle aucune photo n'a été retenue.
+            À la fin, écris dans /tmp/pr-body.md un résumé en français : pour chaque article, le slug, le lien Pixabay de la photo choisie (champ pageURL) et le texte alternatif, ou la raison pour laquelle aucune photo n'a été retenue.
             Ne fais aucun commit et ne pousse rien : la PR est créée par l'étape suivante.
 
       - name: Vérifier la description de la PR

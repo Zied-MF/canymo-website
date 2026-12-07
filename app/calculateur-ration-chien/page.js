@@ -37,6 +37,10 @@ const faqs = [
     a: 'Pèse ton chien toutes les deux semaines. Pendant un régime, il doit perdre 1 à 2 % de son poids par semaine. S’il perd moins, baisse la ration d’environ 10 % ; s’il perd plus, remonte-la un peu. Une fois le poids idéal atteint, repasse à une ration d’entretien.',
   },
   {
+    q: 'Faut-il tenir compte de la race du chien ?',
+    a: 'Pas directement : la ration dépend du poids, de l’activité et de la stérilisation, pas de la race. La race sert surtout à estimer le poids idéal, car chaque race a sa fourchette (9 à 11 kg pour un beagle, 25 à 36 kg pour un labrador). Pour un croisé, demande le poids idéal à ton vétérinaire.',
+  },
+  {
     q: 'Le calculateur convient-il à un chiot ?',
     a: 'Non. Les chiots, les femelles gestantes ou allaitantes et les chiens malades ont des besoins très différents. Pour eux, demande une ration personnalisée à ton vétérinaire.',
   },

@@ -18,7 +18,6 @@ concurrency:
 permissions:
   contents: write
   pull-requests: write
-  id-token: write
 
 jobs:
   photo:
@@ -52,36 +51,46 @@ jobs:
 
       - name: Choisir les photos avec Claude Code
         if: steps.missing.outputs.count != '0'
-        uses: anthropics/claude-code-action@v1
         env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
-        with:
-          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
-          claude_args: |
-            --allowedTools "Bash,Read,Write,Edit,Glob,Grep"
-          prompt: |
-            Tu ajoutes une photo de couverture aux articles du blog canymo.com qui n'en ont pas encore.
+          LISTE: ${{ steps.missing.outputs.list }}
+        run: |
+          npm install -g @anthropic-ai/claude-code
+          cat > /tmp/prompt.md <<'PROMPT_EOF'
+          Tu ajoutes une photo de couverture aux articles du blog canymo.com qui n'en ont pas encore.
 
-            Articles sans photo (slug, puis fichier) :
-            ${{ steps.missing.outputs.list }}
+          Articles sans photo (slug, puis fichier) :
+          __LISTE__
 
-            Pour chaque article :
-            1. Lis le fichier de l'article pour comprendre son sujet et la race citée, s'il y en a une.
-            2. Cherche des photos sur l'API Pixabay avec curl :
-               curl -s "https://pixabay.com/api/?key=$PIXABAY_API_KEY&q=<requête en anglais, mots séparés par +>&image_type=photo&orientation=horizontal&safesearch=true&per_page=20&order=popular"
-               Fais plusieurs requêtes si les résultats ne conviennent pas. N'affiche jamais la clé dans tes messages.
-            3. Télécharge les meilleures candidates (champ largeImageURL) dans /tmp et REGARDE-LES avec l'outil Read avant de choisir.
-               Critères obligatoires : un chien bien visible ; la bonne race si l'article en cite une ; une scène cohérente avec le sujet ; pas de chat, pas de texte incrusté, pas de filigrane, pas de photo de mauvaise qualité.
-            4. Optimise la photo retenue avec sharp (node), comme les photos existantes de public/images/blog/ :
-               JPEG, 1600 px maximum sur le côté le plus long sans jamais agrandir l'image (les photos Pixabay font 1280 px : garde 1280), qualité 82, mozjpeg, environ 150 à 300 Ko.
-               Enregistre-la sous public/images/blog/<slug>.jpg (le slug est celui du champ slug de l'article).
-            5. Ajoute l'entrée dans data/articleImages.js, dans l'objet articleImages, au même format que les autres :
-               '<slug>': { alt: "<texte alternatif descriptif en français, sans « photo de »>" },
-               Ajoute position: 'X% Y%' seulement si le chien risque d'être coupé au recadrage.
-            6. Si aucune photo ne convient après plusieurs recherches, n'ajoute rien pour cet article.
+          Pour chaque article :
+          1. Lis le fichier de l'article pour comprendre son sujet et la race citée, s'il y en a une.
+          2. Cherche des photos sur l'API Pixabay avec curl :
+             curl -s "https://pixabay.com/api/?key=$PIXABAY_API_KEY&q=<requête en anglais, mots séparés par +>&image_type=photo&orientation=horizontal&safesearch=true&per_page=20&order=popular"
+             Fais plusieurs requêtes si les résultats ne conviennent pas. N'affiche jamais la clé dans tes messages.
+          3. Télécharge les meilleures candidates (champ largeImageURL) dans /tmp et REGARDE-LES avec l'outil Read avant de choisir.
+             Critères obligatoires : un chien bien visible ; la bonne race si l'article en cite une ; une scène cohérente avec le sujet ; pas de chat, pas de texte incrusté, pas de filigrane, pas de photo de mauvaise qualité.
+          4. Optimise la photo retenue avec sharp (node), comme les photos existantes de public/images/blog/ :
+             JPEG, 1600 px maximum sur le côté le plus long sans jamais agrandir l'image (les photos Pixabay font 1280 px : garde 1280), qualité 82, mozjpeg, environ 150 à 300 Ko.
+             Enregistre-la sous public/images/blog/<slug>.jpg (le slug est celui du champ slug de l'article).
+          5. Ajoute l'entrée dans data/articleImages.js, dans l'objet articleImages, au même format que les autres :
+             '<slug>': { alt: "<texte alternatif descriptif en français, sans « photo de »>" },
+             Ajoute position: 'X% Y%' seulement si le chien risque d'être coupé au recadrage.
+          6. Si aucune photo ne convient après plusieurs recherches, n'ajoute rien pour cet article.
 
-            À la fin, écris dans /tmp/pr-body.md un résumé en français : pour chaque article, le slug, le lien Pixabay de la photo choisie (champ pageURL) et le texte alternatif, ou la raison pour laquelle aucune photo n'a été retenue.
-            Ne fais aucun commit et ne pousse rien : la PR est créée par l'étape suivante.
+          À la fin, écris dans /tmp/pr-body.md un résumé en français : pour chaque article, le slug, le lien Pixabay de la photo choisie (champ pageURL) et le texte alternatif, ou la raison pour laquelle aucune photo n'a été retenue.
+          Ne fais aucun commit et ne pousse rien : la PR est créée par l'étape suivante.
+          PROMPT_EOF
+          python3 - <<'PY'
+          import os
+          p = open('/tmp/prompt.md').read().replace('__LISTE__', os.environ['LISTE'])
+          open('/tmp/prompt.md', 'w').write(p)
+          PY
+          claude -p "$(cat /tmp/prompt.md)" \
+            --model claude-sonnet-5-5 \
+            --allowedTools "Bash" "Read" "Write" "Edit" "Glob" "Grep" \
+            --permission-mode acceptEdits \
+            --max-turns 80
 
       - name: Vérifier la description de la PR
         if: steps.missing.outputs.count != '0'

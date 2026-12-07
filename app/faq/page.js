@@ -7,8 +7,8 @@ const FAQClient = dynamic(() => import('./FAQClient'))
 
 const faqs = [
   {
-    q: 'Canymo est-il vraiment gratuit pour commencer ?',
-    a: 'Oui, à 100%. Le plan Free te donne accès à un profil complet pour ton chien et un plan de base sur 7 jours. Aucune carte bancaire requise pour démarrer. Tu passes au Pro si et seulement si tu en veux plus.',
+    q: 'Canymo est-il vraiment gratuit ?',
+    a: 'Oui, à 100 %. Toutes les fonctionnalités sont gratuites, sans abonnement et sans carte bancaire : profil du chien, programme d\'exercice, ration, suivi du poids, bilans et fiche pour le vétérinaire.',
   },
   {
     q: 'Est-ce que Canymo remplace mon vétérinaire ?',
@@ -20,11 +20,7 @@ const faqs = [
   },
   {
     q: 'Combien de chiens puis-je enregistrer ?',
-    a: 'En Free : 1 chien. En Pro mensuel : jusqu\'à 3 chiens. En Pro Annuel : chiens illimités. Chaque chien a son propre profil, son propre plan et son propre suivi.',
-  },
-  {
-    q: 'Puis-je annuler mon abonnement à tout moment ?',
-    a: 'Absolument. Pas de période d\'engagement minimale. Tu annules en quelques clics depuis ton compte dans l\'app, et l\'abonnement s\'arrête à la fin de la période en cours. On ne te fait pas la misère.',
+    a: 'Autant que tu veux. Chaque chien a son propre profil, son propre plan et son propre suivi, et tu passes de l\'un à l\'autre depuis l\'app.',
   },
   {
     q: 'Les données de mon chien sont-elles sécurisées ?',

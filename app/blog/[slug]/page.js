@@ -250,13 +250,13 @@ export default async function ArticlePage({ params }) {
           <div className={styles.cta}>
             <span className={`eyebrow ${styles.ctaEyebrow}`}>Passe à l'action</span>
             <h2>Un programme sur-mesure <em>pour ton chien.</em></h2>
-            <p>Nutrition, exercice et suivi adaptés à sa race, son âge et son poids. Gratuit pour commencer.</p>
+            <p>Nutrition, exercice et suivi adaptés à sa race, son âge et son poids. 100 % gratuit.</p>
             <div className={styles.ctaButtons}>
               <a href="https://app.canymo.com" className="btn btn--gold btn--arrow">
                 <span>Essayer gratuitement</span>
                 <span className="btn__arrow"><ArrowIcon size={18} /></span>
               </a>
-              <Link href="/tarifs" className="btn btn--ghost-light btn--plain">Voir les plans</Link>
+              <Link href="/calculateur-ration-chien" className="btn btn--ghost-light btn--plain">Calculer sa ration</Link>
             </div>
           </div>
         </div>

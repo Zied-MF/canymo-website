@@ -59,7 +59,7 @@ export default function Hero() {
         <m.div className={styles.content} style={{ opacity: contentOpacity, y: contentY }}>
           <m.div className={styles.badge} {...fadeUp(0)}>
             <span className={styles.pulse} />
-            Early Access — Rejoins les premiers
+            100 % gratuit, sans abonnement
           </m.div>
 
           {/* Brand slogan: same look as before, but a paragraph (not the H1) */}
@@ -94,9 +94,9 @@ export default function Hero() {
           </m.div>
 
           <m.p className={styles.trust} {...fadeUp(0.85)}>
-            <CheckIcon size={16} strokeWidth={2.2} /> Gratuit pour commencer
+            <CheckIcon size={16} strokeWidth={2.2} /> 100 % gratuit
             <span className={styles.dot} />
-            <CheckIcon size={16} strokeWidth={2.2} /> Sans engagement
+            <CheckIcon size={16} strokeWidth={2.2} /> Sans carte bancaire
           </m.p>
         </m.div>
 

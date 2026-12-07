@@ -8,7 +8,7 @@ export const HOME_FAQ = [
   },
   {
     q: 'Est-ce gratuit ?',
-    a: 'Oui pour commencer : le plan Free inclut le profil d\'un chien, un plan de base de 7 jours, la checklist journalière et un calcul de ration simplifié. Le plan Pro (5,99 €/mois ou 49 €/an) débloque le plan personnalisé illimité, les ajustements automatiques et la météo intégrée.',
+    a: 'Oui, entièrement. Toutes les fonctionnalités de Canymo sont gratuites : profil du chien, programme d\'exercice, ration, suivi du poids, bilans et fiche pour le vétérinaire. Pas d\'abonnement, pas de carte bancaire.',
   },
   {
     q: 'Combien de temps faut-il pour que mon chien maigrisse ?',

@@ -6,6 +6,12 @@ const nextConfig = {
     // allowed quality values: 55 for small cards, 70 for large heroes
     qualities: [55, 70, 75],
   },
+  async redirects() {
+    return [
+      // Canymo est gratuit : l'ancienne page Tarifs renvoie vers la présentation de l'app
+      { source: '/tarifs', destination: '/comment-ca-marche', permanent: true },
+    ]
+  },
   experimental: {
     optimizeCss: true,
     optimizePackageImports: ['next/font/google'],

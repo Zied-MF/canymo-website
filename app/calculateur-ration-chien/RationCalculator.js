@@ -1,7 +1,7 @@
 'use client'
 
 import { useMemo, useRef, useState } from 'react'
-import { ACTIVITY_LEVELS, GOALS, DEFAULT_KCAL_PER_100G, computeRation } from '@/lib/ration'
+import { ACTIVITY_LEVELS, GOALS, BREEDS, DEFAULT_KCAL_PER_100G, computeRation } from '@/lib/ration'
 import { ArrowIcon } from '@/components/Icons/Icons'
 import styles from './page.module.css'
 
@@ -11,6 +11,7 @@ function formatKg(n) {
 
 export default function RationCalculator() {
   const [goal, setGoal] = useState('perdre')
+  const [breed, setBreed] = useState('')
   const [weight, setWeight] = useState('')
   const [idealWeight, setIdealWeight] = useState('')
   const [neutered, setNeutered] = useState(true)
@@ -47,6 +48,31 @@ export default function RationCalculator() {
   }
 
   const ok = result && result.errors.length === 0
+  const range = breed ? BREEDS[breed] : null
+  const fmt = (n) => String(n).replace('.', ',')
+
+  const onBreed = (value) => {
+    setBreed(value)
+    const r = BREEDS[value]
+    // Pré-remplit le poids idéal avec le milieu de la fourchette si le champ est vide
+    if (r && idealWeight === '') setIdealWeight(fmt(Math.round(((r[0] + r[1]) / 2) * 2) / 2))
+  }
+
+  // Lien vers l'app avec les données déjà saisies, pour ne pas les retaper
+  const appUrl = (() => {
+    if (!ok) return 'https://app.canymo.com'
+    const q = new URLSearchParams({
+      goal,
+      weight: String(parse(weight)),
+      ideal: String(goal === 'maintenir' ? parse(weight) : parse(idealWeight)),
+      neutered: neutered ? '1' : '0',
+      activity,
+      kcal: String(result.kcalPer100g),
+      src: 'calculateur',
+    })
+    if (breed) q.set('breed', breed)
+    return `https://app.canymo.com/?${q.toString()}`
+  })()
 
   return (
     <div className={styles.calc}>
@@ -62,6 +88,19 @@ export default function RationCalculator() {
             ))}
           </div>
         </fieldset>
+
+        <label className={styles.field}>
+          <span className={styles.label}>Race (facultatif)</span>
+          <select className={styles.input} value={breed} onChange={(e) => onBreed(e.target.value)}>
+            <option value="">Croisé, autre race ou je ne sais pas</option>
+            {Object.keys(BREEDS).map((b) => <option key={b} value={b}>{b}</option>)}
+          </select>
+          {range && (
+            <span className={styles.help}>
+              Poids idéal habituel pour un {breed} : {fmt(range[0])} à {fmt(range[1])} kg. La race ne change pas le calcul : elle aide seulement à estimer le poids idéal.
+            </span>
+          )}
+        </label>
 
         <div className={styles.row}>
           <label className={styles.field}>
@@ -193,7 +232,7 @@ export default function RationCalculator() {
                 s’il perd moins de 1 % de son poids par semaine, baisse la ration d’environ 10 % ; s’il perd plus de 2 %, remonte-la.
                 Canymo fait ce réajustement automatiquement à chaque pesée.
               </p>
-              <a href="https://app.canymo.com" className="btn btn--gold btn--arrow">
+              <a href={appUrl} className="btn btn--gold btn--arrow">
                 <span>Suivre sa ration dans l’app</span>
                 <span className="btn__arrow"><ArrowIcon size={18} /></span>
               </a>

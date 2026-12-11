@@ -106,6 +106,10 @@ const articleImages = {
   'quantite-croquettes-chien-calculer-ration': {
     alt: "Beagle au pelage tricolore le museau dans une gamelle en métal remplie de croquettes, sur l'herbe",
   },
+  'chien-trop-maigre-causes-et-solutions': {
+    alt: "Jeune chien blanc très maigre, aux côtes visibles, debout sur un chemin devant des broussailles",
+    position: '75% 50%',
+  },
 }
 
 export function getArticleImage(slug) {

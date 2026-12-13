@@ -106,6 +106,14 @@ const articleImages = {
   'quantite-croquettes-chien-calculer-ration': {
     alt: "Beagle au pelage tricolore le museau dans une gamelle en métal remplie de croquettes, sur l'herbe",
   },
+  'anxiete-separation-chien-solutions': {
+    alt: "Chiot blanc au pelage duveteux assis seul sur le sol, le regard baissé et l'air triste",
+    position: '60% 50%',
+  },
+  'chien-trop-maigre-causes-et-solutions': {
+    alt: "Chien blanc très maigre, côtes apparentes, debout sur un chemin et regardant vers l'objectif",
+    position: '70% 50%',
+  },
 }
 
 export function getArticleImage(slug) {

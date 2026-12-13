@@ -1,7 +1,9 @@
 name: Photo de couverture des nouveaux articles
 
 # Quand n8n publie un article (fichier dans data/articles/), Claude Code
-# choisit une photo Pixabay, l'optimise et ouvre une PR à valider.
+# choisit une photo Pixabay, l'optimise et la publie directement sur main
+# (Vercel redéploie le site). Un push fait avec GITHUB_TOKEN ne relance pas
+# ce workflow, donc pas de boucle.
 # (Pexels a suspendu la délivrance de nouvelles clés API en décembre 2026.)
 on:
   push:
@@ -17,7 +19,6 @@ concurrency:
 
 permissions:
   contents: write
-  pull-requests: write
 
 jobs:
   photo:
@@ -78,8 +79,8 @@ jobs:
              Ajoute position: 'X% Y%' seulement si le chien risque d'être coupé au recadrage.
           6. Si aucune photo ne convient après plusieurs recherches, n'ajoute rien pour cet article.
 
-          À la fin, écris dans /tmp/pr-body.md un résumé en français : pour chaque article, le slug, le lien Pixabay de la photo choisie (champ pageURL) et le texte alternatif, ou la raison pour laquelle aucune photo n'a été retenue.
-          Ne fais aucun commit et ne pousse rien : la PR est créée par l'étape suivante.
+          À la fin, écris dans /tmp/pr-body.md (il servira de message de commit) un résumé en français : pour chaque article, le slug, le lien Pixabay de la photo choisie (champ pageURL) et le texte alternatif, ou la raison pour laquelle aucune photo n'a été retenue.
+          Ne fais aucun commit et ne pousse rien : l'étape suivante s'en charge.
           PROMPT_EOF
           python3 - <<'PY'
           import os
@@ -92,19 +93,25 @@ jobs:
             --permission-mode acceptEdits \
             --max-turns 80
 
-      - name: Vérifier la description de la PR
+      - name: Publier les photos sur main
         if: steps.missing.outputs.count != '0'
-        run: test -s /tmp/pr-body.md || echo "Photos de couverture ajoutées automatiquement pour les nouveaux articles." > /tmp/pr-body.md
-
-      - name: Ouvrir la PR
-        if: steps.missing.outputs.count != '0'
-        uses: peter-evans/create-pull-request@v7
-        with:
-          branch: photos/auto
-          delete-branch: true
-          commit-message: 'Photos : couverture des nouveaux articles'
-          title: 'Photo de couverture : nouveaux articles'
-          body-path: /tmp/pr-body.md
-          add-paths: |
-            public/images/blog/*.jpg
-            data/articleImages.js
+        run: |
+          # On ne publie que les photos et la table des photos, rien d'autre.
+          git add public/images/blog/*.jpg data/articleImages.js
+          if git diff --cached --quiet; then
+            echo "Aucune photo retenue, rien à publier."
+            exit 0
+          fi
+          # Garde-fou : la table des photos doit rester un JavaScript valide.
+          node --input-type=module --check < data/articleImages.js
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          { echo "Photos : couverture des nouveaux articles"; echo; cat /tmp/pr-body.md 2>/dev/null; } > /tmp/commit-msg.txt
+          git commit -q -F /tmp/commit-msg.txt
+          # n8n peut avoir poussé un autre article entre-temps : on se recale puis on réessaie.
+          for i in 1 2 3; do
+            git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0
+            sleep 10
+          done
+          echo "Échec du push après 3 tentatives" >&2
+          exit 1

@@ -114,6 +114,10 @@ const articleImages = {
     alt: "Chien blanc très maigre, côtes apparentes, debout sur un chemin et regardant vers l'objectif",
     position: '70% 50%',
   },
+  'chien-chaleur-ete-exercice-precautions': {
+    alt: "Petit chien au pelage clair et mouillé jouant avec un jet d'eau de tuyau d'arrosage sur une pelouse ensoleillée",
+    position: '50% 70%',
+  },
 }
 
 export function getArticleImage(slug) {

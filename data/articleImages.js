@@ -118,6 +118,10 @@ const articleImages = {
     alt: "Petit chien au pelage clair et mouillé jouant avec un jet d'eau de tuyau d'arrosage sur une pelouse ensoleillée",
     position: '50% 70%',
   },
+  'exercice-chien-appartement-rester-actif-sans-jardin': {
+    alt: "Chien blanc bouclé debout sur le parquet d'un salon lumineux pendant qu'un enfant saute en l'air",
+    position: '0% 70%',
+  },
 }
 
 export function getArticleImage(slug) {

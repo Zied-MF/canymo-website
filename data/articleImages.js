@@ -122,6 +122,10 @@ const articleImages = {
     alt: "Chien blanc bouclé debout sur le parquet d'un salon lumineux pendant qu'un enfant saute en l'air",
     position: '0% 70%',
   },
+  'suivi-poids-chien-pourquoi-comment': {
+    alt: "Chiot examiné par un vétérinaire qui pose un stéthoscope sur son flanc, sur une table d'examen",
+    position: '25% 50%',
+  },
 }
 
 export function getArticleImage(slug) {

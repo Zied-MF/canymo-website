@@ -1,7 +1,7 @@
 import dynamic from 'next/dynamic'
 import { notFound } from 'next/navigation'
 import { articles } from '@/data/articles/index'
-import { CATEGORY_COLORS } from '@/data/categories'
+import { CATEGORY_COLORS, getHubByCategory, hubPath } from '@/data/categories'
 import StructuredData from '@/components/StructuredData/StructuredData'
 import ArticleHero from '@/components/ArticleHero/ArticleHero'
 import Breadcrumb from '@/components/Breadcrumb/Breadcrumb'
@@ -80,17 +80,40 @@ function extractHeadingsFromContent(content) {
     })
 }
 
-// Extracts FAQ { question, answer } pairs from the "Questions fréquentes" section
+// Plain text of an HTML fragment (tags removed, common entities decoded, spaces collapsed)
+function htmlToText(html) {
+  return html
+    // block-level tags become a space, inline tags (<a>, <strong>…) disappear
+    .replace(/<\/?(?:p|div|br|li|ul|ol|table|thead|tbody|tr|td|th|h[1-6]|blockquote)\b[^>]*>/gi, ' ')
+    .replace(/<[^>]+>/g, '')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&amp;/g, '&')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&rsquo;/g, '’')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/\s+/g, ' ')
+    .trim()
+}
+
+// Extracts FAQ { question, answer } pairs from the "Questions fréquentes" section.
+// - the H2 may be longer ("Questions fréquentes sur l'alimentation BARF") and carry attributes;
+// - an answer is everything between its <h3> and the next <h3> (several paragraphs, lists…).
 function extractFaqFromHtml(html) {
-  const faqMatch = html.match(/<h2[^>]*>Questions fréquentes<\/h2>([\s\S]*?)(?:<h2|$)/i)
-  if (!faqMatch) return []
-  const section = faqMatch[1]
-  return [...section.matchAll(/<h3>([\s\S]*?)<\/h3>[\s\S]*?<p>([\s\S]*?)<\/p>/g)].map(
-    ([, q, a]) => ({
-      question: q.replace(/<[^>]+>/g, '').trim(),
-      answer: a.replace(/<[^>]+>/g, '').trim(),
-    })
-  )
+  const h2s = [...html.matchAll(/<h2[^>]*>([\s\S]*?)<\/h2>/gi)]
+  const faqH2 = h2s.find((m) => /^(questions fréquentes|faq)\b/i.test(htmlToText(m[1])))
+  if (!faqH2) return []
+  const start = faqH2.index + faqH2[0].length
+  const next = html.slice(start).search(/<h2[\s>]/i)
+  const section = next === -1 ? html.slice(start) : html.slice(start, start + next)
+  const parts = section.split(/(<h3[^>]*>[\s\S]*?<\/h3>)/i)
+  const items = []
+  for (let i = 1; i < parts.length; i += 2) {
+    const question = htmlToText(parts[i])
+    const answer = htmlToText(parts[i + 1] || '')
+    if (question && answer) items.push({ question, answer })
+  }
+  return items
 }
 
 // Converts "12 mars 2025" → "2025-03-12"
@@ -163,6 +186,7 @@ export default async function ArticlePage({ params }) {
   const isoModified = article.updated || isoDate
   const updatedLabel = article.updated ? formatFrenchDate(article.updated) : null
   const image = getArticleImage(article.slug)
+  const hub = getHubByCategory(article.category)
   const plainText = (article.contentHtml || article.content || '').replace(/<[^>]+>/g, ' ')
   const readingTime = Math.max(1, Math.round(plainText.split(/\s+/).filter(Boolean).length / 220))
 
@@ -201,6 +225,7 @@ export default async function ArticlePage({ params }) {
       <Breadcrumb items={[
         { label: 'Accueil', href: '/' },
         { label: 'Blog', href: '/blog' },
+        ...(hub ? [{ label: hub.label, href: hubPath(hub) }] : []),
         { label: article.title, href: `/blog/${article.slug}` },
       ]} />
 
@@ -212,6 +237,7 @@ export default async function ArticlePage({ params }) {
         color={CATEGORY_COLORS[article.category] || article.color}
         image={image}
         category={article.category}
+        categoryHref={hub ? hubPath(hub) : null}
         readingTime={readingTime}
         updated={updatedLabel}
       />

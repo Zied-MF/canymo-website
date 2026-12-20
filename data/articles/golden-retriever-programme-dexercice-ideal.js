@@ -180,6 +180,8 @@ const article = {
 
     <p>Vers 7-8 ans, il faut réduire progressivement l'intensité tout en maintenant la régularité. L'exercice modéré quotidien reste bénéfique jusqu'à un âge avancé. Consultez votre vétérinaire pour adapter le programme selon l'état de santé.</p>
 
+    <h2>Conclusion</h2>
+
     <p>Un programme d'exercice bien conçu pour votre Golden Retriever garantit sa santé physique et son équilibre mental tout au long de sa vie. L'adaptation selon l'âge, la condition physique et les conditions extérieures optimise les bénéfices tout en prévenant les risques de blessure.</p>
 
     <p>La régularité prime sur l'intensité : mieux vaut 45 minutes quotidiennes qu'une longue sortie hebdomadaire. L'<strong>exercice du Golden Retriever</strong> doit rester un plaisir partagé qui renforce votre complicité. N'hésitez pas à consulter votre vétérinaire pour personnaliser ce programme selon les spécificités de votre compagnon.</p>

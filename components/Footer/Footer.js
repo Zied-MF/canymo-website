@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { ArrowIcon, HeartIcon, PawIcon } from '@/components/Icons/Icons'
+import { CATEGORY_HUBS, hubPath } from '@/data/categories'
 import styles from './Footer.module.css'
 
 export default function Footer() {
@@ -32,6 +33,12 @@ export default function Footer() {
               <Link href="/comment-ca-marche">Comment ça marche</Link>
               <Link href="/calculateur-ration-chien">Calculateur de ration</Link>
               <Link href="/faq">FAQ</Link>
+            </div>
+            <div className={styles.col}>
+              <span className={styles.colTitle}>Le blog</span>
+              {CATEGORY_HUBS.map((hub) => (
+                <Link key={hub.slug} href={hubPath(hub)}>{hub.menuLabel}</Link>
+              ))}
             </div>
             <div className={styles.col}>
               <span className={styles.colTitle}>Ressources</span>

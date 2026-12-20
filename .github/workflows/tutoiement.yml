@@ -1,0 +1,75 @@
+name: Passer les articles au tutoiement
+
+# Lancement manuel uniquement. Claude Code réécrit chaque article de
+# data/articles/ du vouvoiement au tutoiement, puis une PR est ouverte.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  tutoiement:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Réécrire les articles
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          npm install -g @anthropic-ai/claude-code
+          cat > /tmp/prompt.md <<'PROMPT_EOF'
+          Tu passes un article du blog canymo.com du vouvoiement au tutoiement, pour l'aligner sur le reste du site.
+
+          Fichier à modifier : __FICHIER__
+
+          Règles :
+          1. Remplace toute adresse au lecteur au vouvoiement par le tutoiement : vous → tu/te/toi, votre → ton/ta, vos → tes, et conjugue les verbes en conséquence (« vous apprendrez » → « tu apprendras », « consultez » → « consulte », « faites » → « fais », « prenez » → « prends »).
+          2. Garde exactement le même contenu, la même structure HTML, les mêmes liens, les mêmes chiffres et le même sens. Ne raccourcis rien, n'ajoute rien, ne reformule pas au-delà de ce que le tutoiement exige.
+          3. Ne touche pas au champ slug, ni aux dates, ni à la couleur, ni à la catégorie. Les champs title, excerpt et le contenu passent au tutoiement s'ils vouvoient le lecteur.
+          4. Les tournures impersonnelles (« on », « le propriétaire », « il faut ») restent telles quelles. Les questions écrites à la première personne (« Comment savoir si mon chien… ») restent telles quelles.
+          5. Les citations d'un vétérinaire ou d'une autre personne qui s'adresse à quelqu'un d'autre que le lecteur ne changent pas.
+          6. Fais attention aux accords et à l'élision (« de ton chien », « t'aider », « ton alimentation » devant une voyelle).
+          7. Le fichier doit rester un module JavaScript valide : attention aux guillemets et aux apostrophes à l'intérieur des chaînes entre guillemets doubles ou simples.
+
+          Modifie uniquement ce fichier avec l'outil Edit. Ne fais aucun commit.
+          PROMPT_EOF
+
+          convert() {
+            f="$1"
+            sed "s#__FICHIER__#$f#" /tmp/prompt.md > "/tmp/p-$(basename "$f").md"
+            claude -p "$(cat "/tmp/p-$(basename "$f").md")" \
+              --model claude-sonnet-5-5 \
+              --allowedTools "Read" "Edit" \
+              --permission-mode acceptEdits \
+              --max-turns 60 > "/tmp/log-$(basename "$f").txt" 2>&1 || echo "Échec Claude : $f"
+            if ! node --input-type=module --check < "$f"; then
+              echo "Syntaxe invalide, fichier restauré : $f"
+              git checkout -- "$f"
+            fi
+            echo "Terminé : $f"
+          }
+          export -f convert
+          ls data/articles/*.js | grep -v '/index.js$' | xargs -P 4 -I{} bash -c 'convert "$@"' _ {}
+
+      - name: Bilan
+        run: |
+          echo "Formes de vouvoiement restantes par fichier :"
+          for f in data/articles/*.js; do
+            n=$(grep -oiE "\b(vous|votre|vos)\b" "$f" | wc -l)
+            [ "$n" -gt 0 ] && echo "$n $f"
+          done
+          git diff --stat | tail -1
+
+      - name: Ouvrir la PR
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: tutoiement-articles
+          delete-branch: true
+          commit-message: 'Articles : passage au tutoiement'
+          title: 'Articles : passage au tutoiement'
+          body: 'Tous les articles du blog passent du vouvoiement au tutoiement, comme le reste du site. Réécriture par Claude Code, fichier par fichier, avec vérification de syntaxe (un fichier invalide est restauré tel quel).'
+          add-paths: data/articles/*.js

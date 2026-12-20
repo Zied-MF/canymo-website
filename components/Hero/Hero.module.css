@@ -595,22 +595,13 @@
   line-height: 1.45;
 }
 
-/* ---- Floating badges (anchored to the photo / the phone) ---- */
-.floatBadge1,
-.floatBadge2 {
-  position: absolute;
-  z-index: 3;
-  white-space: nowrap;
-}
-
-/* top-left corner of the photo arch */
-.floatBadge1 { top: 48px; left: -36px; }
-
-/* bottom-right of the phone, over its empty lower screen */
-.floatBadge2 { bottom: 72px; right: -36px; }
-
-@media (max-width: 1200px) {
-  .floatBadge2 { right: 14px; }
+/* ---- Atouts dans l'écran du téléphone ---- */
+.screenBadges {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
 }
 
 .floatInner {
@@ -630,7 +621,7 @@
   animation: float 4s ease-in-out infinite;
 }
 
-.floatBadge2 .floatInner {
+.floatInnerAlt {
   animation-delay: -2s;
 }
 
@@ -755,8 +746,6 @@
 }
 
 @media (max-width: 480px) {
-  .floatBadge1,
-  .floatBadge2,
   .photoArch {
     display: none;
   }

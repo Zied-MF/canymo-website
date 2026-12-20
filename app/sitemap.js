@@ -4,6 +4,8 @@ import { hubPath } from '@/data/categories'
 import { getActiveHubs, getHubArticles } from '@/lib/blogHubs'
 import { RACES, RACES_UPDATED } from '@/data/races'
 import { racePath } from '@/lib/races'
+import { ALIMENTS, ALIMENTS_UPDATED } from '@/data/aliments'
+import { alimentPath } from '@/lib/aliments'
 
 const baseUrl = 'https://www.canymo.com'
 
@@ -82,5 +84,16 @@ export default function sitemap() {
     })),
   ]
 
-  return [...staticPages, ...hubPages, ...racePages, ...blogPages]
+  // Hub /aliments et fiches aliments
+  const alimentPages = [
+    { url: `${baseUrl}/aliments`, lastModified: new Date(ALIMENTS_UPDATED), changeFrequency: 'weekly', priority: 0.8 },
+    ...ALIMENTS.map((a) => ({
+      url: `${baseUrl}${alimentPath(a)}`,
+      lastModified: new Date(ALIMENTS_UPDATED),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    })),
+  ]
+
+  return [...staticPages, ...hubPages, ...racePages, ...alimentPages, ...blogPages]
 }

@@ -64,3 +64,13 @@ Les fiches `/races/[race]` et le hub `/races` sont générés depuis `data/races
 `lib/raceLinks.js` ajoute, au rendu de chaque article, un lien vers la fiche à la **première mention** de chaque race (une fois par race et par article, jamais dans un titre ni dans un lien existant). Les formes reconnues (singulier, pluriel, nom long) sont dans `RACE_TERMS` : ajoute une entrée pour chaque nouvelle fiche. Le contenu des articles n'est pas modifié ; les nouveaux articles en profitent automatiquement.
 
 Sur chaque fiche, le bloc « Articles sur le … » liste jusqu'à 6 articles qui citent la race : d'abord ceux dont le titre la nomme, puis ceux qui la citent le plus.
+
+## Fiches aliments
+
+Les fiches `/aliments/[aliment]` (« Mon chien peut-il manger… ? ») et le hub `/aliments` sont générés depuis `data/aliments.js` ; les textes et calculs sont dans `lib/aliments.js`.
+
+- `verdict` : `oui`, `moderation`, `non` (déconseillé) ou `toxique` (encadré d'urgence avec les centres antipoison vétérinaires).
+- Plafond par jour : règle des 10 % (WSAVA, AAHA) appliquée au besoin d'un chien adulte stérilisé d'activité normale (`computeRation` de `lib/ration.js`), divisé par les calories de l'aliment (`kcal`, USDA). Ce plafond ne compte que les calories : la page le dit.
+- Chocolat : tableau des quantités dangereuses calculé avec les seuils (20 et 60 mg/kg) et les teneurs en méthylxanthines du Merck Veterinary Manual.
+- Chaque information a sa source (`url`) : ASPCA, Merck Veterinary Manual, Pet Poison Helpline, écoles vétérinaires, AKC, USDA. Un aliment sans source vétérinaire n'a pas de fiche.
+- Mets `ALIMENTS_UPDATED` à jour quand les données changent.

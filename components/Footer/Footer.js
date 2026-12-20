@@ -44,6 +44,7 @@ export default function Footer() {
               <span className={styles.colTitle}>Ressources</span>
               <Link href="/blog">Blog</Link>
               <Link href="/races">Races de chiens</Link>
+              <Link href="/aliments">Aliments autorisés ou toxiques</Link>
               <Link href="/faq">FAQ</Link>
               <Link href="/contact">Contact</Link>
             </div>

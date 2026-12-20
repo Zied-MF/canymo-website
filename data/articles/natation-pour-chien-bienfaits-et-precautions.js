@@ -5,7 +5,7 @@ title: "Natation pour chien : bienfaits et précautions essentielles",
 date: '13 mai 2026',
 updated: '2026-12-05',
 color: '#7a5c1e',
-excerpt: 'Découvrez tous les bienfaits de la natation pour votre chien et les précautions indispensables pour une pratique sécurisée de cette activité aquatique.',
+excerpt: 'Découvre tous les bienfaits de la natation pour ton chien et les précautions indispensables pour une pratique sécurisée de cette activité aquatique.',
 contentHtml: `
 <p>La <strong>natation pour chien</strong> représente bien plus qu'un simple loisir estival. C'est un excellent exercice pour la santé physique et mentale du chien, et l'un des plus conseillés par les vétérinaires pour les chiens souffrant d'<a href="/blog/arthrose-chien-symptomes-exercices-adaptes">arthrose</a> ou de problèmes articulaires.</p>
 
@@ -61,7 +61,7 @@ contentHtml: `
 
 <p>La sécurité passe avant tout. Même un bon nageur peut se noyer s'il s'épuise, se retrouve pris dans un courant ou ne trouve pas de sortie.</p>
 
-<p>Ne laissez jamais votre chien nager sans surveillance, et repérez à l'avance par où il pourra sortir de l'eau.</p>
+<p>Ne laisse jamais ton chien nager sans surveillance, et repère à l'avance par où il pourra sortir de l'eau.</p>
 
 <h3>Évaluation préalable de l'état de santé</h3>
 
@@ -73,7 +73,7 @@ contentHtml: `
 
 <p>L'environnement aquatique influence directement la sécurité de la séance. Les bassins spécialisés offrent des conditions contrôlées idéales, avec une température maintenue entre 26 et 28°C et une qualité d'eau vérifiée.</p>
 
-<p>En milieu naturel, inspectez le site : courants, débris coupants, végétation dense. Méfiez-vous surtout des cyanobactéries (« algues bleues ») qui prolifèrent en été dans les eaux stagnantes et chaudes : elles peuvent tuer un chien en quelques heures. Respectez les interdictions de baignade et évitez toute eau verdâtre ou couverte d'une pellicule.</p>
+<p>En milieu naturel, inspecte le site : courants, débris coupants, végétation dense. Méfie-toi surtout des cyanobactéries (« algues bleues ») qui prolifèrent en été dans les eaux stagnantes et chaudes : elles peuvent tuer un chien en quelques heures. Respecte les interdictions de baignade et évite toute eau verdâtre ou couverte d'une pellicule.</p>
 
 <ul>
 <li>Vérification de la température de l'eau</li>
@@ -90,7 +90,7 @@ contentHtml: `
 
 <h3>Gilets de flottaison et accessoires</h3>
 
-<p>Choisissez un gilet conçu pour les chiens, qui flotte bien sans gêner les mouvements des pattes.</p>
+<p>Choisis un gilet conçu pour les chiens, qui flotte bien sans gêner les mouvements des pattes.</p>
 
 <p>La poignée dorsale facilite les interventions d'urgence et permet de guider le chien lors de l'apprentissage. Les bandes réfléchissantes améliorent la visibilité dans toutes les conditions.</p>
 
@@ -103,7 +103,7 @@ contentHtml: `
 
 <h2>Technique d'initiation progressive à la natation</h2>
 
-<p>Apprendre à nager à son chien demande de la douceur et de la patience, parfois plusieurs semaines. Ne jetez jamais un chien à l'eau.</p>
+<p>Apprendre à nager à son chien demande de la douceur et de la patience, parfois plusieurs semaines. Ne jette jamais un chien à l'eau.</p>
 
 <p>La première exposition à l'eau détermine souvent l'attitude future du chien envers la natation. Une expérience positive crée une association favorable durable, tandis qu'un traumatisme initial peut générer une phobie persistante.</p>
 
@@ -150,15 +150,15 @@ contentHtml: `
 
 <h3>La natation convient-elle aux chiens souffrant d'arthrose ?</h3>
 
-<p>Oui, c'est même l'un des exercices les plus recommandés : elle entretient muscles et mobilité sans choc pour les articulations. Préférez une eau tempérée (l'eau froide accentue la raideur) et des séances courtes, idéalement en centre d'hydrothérapie au début.</p>
+<p>Oui, c'est même l'un des exercices les plus recommandés : elle entretient muscles et mobilité sans choc pour les articulations. Préfère une eau tempérée (l'eau froide accentue la raideur) et des séances courtes, idéalement en centre d'hydrothérapie au début.</p>
 
 <h3>Que faire si mon chien a peur de l'eau ?</h3>
 
-<p>La peur de l'eau se surmonte par une désensibilisation progressive et positive. Commencez par des jeux avec de l'eau peu profonde, récompensez chaque interaction volontaire avec l'élément aquatique. L'utilisation de jouets flottants motivants facilite l'approche. Certains chiens n'aimeront jamais nager : respectez-le, d'autres activités existent.</p>
+<p>La peur de l'eau se surmonte par une désensibilisation progressive et positive. Commence par des jeux avec de l'eau peu profonde, récompense chaque interaction volontaire avec l'élément aquatique. L'utilisation de jouets flottants motivants facilite l'approche. Certains chiens n'aimeront jamais nager : respecte-le, d'autres activités existent.</p>
 
 <h3>Faut-il rincer le chien après chaque séance de natation ?</h3>
 
-<p>Un rinçage à l'eau claire est conseillé pour éliminer le chlore, le sel ou les impuretés. Un shampooing n'est pas nécessaire à chaque fois : trop fréquent, il dessèche la peau. Empêchez aussi votre chien de boire trop d'eau de mer ou de piscine. Un séchage minutieux, particulièrement au niveau des oreilles, complète ces soins post-aquatiques.</p>
+<p>Un rinçage à l'eau claire est conseillé pour éliminer le chlore, le sel ou les impuretés. Un shampooing n'est pas nécessaire à chaque fois : trop fréquent, il dessèche la peau. Empêche aussi ton chien de boire trop d'eau de mer ou de piscine. Un séchage minutieux, particulièrement au niveau des oreilles, complète ces soins post-aquatiques.</p>
 
 <h2>Conclusion</h2>
 

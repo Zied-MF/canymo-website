@@ -6,7 +6,7 @@ const article = {
   date: '14 avril 2026',
   updated: '2026-12-05',
   color: '#7a5c1e',
-  excerpt: 'Symptômes de l\'arthrose du chien à surveiller et exercices adaptés pour soulager la douleur et améliorer le confort de votre compagnon au quotidien.',
+  excerpt: 'Symptômes de l\'arthrose du chien à surveiller et exercices adaptés pour soulager la douleur et améliorer le confort de ton compagnon au quotidien.',
   contentHtml: `
     <p>L'arthrose du chien représente l'une des affections articulaires les plus communes chez nos compagnons à quatre pattes. On estime souvent qu'environ un chien adulte sur cinq est concerné, et la proportion augmente nettement avec l'âge. Contrairement aux idées reçues, l'arthrose canine ne concerne pas uniquement les <a href="/blog/chien-senior-adapter-exercice-alimentation-apres-7-ans">chiens seniors</a> : elle peut également affecter les jeunes animaux suite à des traumatismes ou des prédispositions génétiques.</p>
 
@@ -34,7 +34,7 @@ const article = {
 
     <h2>Symptômes de l'arthrose du chien à surveiller</h2>
 
-    <p>Repérer tôt les signes d'arthrose permet de soulager votre chien plus vite. Les manifestations cliniques évoluent généralement de façon progressive et insidieuse, rendant le diagnostic parfois difficile.</p>
+    <p>Repérer tôt les signes d'arthrose permet de soulager ton chien plus vite. Les manifestations cliniques évoluent généralement de façon progressive et insidieuse, rendant le diagnostic parfois difficile.</p>
 
     <p>Beaucoup de propriétaires mettent un chien qui ralentit sur le compte de l'âge, alors qu'il a mal : c'est l'une des principales causes de diagnostic tardif.</p>
 
@@ -65,7 +65,7 @@ const article = {
 
     <p>Le diagnostic repose sur un examen clinique complet, souvent complété par des radios.</p>
 
-    <p>L'examen orthopédique permet d'évaluer la mobilité articulaire, de détecter les zones douloureuses et d'apprécier l'état fonctionnel global. Les signes à la radio ne reflètent pas toujours l'intensité de la douleur : c'est l'examen clinique qui guide le traitement. Votre vétérinaire pourra notamment vous proposer des anti-inflammatoires ou, depuis quelques années, un anticorps monoclonal anti-NGF en injection mensuelle, qui cible directement la douleur arthrosique.</p>
+    <p>L'examen orthopédique permet d'évaluer la mobilité articulaire, de détecter les zones douloureuses et d'apprécier l'état fonctionnel global. Les signes à la radio ne reflètent pas toujours l'intensité de la douleur : c'est l'examen clinique qui guide le traitement. Ton vétérinaire pourra notamment te proposer des anti-inflammatoires ou, depuis quelques années, un anticorps monoclonal anti-NGF en injection mensuelle, qui cible directement la douleur arthrosique.</p>
 
     <h3>Examens complémentaires nécessaires</h3>
 
@@ -82,7 +82,7 @@ const article = {
 
     <p>Bouger reste indispensable à un chien arthrosique. Une activité adaptée entretient la mobilité des articulations et préserve les muscles qui les soutiennent.</p>
 
-    <p>Un chien qui ne bouge plus perd du muscle, ce qui fragilise encore ses articulations : c'est un cercle vicieux. Un physiothérapeute vétérinaire peut vous aider à construire un programme adapté.</p>
+    <p>Un chien qui ne bouge plus perd du muscle, ce qui fragilise encore ses articulations : c'est un cercle vicieux. Un physiothérapeute vétérinaire peut t'aider à construire un programme adapté.</p>
 
     <h3>Exercices en milieu aquatique</h3>
 
@@ -108,7 +108,7 @@ const article = {
 
     <h2>Gestion quotidienne de l'arthrose canine</h2>
 
-    <p>Quelques adaptations simples de la maison et des habitudes réduisent les gestes douloureux et préservent l'autonomie de votre chien.</p>
+    <p>Quelques adaptations simples de la maison et des habitudes réduisent les gestes douloureux et préservent l'autonomie de ton chien.</p>
 
     <p>La plupart coûtent peu et changent beaucoup de choses au quotidien.</p>
 
@@ -128,7 +128,7 @@ const article = {
 
     <ul>
       <li><strong>Contrôle du poids :</strong> c'est la mesure la plus efficace ; perdre quelques kilos soulage souvent nettement un chien en surpoids</li>
-      <li><strong>Acides gras oméga-3 :</strong> les compléments les mieux étudiés dans l'arthrose ; demandez la dose à votre vétérinaire</li>
+      <li><strong>Acides gras oméga-3 :</strong> les compléments les mieux étudiés dans l'arthrose ; demande la dose à ton vétérinaire</li>
       <li><strong>Glucosamine et chondroïtine :</strong> Soutien du métabolisme cartilagineux</li>
       <li><strong>Antioxydants naturels :</strong> Vitamine E, sélénium, polyphénols</li>
     </ul>
@@ -145,15 +145,15 @@ const article = {
 
     <h3>Combien de temps faut-il pour voir des améliorations avec les exercices ?</h3>
 
-    <p>Les premiers bénéfices apparaissent généralement après quelques semaines de pratique régulière. L'amélioration de la mobilité se manifeste d'abord par une réduction de la raideur matinale et une augmentation progressive de l'endurance. Comptez plutôt deux à trois mois pour un bénéfice complet. La constance dans les exercices est cruciale pour maintenir les acquis.</p>
+    <p>Les premiers bénéfices apparaissent généralement après quelques semaines de pratique régulière. L'amélioration de la mobilité se manifeste d'abord par une réduction de la raideur matinale et une augmentation progressive de l'endurance. Compte plutôt deux à trois mois pour un bénéfice complet. La constance dans les exercices est cruciale pour maintenir les acquis.</p>
 
     <h3>Mon chien peut-il nager en eau froide malgré son arthrose ?</h3>
 
-    <p>La natation en eau froide est déconseillée pour un chien arthrosique car le froid aggrave la raideur articulaire et augmente la douleur. La température idéale de l'eau pour l'hydrothérapie se situe entre 28-32°C. Si vous n'avez accès qu'à des plans d'eau naturels, limitez les séances à 5-10 minutes maximum et réchauffez immédiatement votre chien après la sortie. Les centres de rééducation canine proposent des bassins chauffés, plus adaptés.</p>
+    <p>La natation en eau froide est déconseillée pour un chien arthrosique car le froid aggrave la raideur articulaire et augmente la douleur. La température idéale de l'eau pour l'hydrothérapie se situe entre 28-32°C. Si tu n'as accès qu'à des plans d'eau naturels, limite les séances à 5-10 minutes maximum et réchauffe immédiatement ton chien après la sortie. Les centres de rééducation canine proposent des bassins chauffés, plus adaptés.</p>
 
     <h3>Faut-il continuer les exercices lors des poussées douloureuses ?</h3>
 
-    <p>Pendant les poussées douloureuses, il convient de réduire l'intensité des exercices sans les arrêter complètement. Privilégiez les mobilisations passives douces et les exercices en décharge (hydrothérapie) pendant 3-5 jours. L'application de chaud avant l'exercice et de froid après peut aider à gérer l'inflammation. Si la douleur persiste au-delà de 48 heures malgré le repos relatif, consultez rapidement votre vétérinaire pour adapter le traitement médical.</p>
+    <p>Pendant les poussées douloureuses, il convient de réduire l'intensité des exercices sans les arrêter complètement. Privilégie les mobilisations passives douces et les exercices en décharge (hydrothérapie) pendant 3-5 jours. L'application de chaud avant l'exercice et de froid après peut aider à gérer l'inflammation. Si la douleur persiste au-delà de 48 heures malgré le repos relatif, consulte rapidement ton vétérinaire pour adapter le traitement médical.</p>
 
     <h2>Conclusion</h2>
 
@@ -161,7 +161,7 @@ const article = {
 
     <p>Les aménagements de la maison et un suivi vétérinaire régulier complètent cette prise en charge.</p>
 
-    <p>Consultez votre vétérinaire dès les premiers signes : un chien qui a mal ne se plaint pas toujours, mais il change sa façon de bouger.</p>
+    <p>Consulte ton vétérinaire dès les premiers signes : un chien qui a mal ne se plaint pas toujours, mais il change sa façon de bouger.</p>
   `
 };
 

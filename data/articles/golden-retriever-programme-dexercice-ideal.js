@@ -6,13 +6,13 @@ const article = {
   updated: '2026-12-05',
   category: 'Exercice',
   color: '#7a5c1e',
-  excerpt: 'Découvrez le programme d\'exercice idéal pour votre Golden Retriever selon son âge et ses besoins spécifiques pour maintenir sa forme physique et mentale.',
+  excerpt: 'Découvre le programme d\'exercice idéal pour ton Golden Retriever selon son âge et ses besoins spécifiques pour maintenir sa forme physique et mentale.',
   contentHtml: `
     <p>Le Golden Retriever est une race énergique qui nécessite un programme d'exercice bien structuré pour maintenir sa santé physique et mentale optimale. Ces chiens de travail, initialement développés pour la chasse au gibier d'eau, ont des besoins énergétiques élevés qui doivent être satisfaits quotidiennement.</p>
 
     <p>Un Golden Retriever adulte a besoin d'au moins 60 à 90 minutes d'exercice quotidien, selon les recommandations vétérinaires. Sans un programme d'exercice adapté, ces chiens peuvent développer des comportements destructeurs, de l'anxiété et des problèmes de poids.</p>
 
-    <p>L'exercice du Golden Retriever ne se limite pas à une simple promenade. Il doit combiner activité physique intense, stimulation mentale et exercices spécifiques à la race. Voici un programme complet, à adapter à l'âge et à la forme de votre chien.</p>
+    <p>L'exercice du Golden Retriever ne se limite pas à une simple promenade. Il doit combiner activité physique intense, stimulation mentale et exercices spécifiques à la race. Voici un programme complet, à adapter à l'âge et à la forme de ton chien.</p>
 
     <h2>Besoins d'exercice du golden retriever par âge</h2>
 
@@ -81,7 +81,7 @@ const article = {
 
     <h3>Activité vespérale (20-30 minutes)</h3>
 
-    <p>Le soir, privilégiez le calme et le flair : votre chien se couchera détendu.</p>
+    <p>Le soir, privilégie le calme et le flair : ton chien se couchera détendu.</p>
 
     <ul>
       <li>Promenade détendue de 15-20 minutes</li>
@@ -105,7 +105,7 @@ const article = {
       <li>Stimulation des instincts naturels de retriever</li>
     </ul>
 
-    <p>La nage est un effort intense : commencez par des séances courtes et augmentez progressivement.</p>
+    <p>La nage est un effort intense : commence par des séances courtes et augmente progressivement.</p>
 
     <h3>Agility et parcours d'obstacles</h3>
 
@@ -127,11 +127,11 @@ const article = {
 
     <h2>Signaux d'alerte et précautions d'exercice</h2>
 
-    <p>Reconnaître les limites de votre Golden Retriever prévient les blessures et l'épuisement. Certains signaux indiquent qu'il faut adapter ou interrompre l'exercice immédiatement.</p>
+    <p>Reconnaître les limites de ton Golden Retriever prévient les blessures et l'épuisement. Certains signaux indiquent qu'il faut adapter ou interrompre l'exercice immédiatement.</p>
 
     <h3>Signes de fatigue excessive</h3>
 
-    <p>Un essoufflement excessif, une salivation importante ou une démarche chancelante indiquent une fatigue dangereuse. Le Golden Retriever a tendance à continuer à jouer malgré la fatigue : c'est à vous de savoir arrêter.</p>
+    <p>Un essoufflement excessif, une salivation importante ou une démarche chancelante indiquent une fatigue dangereuse. Le Golden Retriever a tendance à continuer à jouer malgré la fatigue : c'est à toi de savoir arrêter.</p>
 
     <ul>
       <li>Halètement persistant après 10 minutes de repos</li>
@@ -178,13 +178,13 @@ const article = {
 
     <h3>À quel âge arrêter l'exercice intense pour un golden retriever senior ?</h3>
 
-    <p>Vers 7-8 ans, il faut réduire progressivement l'intensité tout en maintenant la régularité. L'exercice modéré quotidien reste bénéfique jusqu'à un âge avancé. Consultez votre vétérinaire pour adapter le programme selon l'état de santé.</p>
+    <p>Vers 7-8 ans, il faut réduire progressivement l'intensité tout en maintenant la régularité. L'exercice modéré quotidien reste bénéfique jusqu'à un âge avancé. Consulte ton vétérinaire pour adapter le programme selon l'état de santé.</p>
 
     <h2>Conclusion</h2>
 
-    <p>Un programme d'exercice bien conçu pour votre Golden Retriever garantit sa santé physique et son équilibre mental tout au long de sa vie. L'adaptation selon l'âge, la condition physique et les conditions extérieures optimise les bénéfices tout en prévenant les risques de blessure.</p>
+    <p>Un programme d'exercice bien conçu pour ton Golden Retriever garantit sa santé physique et son équilibre mental tout au long de sa vie. L'adaptation selon l'âge, la condition physique et les conditions extérieures optimise les bénéfices tout en prévenant les risques de blessure.</p>
 
-    <p>La régularité prime sur l'intensité : mieux vaut 45 minutes quotidiennes qu'une longue sortie hebdomadaire. L'<strong>exercice du Golden Retriever</strong> doit rester un plaisir partagé qui renforce votre complicité. N'hésitez pas à consulter votre vétérinaire pour personnaliser ce programme selon les spécificités de votre compagnon.</p>
+    <p>La régularité prime sur l'intensité : mieux vaut 45 minutes quotidiennes qu'une longue sortie hebdomadaire. L'<strong>exercice du Golden Retriever</strong> doit rester un plaisir partagé qui renforce ta complicité avec lui. N'hésite pas à consulter ton vétérinaire pour personnaliser ce programme selon les spécificités de ton compagnon.</p>
   `
 };
 

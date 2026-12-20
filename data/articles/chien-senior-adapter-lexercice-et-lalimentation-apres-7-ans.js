@@ -6,9 +6,9 @@ const article = {
   date: '15 mai 2026',
   updated: '2026-12-05',
   color: '#7a5c1e',
-  excerpt: 'Après 7 ans, comment adapter l\'exercice et l\'alimentation de votre chien senior pour préserver sa mobilité, son poids et son bien-être.',
+  excerpt: 'Après 7 ans, comment adapter l\'exercice et l\'alimentation de ton chien senior pour préserver sa mobilité, son poids et son bien-être.',
   contentHtml: `
-    <p>Votre fidèle compagnon a franchi le cap des 7 ans et entre officiellement dans la catégorie des chiens seniors. Ce passage ne se voit pas forcément au quotidien, mais son corps change : il récupère moins vite, ses articulations fatiguent et il brûle moins de calories. Beaucoup de propriétaires continuent pourtant à le nourrir et à le promener exactement comme avant.</p>
+    <p>Ton fidèle compagnon a franchi le cap des 7 ans et entre officiellement dans la catégorie des chiens seniors. Ce passage ne se voit pas forcément au quotidien, mais son corps change : il récupère moins vite, ses articulations fatiguent et il brûle moins de calories. Beaucoup de propriétaires continuent pourtant à le nourrir et à le promener exactement comme avant.</p>
 
     <p>L'âge senior commence généralement vers 7 ans pour les grandes races et vers 9-10 ans pour les petites. À partir de là, le métabolisme ralentit, les articulations deviennent plus sensibles et les besoins nutritionnels évoluent. Le lien entre poids et longévité est bien documenté : une étude de l'Université de Liverpool et du centre Waltham (2019), menée sur plus de 50 000 chiens, a montré que les chiens en surpoids vivaient jusqu'à 2 ans et demi de moins que ceux au poids idéal.</p>
 
@@ -16,7 +16,7 @@ const article = {
 
     <h2>Reconnaître les signes du vieillissement chez le chien senior</h2>
 
-    <p>Les premiers signes du vieillissement apparaissent progressivement et peuvent être subtils. Votre chien a moins d'énergie et dort davantage : un chien âgé peut facilement passer 16 à 18 heures par jour à se reposer.</p>
+    <p>Les premiers signes du vieillissement apparaissent progressivement et peuvent être subtils. Ton chien a moins d'énergie et dort davantage : un chien âgé peut facilement passer 16 à 18 heures par jour à se reposer.</p>
 
     <p>Les changements physiques incluent un pelage qui grisonne, particulièrement autour du museau et des yeux. La vue et l'ouïe baissent souvent aussi : un chien qui ne réagit plus à son nom ou se cogne dans la pénombre n'est pas forcément désobéissant.</p>
 
@@ -32,11 +32,11 @@ const article = {
 
     <p>Ces changements deviennent fréquents après 10-11 ans. Les repérer tôt permet d'adapter la maison, le rythme des sorties et l'alimentation avant que l'inconfort ne s'installe. Une soif soudaine ou une désorientation marquée justifient aussi un contrôle chez le vétérinaire.</p>
 
-    <h2>Adapter l'exercice pour votre chien senior après 7 ans</h2>
+    <h2>Adapter l'exercice pour ton chien senior après 7 ans</h2>
 
     <p>Un chien âgé a toujours besoin de bouger, mais moins intensément et moins longtemps d'un coup. L'objectif est de garder ses muscles et ses articulations en fonctionnement sans les surcharger : mieux vaut plusieurs efforts modérés qu'une grosse sortie épuisante.</p>
 
-    <p>Les activités à faible impact deviennent prioritaires. La <a href="/blog/natation-chien-bienfaits-precautions">natation</a> est particulièrement bénéfique car elle sollicite les muscles sans stress articulaire. Elle demande aussi un vrai effort : quelques minutes de nage fatiguent un chien bien plus qu'une marche de même durée, donc commencez par des séances courtes.</p>
+    <p>Les activités à faible impact deviennent prioritaires. La <a href="/blog/natation-chien-bienfaits-precautions">natation</a> est particulièrement bénéfique car elle sollicite les muscles sans stress articulaire. Elle demande aussi un vrai effort : quelques minutes de nage fatiguent un chien bien plus qu'une marche de même durée, donc commence par des séances courtes.</p>
 
     <h3>Exercices recommandés pour les chiens seniors</h3>
 
@@ -52,7 +52,7 @@ const article = {
 
     <p>Certaines activités deviennent risquées avec l'âge. Les sauts répétés, la course intensive et les sports canins de compétition doivent être progressivement abandonnés. L'agility traditionnel peut être remplacé par des parcours adaptés avec des obstacles bas.</p>
 
-    <p>Les jeux de lancer de balle frénétiques sont également déconseillés car ils sollicitent excessivement les articulations. Privilégiez des sessions courtes avec récupération entre les lancers, ou remplacez par des jeux de recherche olfactive moins physiques.</p>
+    <p>Les jeux de lancer de balle frénétiques sont également déconseillés car ils sollicitent excessivement les articulations. Privilégie des sessions courtes avec récupération entre les lancers, ou remplace par des jeux de recherche olfactive moins physiques.</p>
 
     <h2>Nutrition adaptée : les besoins alimentaires du chien senior</h2>
 
@@ -74,7 +74,7 @@ const article = {
 
     <h3>Gestion du poids et portions</h3>
 
-    <p>Le surpoids est très fréquent chez les chiens d'âge mûr : moins d'activité, même ration, et les kilos s'installent. Or chaque kilo en trop pèse sur des articulations déjà fragiles. Pesez votre chien chaque mois et ajustez les portions selon son état corporel.</p>
+    <p>Le surpoids est très fréquent chez les chiens d'âge mûr : moins d'activité, même ration, et les kilos s'installent. Or chaque kilo en trop pèse sur des articulations déjà fragiles. Pèse ton chien chaque mois et ajuste les portions selon son état corporel.</p>
 
     <p>La fréquence des repas doit également évoluer. Deux petits repas quotidiens remplacent avantageusement l'unique repas de l'adulte, améliorant la digestion et maintenant un niveau d'énergie stable. Elle évite aussi les longues périodes à jeun, mal tolérées par certains chiens âgés.</p>
 
@@ -82,7 +82,7 @@ const article = {
 
     <p>Les compléments peuvent améliorer le confort d'un chien âgé, à condition d'être bien choisis. Ils ne remplacent ni une alimentation adaptée ni un traitement prescrit.</p>
 
-    <p>Les oméga-3 (EPA et DHA, issus d'huiles de poisson) sont les plus étudiés, notamment pour le confort articulaire. Leurs effets ne sont pas immédiats : comptez plusieurs semaines avant de juger.</p>
+    <p>Les oméga-3 (EPA et DHA, issus d'huiles de poisson) sont les plus étudiés, notamment pour le confort articulaire. Leurs effets ne sont pas immédiats : compte plusieurs semaines avant de juger.</p>
 
     <h3>Suppléments recommandés par les vétérinaires</h3>
 
@@ -93,7 +93,7 @@ const article = {
       <li><strong>SAMe</strong> : parfois proposé pour le foie et le vieillissement cérébral</li>
     </ul>
 
-    <p>La consultation vétérinaire préalable est indispensable car certains suppléments peuvent interagir avec des médicaments. Le dosage dépend du poids et de l'état de santé de votre chien : demandez-le à votre vétérinaire plutôt que de vous fier à une dose trouvée en ligne.</p>
+    <p>La consultation vétérinaire préalable est indispensable car certains suppléments peuvent interagir avec des médicaments. Le dosage dépend du poids et de l'état de santé de ton chien : demande-le à ton vétérinaire plutôt que de te fier à une dose trouvée en ligne.</p>
 
     <h2>Suivi vétérinaire renforcé pour le chien senior</h2>
 
@@ -127,7 +127,7 @@ const article = {
       <li><strong>Température ambiante stable</strong> entre 20-22°C</li>
     </ul>
 
-    <p>Ces aménagements aident votre chien à rester autonome et limitent les chutes et les glissades, une cause fréquente de blessure chez les chiens âgés.</p>
+    <p>Ces aménagements aident ton chien à rester autonome et limitent les chutes et les glissades, une cause fréquente de blessure chez les chiens âgés.</p>
 
     <h2>Questions fréquentes</h2>
 
@@ -138,13 +138,13 @@ const article = {
     <p>Deux repas par jour, matin et soir, valent mieux qu'un seul. Cette répartition améliore la digestion, maintient un niveau d'énergie stable et réduit les risques de torsion d'estomac. L'intervalle idéal entre les repas est de 8 à 12 heures selon les recommandations vétérinaires.</p>
 
     <h3>Peut-on encore faire courir un chien senior ?</h3>
-    <p>La course intensive doit être réduite progressivement. Privilégiez des marches soutenues de 15-20 minutes plutôt que des courses, sauf si votre vétérinaire autorise spécifiquement cette activité. L'objectif est de maintenir l'activité physique sans surcharger les articulations vieillissantes.</p>
+    <p>La course intensive doit être réduite progressivement. Privilégie des marches soutenues de 15-20 minutes plutôt que des courses, sauf si ton vétérinaire autorise spécifiquement cette activité. L'objectif est de maintenir l'activité physique sans surcharger les articulations vieillissantes.</p>
 
     <h3>Quels sont les signes d'urgence chez un chien senior ?</h3>
-    <p>Les signes d'urgence incluent une difficulté respiratoire soudaine, des vomissements répétés, une léthargie extrême, des convulsions, ou une incapacité soudaine à se lever. Chez un chien âgé, ces symptômes peuvent s'aggraver vite : appelez votre vétérinaire ou les urgences vétérinaires sans attendre.</p>
+    <p>Les signes d'urgence incluent une difficulté respiratoire soudaine, des vomissements répétés, une léthargie extrême, des convulsions, ou une incapacité soudaine à se lever. Chez un chien âgé, ces symptômes peuvent s'aggraver vite : appelle ton vétérinaire ou les urgences vétérinaires sans attendre.</p>
 
     <h3>Faut-il changer complètement l'alimentation d'un chien qui devient senior ?</h3>
-    <p>La transition vers une alimentation senior doit se faire progressivement sur 7-10 jours en mélangeant l'ancien et le nouvel aliment. Cette alimentation spécialisée n'est pas toujours obligatoire si votre chien garde un poids optimal et ne présente pas de problèmes de santé. Consultez votre vétérinaire pour évaluer la nécessité de ce changement selon l'état individuel de votre compagnon.</p>
+    <p>La transition vers une alimentation senior doit se faire progressivement sur 7-10 jours en mélangeant l'ancien et le nouvel aliment. Cette alimentation spécialisée n'est pas toujours obligatoire si ton chien garde un poids optimal et ne présente pas de problèmes de santé. Consulte ton vétérinaire pour évaluer la nécessité de ce changement selon l'état individuel de ton compagnon.</p>
 
     <h2>Conclusion</h2>
 
@@ -152,7 +152,7 @@ const article = {
 
     <p>L'exercice modéré, l'alimentation spécialisée, les suppléments ciblés et le suivi vétérinaire renforcé constituent les quatre piliers de cette nouvelle phase de vie. Cette période peut durer plusieurs années, parfois le tiers de sa vie : elle mérite qu'on s'y prépare.</p>
 
-    <p>Votre vétérinaire reste le mieux placé pour ajuster ces conseils à l'évolution de votre chien.</p>
+    <p>Ton vétérinaire reste le mieux placé pour ajuster ces conseils à l'évolution de ton chien.</p>
   `
 };
 

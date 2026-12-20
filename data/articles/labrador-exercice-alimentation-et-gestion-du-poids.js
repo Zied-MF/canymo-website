@@ -6,13 +6,13 @@ const article = {
   date: '1 mai 2026',
   updated: '2026-12-05',
   color: '#7a5c1e',
-  excerpt: 'Découvrez comment maintenir votre Labrador en forme avec un programme d\'exercice adapté, une alimentation équilibrée et une gestion optimale du poids.',
+  excerpt: 'Découvre comment maintenir ton Labrador en forme avec un programme d\'exercice adapté, une alimentation équilibrée et une gestion optimale du poids.',
   contentHtml: `
     <p>Le Labrador Retriever figure parmi les races les plus populaires au monde, mais sa tendance naturelle à la prise de poids nécessite une attention particulière. C'est l'une des races les plus souvent en surpoids chez le vétérinaire, avec des conséquences directes sur son espérance de vie, sa mobilité et son confort.</p>
 
     <p>Bien gérer l'<strong>exercice et l'alimentation du Labrador</strong> repose sur trois piliers : une activité physique régulière, des rations contrôlées et une surveillance du poids. Ces chiens énergiques ont des besoins spécifiques qui diffèrent significativement selon leur âge, leur niveau d'activité et leur métabolisme individuel.</p>
 
-    <p>Bien appliquée, cette approche prévient l'obésité et aide votre Labrador à rester vif et mobile jusqu'à un âge avancé.</p>
+    <p>Bien appliquée, cette approche prévient l'obésité et aide ton Labrador à rester vif et mobile jusqu'à un âge avancé.</p>
 
     <h2>Besoins d'exercice spécifiques du labrador</h2>
 
@@ -48,13 +48,13 @@ const article = {
 
     <p>La natation est l'exercice idéal pour le Labrador, qui adore généralement l'eau. Elle fait travailler tous les muscles sans choc pour les articulations, et fatigue beaucoup plus vite que la marche.</p>
 
-    <p>Le rapport d'objets satisfait l'instinct naturel de retriever du Labrador. Il combine effort physique et concentration. Évitez simplement les lancers répétés à toute vitesse, qui sollicitent beaucoup les articulations : préférez faire chercher l'objet dans les hautes herbes ou dans l'eau.</p>
+    <p>Le rapport d'objets satisfait l'instinct naturel de retriever du Labrador. Il combine effort physique et concentration. Évite simplement les lancers répétés à toute vitesse, qui sollicitent beaucoup les articulations : préfère faire chercher l'objet dans les hautes herbes ou dans l'eau.</p>
 
     <p>Les randonnées en terrain varié développent l'endurance et la proprioception. L'alternance entre montées, descentes et terrains plats sollicite différents groupes musculaires tout en maintenant l'intérêt du chien.</p>
 
     <h2>Alimentation équilibrée pour le labrador</h2>
 
-    <p>L'alimentation du Labrador doit être particulièrement surveillée, car la race est génétiquement prédisposée à l'obésité. Des chercheurs de l'Université de Cambridge ont découvert en 2016 une mutation du gène POMC, présente chez environ un Labrador sur quatre, qui augmente la sensation de faim. Si votre Labrador semble avoir toujours faim, ce n'est pas forcément du caprice.</p>
+    <p>L'alimentation du Labrador doit être particulièrement surveillée, car la race est génétiquement prédisposée à l'obésité. Des chercheurs de l'Université de Cambridge ont découvert en 2016 une mutation du gène POMC, présente chez environ un Labrador sur quatre, qui augmente la sensation de faim. Si ton Labrador semble avoir toujours faim, ce n'est pas forcément du caprice.</p>
 
     <h3>Portions recommandées selon l'âge et l'activité</h3>
 
@@ -117,19 +117,19 @@ const article = {
 
     <h2>Prévention de l'obésité chez le labrador</h2>
 
-    <p>La prévention reste la meilleure stratégie pour garder votre Labrador en forme. L'instauration de bonnes habitudes dès le plus jeune âge facilite grandement la gestion du poids à l'âge adulte.</p>
+    <p>La prévention reste la meilleure stratégie pour garder ton Labrador en forme. L'instauration de bonnes habitudes dès le plus jeune âge facilite grandement la gestion du poids à l'âge adulte.</p>
 
     <h3>Habitudes alimentaires saines</h3>
 
-    <p>Deux repas par jour à heures fixes, et rien entre les deux : c'est le meilleur moyen d'éviter le grignotage, auquel le Labrador est expert pour vous pousser.</p>
+    <p>Deux repas par jour à heures fixes, et rien entre les deux : c'est le meilleur moyen d'éviter le grignotage, auquel le Labrador est expert pour te pousser.</p>
 
-    <p>Pesez les croquettes sur une balance de cuisine plutôt qu'avec un verre doseur, souvent imprécis. Une erreur de 10 % sur une ration de 1 400 kcal représente 140 kcal par jour, soit plus de 4 000 kcal par mois : de quoi prendre environ un demi-kilo de graisse.</p>
+    <p>Pèse les croquettes sur une balance de cuisine plutôt qu'avec un verre doseur, souvent imprécis. Une erreur de 10 % sur une ration de 1 400 kcal représente 140 kcal par jour, soit plus de 4 000 kcal par mois : de quoi prendre environ un demi-kilo de graisse.</p>
 
     <h3>Exercice mental et enrichissement</h3>
 
     <p>Les jouets distributeurs de nourriture <a href="/blog/chien-qui-mange-trop-vite-dangers-et-solutions">ralentissent la prise alimentaire</a> et occupent le chien : sa ration dure plus longtemps et il est moins frustré.</p>
 
-    <p>Les exercices de recherche et de pistage font travailler son flair et le fatiguent sans aucune calorie supplémentaire si vous utilisez une partie de sa ration comme récompense.</p>
+    <p>Les exercices de recherche et de pistage font travailler son flair et le fatiguent sans aucune calorie supplémentaire si tu utilises une partie de sa ration comme récompense.</p>
 
     <h2>Adaptation selon l'âge et les besoins</h2>
 
@@ -155,16 +155,16 @@ const article = {
     <p>Un Labrador adulte nécessite 60 à 90 minutes d'exercice quotidien répartis en plusieurs sessions. Cette durée inclut promenades, jeux et activités physiques variées. Les chiens très actifs ou de travail peuvent nécessiter jusqu'à 2 heures d'activité quotidienne pour maintenir leur équilibre physique et mental.</p>
 
     <h3>Comment savoir si mon labrador est en surpoids ?</h3>
-    <p>Palpez les côtes de votre Labrador : elles doivent être facilement perceptibles sans pression excessive mais non visibles. Vue de profil, la taille doit être légèrement marquée derrière les côtes. Un score de condition corporelle entre 4 et 5 sur 9 indique un poids optimal. En cas de doute, consultez votre vétérinaire pour une évaluation professionnelle.</p>
+    <p>Palpe les côtes de ton Labrador : elles doivent être facilement perceptibles sans pression excessive mais non visibles. Vue de profil, la taille doit être légèrement marquée derrière les côtes. Un score de condition corporelle entre 4 et 5 sur 9 indique un poids optimal. En cas de doute, consulte ton vétérinaire pour une évaluation professionnelle.</p>
 
     <h3>Quelle alimentation choisir pour un labrador senior ?</h3>
-    <p>Les Labradors seniors nécessitent une alimentation adaptée avec 20-30% de calories en moins que les adultes actifs. Privilégiez des croquettes "senior" enrichies en glucosamine, chondroïtine et antioxydants. Le taux de protéines doit rester élevé (22-26%) pour préserver la masse musculaire, tandis que les matières grasses peuvent être réduites (8-12%).</p>
+    <p>Les Labradors seniors nécessitent une alimentation adaptée avec 20-30% de calories en moins que les adultes actifs. Privilégie des croquettes "senior" enrichies en glucosamine, chondroïtine et antioxydants. Le taux de protéines doit rester élevé (22-26%) pour préserver la masse musculaire, tandis que les matières grasses peuvent être réduites (8-12%).</p>
 
     <h3>La natation est-elle bénéfique pour tous les labradors ?</h3>
     <p>La natation constitue l'exercice idéal pour la majorité des Labradors, particulièrement ceux souffrant de problèmes articulaires. Cet exercice à faible impact sollicite tous les groupes musculaires sans stress articulaire. Cependant, tous les chiens ne sont pas naturellement à l'aise dans l'eau : une introduction progressive et sécurisée est indispensable.</p>
 
     <h3>À quelle fréquence peser mon labrador ?</h3>
-    <p>Pesez votre Labrador adulte mensuellement pour détecter rapidement les variations de poids. En période de croissance, une pesée hebdomadaire est recommandée. Les chiens en surpoids ou suivant un régime nécessitent un contrôle hebdomadaire. Utilisez toujours la même balance et pesez à jeun pour des résultats cohérents.</p>
+    <p>Pèse ton Labrador adulte mensuellement pour détecter rapidement les variations de poids. En période de croissance, une pesée hebdomadaire est recommandée. Les chiens en surpoids ou suivant un régime nécessitent un contrôle hebdomadaire. Utilise toujours la même balance et pèse à jeun pour des résultats cohérents.</p>
 
     <h2>Conclusion</h2>
 
@@ -172,7 +172,7 @@ const article = {
 
     <p>L'adaptation des besoins selon l'âge, l'établissement de routines saines et la surveillance continue du poids garantissent une qualité de vie optimale. Garder un Labrador mince est l'un des plus beaux cadeaux à lui faire : l'étude de Purina l'a montré, cela peut lui offrir des années de vie en plus.</p>
 
-    <p>N'hésitez pas à consulter régulièrement votre vétérinaire pour personnaliser ces recommandations selon les spécificités de votre Labrador. Un suivi professionnel optimise les résultats et prévient les complications liées au surpoids.</p>
+    <p>N'hésite pas à consulter régulièrement ton vétérinaire pour personnaliser ces recommandations selon les spécificités de ton Labrador. Un suivi professionnel optimise les résultats et prévient les complications liées au surpoids.</p>
   `
 };
 

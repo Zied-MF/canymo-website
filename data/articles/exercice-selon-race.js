@@ -6,7 +6,7 @@ const article = {
   updated: '2026-12-05',
   color: '#C9A84C',
   excerpt:
-    "Découvrez le temps d'exercice quotidien adapté à chaque race de chien : besoins par catégorie, activités recommandées et signes de manque d'activité.",
+    "Découvre le temps d'exercice quotidien adapté à chaque race de chien : besoins par catégorie, activités recommandées et signes de manque d'activité.",
   contentHtml: `
 <p>Le besoin d'exercice d'un chien varie de 30 minutes à plus de 2 heures par jour selon sa race. Un Bouledogue français nécessite environ 30 à 45 minutes d'activité quotidienne, tandis qu'un Border Collie a besoin de 90 à 120 minutes minimum pour rester équilibré.</p>
 
@@ -203,7 +203,7 @@ const article = {
   <li><strong>Treibball</strong> : pousser de gros ballons, idéal pour les chiens de berger</li>
 </ul>
 
-<h2>Signes que votre chien manque d'exercice</h2>
+<h2>Signes que ton chien manque d'exercice</h2>
 
 <p>Un chien qui ne dépense pas assez d'énergie manifeste des signaux comportementaux reconnaissables. Ces signes doivent alerter le propriétaire :</p>
 

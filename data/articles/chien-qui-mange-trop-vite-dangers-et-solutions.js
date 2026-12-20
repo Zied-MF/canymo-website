@@ -5,9 +5,9 @@ const article = {
   date: '9 mai 2026',
   updated: '2026-12-05',
   color: '#7a5c1e',
-  excerpt: 'Votre chien mange trop vite ? Les dangers pour sa santé (vomissements, torsion d\'estomac) et les solutions concrètes pour ralentir ses repas.',
+  excerpt: 'Ton chien mange trop vite ? Les dangers pour sa santé (vomissements, torsion d\'estomac) et les solutions concrètes pour ralentir ses repas.',
   contentHtml: `
-    <p>Votre <strong>chien mange trop vite</strong> et vous vous inquiétez pour sa santé ? Ce comportement très courant peut sembler anodin, mais il n'est pas sans risque : vomissements, fausses routes et, chez les grands chiens, risque accru de dilatation-torsion de l'estomac.</p>
+    <p>Ton <strong>chien mange trop vite</strong> et tu t'inquiètes pour sa santé ? Ce comportement très courant peut sembler anodin, mais il n'est pas sans risque : vomissements, fausses routes et, chez les grands chiens, risque accru de dilatation-torsion de l'estomac.</p>
     
     <p>La vitesse d'alimentation excessive chez le chien n'est pas qu'une simple habitude. Elle trouve ses origines dans des instincts primitifs, des facteurs environnementaux ou des problèmes de santé sous-jacents. Comprendre ces causes est essentiel pour adopter les bonnes solutions.</p>
     
@@ -61,7 +61,7 @@ const article = {
 
     <h2>Solutions efficaces pour ralentir l'alimentation</h2>
     
-    <p><strong>Pour ralentir un chien qui mange trop vite, utilisez des <a href="/blog/routine-quotidienne-chien-importance-horaires">gamelles anti-glouton</a>, fractionnez les repas et créez un environnement calme pendant les repas.</strong> Ces méthodes réduisent efficacement la vitesse d'ingestion.</p>
+    <p><strong>Pour ralentir un chien qui mange trop vite, utilise des <a href="/blog/routine-quotidienne-chien-importance-horaires">gamelles anti-glouton</a>, fractionne les repas et crée un environnement calme pendant les repas.</strong> Ces méthodes réduisent efficacement la vitesse d'ingestion.</p>
     
     <h3>Gamelles et accessoires spécialisés</h3>
     
@@ -94,15 +94,15 @@ const article = {
     
     <h3>Exercice du "stop" et du "doucement"</h3>
     
-    <p>Apprenez à votre chien à s'asseoir et attendre calmement avant que la gamelle soit posée. Évitez en revanche de lui retirer sa gamelle ou de l'interrompre pendant qu'il mange : cela peut l'inciter à manger encore plus vite, voire à défendre sa nourriture.</p>
+    <p>Apprends à ton chien à s'asseoir et attendre calmement avant que la gamelle soit posée. Évite en revanche de lui retirer sa gamelle ou de l'interrompre pendant qu'il mange : cela peut l'inciter à manger encore plus vite, voire à défendre sa nourriture.</p>
     
-    <p>La commande "doucement" s'apprend en récompensant les moments où le chien ralentit naturellement. Utilisez des friandises de haute valeur pour renforcer ce comportement positif.</p>
+    <p>La commande "doucement" s'apprend en récompensant les moments où le chien ralentit naturellement. Utilise des friandises de haute valeur pour renforcer ce comportement positif.</p>
 
     <h3>Méthode de la distribution manuelle</h3>
     
     <p>Donner les croquettes à la main une par une force le chien à manger lentement. Cette technique renforce également le lien maître-chien et développe la patience alimentaire.</p>
     
-    <p>Augmentez progressivement le nombre de croquettes données simultanément. L'objectif est de maintenir un rythme contrôlé même avec des quantités plus importantes.</p>
+    <p>Augmente progressivement le nombre de croquettes données simultanément. L'objectif est de maintenir un rythme contrôlé même avec des quantités plus importantes.</p>
 
     <h2>Alimentation adaptée et choix nutritionnels</h2>
     
@@ -110,7 +110,7 @@ const article = {
     
     <h3>Taille et forme des croquettes</h3>
     
-    <p>Les croquettes de grande taille obligent le chien à mâcher davantage. Choisissez des formats adaptés à la taille de votre animal : 15mm minimum pour les chiens de plus de 20kg.</p>
+    <p>Les croquettes de grande taille obligent le chien à mâcher davantage. Choisis des formats adaptés à la taille de ton animal : 15mm minimum pour les chiens de plus de 20kg.</p>
     
     <p>Les formes irrégulières ou triangulaires sont plus difficiles à avaler rapidement. Ces géométries spécifiques augmentent le temps de mastication et réduisent l'ingestion précipitée.</p>
 
@@ -140,7 +140,7 @@ const article = {
 
     <h3>Les gamelles anti-glouton sont-elles vraiment efficaces ?</h3>
     
-    <p>Oui, pour la grande majorité des chiens : elles multiplient souvent la durée du repas. Leur efficacité dépend du choix du modèle adapté à la taille et au comportement de votre chien.</p>
+    <p>Oui, pour la grande majorité des chiens : elles multiplient souvent la durée du repas. Leur efficacité dépend du choix du modèle adapté à la taille et au comportement de ton chien.</p>
 
     <h2>Conclusion</h2>
     
@@ -148,7 +148,7 @@ const article = {
     
     <p>L'utilisation d'accessoires spécialisés comme les gamelles anti-glouton, combinée à des modifications des habitudes alimentaires, permet de ralentir significativement l'ingestion. L'éducation et la création d'un environnement calme complètent cette approche globale.</p>
     
-    <p>La patience et la constance sont essentielles pour obtenir des résultats durables. N'hésitez pas à consulter votre vétérinaire si le comportement persiste ou s'accompagne d'autres symptômes inquiétants pour la santé de votre compagnon.</p>
+    <p>La patience et la constance sont essentielles pour obtenir des résultats durables. N'hésite pas à consulter ton vétérinaire si le comportement persiste ou s'accompagne d'autres symptômes inquiétants pour la santé de ton compagnon.</p>
   `
 };
 

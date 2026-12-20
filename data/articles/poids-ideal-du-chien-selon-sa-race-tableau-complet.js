@@ -5,13 +5,13 @@ const article = {
   date: '29 avril 2026',
   updated: '2026-12-05',
   color: '#7a5c1e',
-  excerpt: 'Découvrez le poids idéal pour votre chien selon sa race avec notre tableau complet. Guide expert pour maintenir votre compagnon en parfaite santé.',
+  excerpt: 'Découvre le poids idéal pour ton chien selon sa race avec notre tableau complet. Guide expert pour maintenir ton compagnon en parfaite santé.',
   contentHtml: `
     <p>Connaître le <strong>poids idéal de son chien selon sa race</strong> est le point de départ pour savoir s'il est en forme. Le <a href="/blog/surpoids-chien-dangers">surpoids</a> est devenu la norme plutôt que l'exception : aux États-Unis, 59 % des chiens examinés par un vétérinaire en 2022 étaient en surpoids ou obèses (Association for Pet Obesity Prevention). Et ce n'est pas qu'une question d'esthétique : une étude de l'Université de Liverpool (2019) a montré que les chiens en surpoids vivaient jusqu'à 2 ans et demi de moins.</p>
 
     <p>Les variations peuvent être considérables : un Chihuahua adulte pèse entre 1,5 et 3 kg, tandis qu'un Dogue Allemand peut atteindre 90 kg. D'où l'intérêt de se référer à la fourchette de sa race plutôt qu'à une moyenne générale.</p>
 
-    <p>Vous trouverez ci-dessous les fourchettes de poids des races les plus courantes, établies à partir des standards de race (FCI, Kennel Club, AKC), puis la méthode pour vérifier à la maison si votre chien est dans la bonne zone.</p>
+    <p>Tu trouveras ci-dessous les fourchettes de poids des races les plus courantes, établies à partir des standards de race (FCI, Kennel Club, AKC), puis la méthode pour vérifier à la maison si ton chien est dans la bonne zone.</p>
 
     <h2>Comprendre les standards de poids par race</h2>
 
@@ -82,7 +82,7 @@ const article = {
       <li><strong>Léonberg :</strong> 45-60 kg (femelles), 60-77 kg (mâles)</li>
     </ul>
 
-    <h2>Comment évaluer le poids idéal de votre chien</h2>
+    <h2>Comment évaluer le poids idéal de ton chien</h2>
 
     <p>La balance ne suffit pas : il faut la compléter par l'observation et la palpation. Les vétérinaires utilisent pour cela la note d'état corporel, ou <a href="/blog/comment-savoir-si-mon-chien-est-en-surpoids-test-visuel">Body Condition Score (BCS)</a>, une échelle de 1 à 9.</p>
 
@@ -90,7 +90,7 @@ const article = {
 
     <h3>Examen tactile à domicile</h3>
 
-    <p>Vous pouvez faire une première évaluation vous-même, en palpant doucement votre chien. Voici ce que vous devez constater chez un chien au bon poids :</p>
+    <p>Tu peux faire une première évaluation toi-même, en palpant doucement ton chien. Voici ce que tu dois constater chez un chien au bon poids :</p>
 
     <ul>
       <li><strong>Côtes :</strong> Palpables sans pression excessive, recouvertes d'une fine couche graisseuse</li>
@@ -103,7 +103,7 @@ const article = {
 
     <p>Le poids évolue avec l'âge. Les chiots atteignent environ la moitié de leur poids adulte vers 4-5 mois pour les petites races, et plus tard pour les grandes races.</p>
 
-    <p>Chez les seniors (dès 7 ans pour les grandes races, vers 10 ans pour les petites), le métabolisme ralentit et la prise de poids devient plus facile : pesez-les plus souvent.</p>
+    <p>Chez les seniors (dès 7 ans pour les grandes races, vers 10 ans pour les petites), le métabolisme ralentit et la prise de poids devient plus facile : pèse-les plus souvent.</p>
 
     <h3>Impact du dimorphisme sexuel</h3>
 
@@ -154,11 +154,11 @@ const article = {
 
     <h3>Comment savoir si mon chien a le poids idéal pour sa race ?</h3>
 
-    <p>Utilisez la méthode de palpation des côtes : elles doivent être facilement palpables sans pression excessive, recouvertes d'une fine couche graisseuse. La taille doit être visible de profil et l'abdomen remonté. Comparez avec les standards de poids de votre race et consultez votre vétérinaire pour une évaluation professionnelle utilisant le Body Condition Score.</p>
+    <p>Utilise la méthode de palpation des côtes : elles doivent être facilement palpables sans pression excessive, recouvertes d'une fine couche graisseuse. La taille doit être visible de profil et l'abdomen remonté. Compare avec les standards de poids de sa race et consulte ton vétérinaire pour une évaluation professionnelle utilisant le Body Condition Score.</p>
 
     <h3>Mon chien dépasse le poids standard de sa race, est-ce grave ?</h3>
 
-    <p>Un dépassement de 10-15% du poids standard peut indiquer un surpoids nécessitant une intervention. Au-delà de 20%, l'obésité augmente significativement les risques de diabète, arthrose et maladies cardiaques. Consultez rapidement votre vétérinaire pour établir un <a href="/blog/faire-maigrir-son-chien-programme-8-semaines">plan de perte de poids</a> adapté, incluant ajustement alimentaire et exercice progressif.</p>
+    <p>Un dépassement de 10-15% du poids standard peut indiquer un surpoids nécessitant une intervention. Au-delà de 20%, l'obésité augmente significativement les risques de diabète, arthrose et maladies cardiaques. Consulte rapidement ton vétérinaire pour établir un <a href="/blog/faire-maigrir-son-chien-programme-8-semaines">plan de perte de poids</a> adapté, incluant ajustement alimentaire et exercice progressif.</p>
 
     <h3>Les standards de poids sont-ils identiques pour tous les chiens d'une même race ?</h3>
 
@@ -166,15 +166,15 @@ const article = {
 
     <h3>À quel âge mon chiot atteindra-t-il son poids adulte ?</h3>
 
-    <p>Les petites races atteignent leur poids adulte vers 8-12 mois, les races moyennes vers 12-15 mois, et les races géantes continuent de grandir jusqu'à 18-24 mois. Le poids se stabilise généralement 2-3 mois après l'arrêt de la croissance en taille. Surveillez l'évolution avec des pesées mensuelles et ajustez l'alimentation selon les recommandations vétérinaires.</p>
+    <p>Les petites races atteignent leur poids adulte vers 8-12 mois, les races moyennes vers 12-15 mois, et les races géantes continuent de grandir jusqu'à 18-24 mois. Le poids se stabilise généralement 2-3 mois après l'arrêt de la croissance en taille. Surveille l'évolution avec des pesées mensuelles et ajuste l'alimentation selon les recommandations vétérinaires.</p>
 
     <h3>Mon chien âgé a pris du poids, dois-je m'inquiéter ?</h3>
 
-    <p>La prise de poids chez le senior résulte souvent de la diminution d'activité et du ralentissement métabolique. Une augmentation de 10-15% nécessite un ajustement nutritionnel vers une alimentation senior moins calorique. Au-delà, consultez votre vétérinaire car certaines pathologies (hypothyroïdie, diabète) peuvent expliquer cette évolution et nécessiter un traitement spécifique.</p>
+    <p>La prise de poids chez le senior résulte souvent de la diminution d'activité et du ralentissement métabolique. Une augmentation de 10-15% nécessite un ajustement nutritionnel vers une alimentation senior moins calorique. Au-delà, consulte ton vétérinaire car certaines pathologies (hypothyroïdie, diabète) peuvent expliquer cette évolution et nécessiter un traitement spécifique.</p>
 
     <h2>Conclusion</h2>
 
-    <p>Les fourchettes de poids par race sont un bon repère, mais c'est l'état corporel de votre chien qui tranche : des côtes palpables, une taille marquée et un ventre remonté valent mieux qu'un chiffre. Pesez-le régulièrement, ajustez sa ration au moindre écart, et demandez à votre vétérinaire de fixer avec vous un poids cible.</p>
+    <p>Les fourchettes de poids par race sont un bon repère, mais c'est l'état corporel de ton chien qui tranche : des côtes palpables, une taille marquée et un ventre remonté valent mieux qu'un chiffre. Pèse-le régulièrement, ajuste sa ration au moindre écart, et demande à ton vétérinaire de fixer avec toi un poids cible.</p>
   `
 };
 

@@ -6,13 +6,13 @@ const article = {
   date: '5 mai 2026',
   updated: '2026-12-05',
   color: '#7a5c1e',
-  excerpt: 'Découvrez tout sur la santé du Cavalier King Charles : maladies courantes, poids idéal, besoins d\'exercice et conseils préventifs pour votre compagnon.',
+  excerpt: 'Découvre tout sur la santé du Cavalier King Charles : maladies courantes, poids idéal, besoins d\'exercice et conseils préventifs pour ton compagnon.',
   contentHtml: `
     <p>La <strong>santé du Cavalier King Charles</strong> est le premier sujet d'inquiétude des propriétaires de cette race adorable mais fragile. Ces petits épagneuls au tempérament doux sont malheureusement prédisposés à plusieurs affections spécifiques qui nécessitent une attention particulière.</p>
     
     <p>Son espérance de vie se situe le plus souvent entre 9 et 14 ans, et la façon dont on gère son poids, son activité et son suivi vétérinaire pèse lourd dans la balance. La surveillance de son poids, l'adaptation de son activité physique et la prévention des maladies héréditaires constituent les piliers d'une santé optimale.</p>
     
-    <p>Ce guide passe en revue les points à connaître : des pathologies cardiaques aux troubles neurologiques, en passant par la <a href="/blog/poids-ideal-chien-race-tableau-complet">gestion du poids</a> et les recommandations d'exercice. Vous découvrirez également les signes d'alerte à surveiller et les mesures préventives à adopter pour préserver le bien-être de votre compagnon tout au long de sa vie.</p>
+    <p>Ce guide passe en revue les points à connaître : des pathologies cardiaques aux troubles neurologiques, en passant par la <a href="/blog/poids-ideal-chien-race-tableau-complet">gestion du poids</a> et les recommandations d'exercice. Tu découvriras également les signes d'alerte à surveiller et les mesures préventives à adopter pour préserver le bien-être de ton compagnon tout au long de sa vie.</p>
 
     <h2>Les principales maladies du cavalier King Charles</h2>
     
@@ -54,7 +54,7 @@ const article = {
       <li><strong>12 mois :</strong> 5,5 à 8 kg (poids adulte atteint)</li>
     </ul>
     
-    <p>Ces repères varient selon les lignées : si votre chiot s'en écarte nettement, parlez-en à votre vétérinaire. Une pesée par mois suffit pour suivre son évolution.</p>
+    <p>Ces repères varient selon les lignées : si ton chiot s'en écarte nettement, parles-en à ton vétérinaire. Une pesée par mois suffit pour suivre son évolution.</p>
     
     <h3>Besoins nutritionnels spécifiques</h3>
     
@@ -62,7 +62,7 @@ const article = {
     
     <p>Les chiots en croissance ont des besoins plus élevés par kilo, tandis que les seniors moins actifs en ont moins. La ration doit donc être revue à chaque étape de vie.</p>
     
-    <p>Les acides gras oméga-3 (EPA/DHA) sont souvent conseillés aux chiens cardiaques. Demandez la dose adaptée à votre vétérinaire, surtout si votre chien suit déjà un traitement.</p>
+    <p>Les acides gras oméga-3 (EPA/DHA) sont souvent conseillés aux chiens cardiaques. Demande la dose adaptée à ton vétérinaire, surtout si ton chien suit déjà un traitement.</p>
     
     <h3>Prévention de l'obésité</h3>
     
@@ -104,7 +104,7 @@ const article = {
     
     <p>Les signes d'intolérance à l'effort incluent un halètement excessif persistant plus de 10 minutes après l'arrêt, des muqueuses bleutées et une léthargie inhabituelle. Ces manifestations nécessitent un bilan cardiologique complet.</p>
     
-    <p>Un indicateur simple à suivre à la maison : la fréquence respiratoire pendant le sommeil. Comptez les respirations sur une minute quand votre chien dort profondément. Chez un chien cardiaque, une valeur qui dépasse régulièrement 30 par minute doit vous amener à appeler votre vétérinaire.</p>
+    <p>Un indicateur simple à suivre à la maison : la fréquence respiratoire pendant le sommeil. Compte les respirations sur une minute quand ton chien dort profondément. Chez un chien cardiaque, une valeur qui dépasse régulièrement 30 par minute doit t'amener à appeler ton vétérinaire.</p>
 
     <h2>Prévention et suivi médical spécialisé</h2>
     
@@ -141,7 +141,7 @@ const article = {
     <p>Les signes d'alerte incluent une toux persistante (surtout la nuit), un essoufflement rapide lors des promenades, une fatigue inhabituelle et parfois des syncopes. Une consultation vétérinaire s'impose dès l'apparition de ces symptômes.</p>
     
     <h3>Mon cavalier King Charles peut-il faire du sport malgré ses prédispositions cardiaques ?</h3>
-    <p>Un exercice modéré est bénéfique et recommandé, mais les sports intensifs sont déconseillés. Après un bilan cardiologique, votre vétérinaire pourra établir un programme d'activité adapté aux capacités individuelles de votre chien.</p>
+    <p>Un exercice modéré est bénéfique et recommandé, mais les sports intensifs sont déconseillés. Après un bilan cardiologique, ton vétérinaire pourra établir un programme d'activité adapté aux capacités individuelles de ton chien.</p>
     
     <h3>Quelle est l'espérance de vie d'un cavalier King Charles avec des problèmes cardiaques ?</h3>
     <p>Avec un traitement adapté et un suivi régulier, un Cavalier atteint de maladie cardiaque peut vivre 3 à 5 ans supplémentaires après le diagnostic. La précocité du traitement et l'observance thérapeutique influencent significativement le pronostic.</p>
@@ -149,7 +149,7 @@ const article = {
     <h3>Les problèmes de santé du cavalier King Charles sont-ils tous héréditaires ?</h3>
     <p>La majorité des affections courantes (maladies cardiaques, syringomyélie, cataracte) ont une composante génétique forte. C'est pourquoi il est essentiel de choisir un éleveur qui effectue les dépistages recommandés sur ses reproducteurs.</p>
 
-    <h2>Conclusion : préserver la santé de votre cavalier King Charles au quotidien</h2>
+    <h2>Conclusion : préserver la santé de ton cavalier King Charles au quotidien</h2>
     
     <p>La <strong>santé du Cavalier King Charles</strong> demande des propriétaires attentifs. La race est prédisposée à des maladies sérieuses, en particulier cardiaques, mais un suivi régulier permet de les repérer tôt et de préserver longtemps sa qualité de vie.</p>
     

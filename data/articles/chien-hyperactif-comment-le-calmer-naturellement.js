@@ -8,13 +8,13 @@ const article = {
   color: '#7a5c1e',
   excerpt: '7 méthodes naturelles pour calmer un chien hyperactif : exercice adapté, stimulation mentale, routine, environnement et conseils de prudence.',
   contentHtml: `
-    <p>Votre <strong>chien hyperactif</strong> transforme votre quotidien en véritable marathon ? Vous n'êtes pas seul : c'est l'une des difficultés les plus fréquentes chez les propriétaires de jeunes chiens et de races très énergiques.</p>
+    <p>Ton <strong>chien hyperactif</strong> transforme ton quotidien en véritable marathon ? Tu n'es pas seul : c'est l'une des difficultés les plus fréquentes chez les propriétaires de jeunes chiens et de races très énergiques.</p>
     
     <p>L'hyperactivité canine se manifeste par une agitation excessive, une incapacité à se concentrer et des comportements destructeurs. Dans la grande majorité des cas, elle se gère sans médicament, en agissant sur l'activité, l'environnement et l'éducation.</p>
     
-    <p>Voici 7 méthodes naturelles, couramment utilisées par les éducateurs et vétérinaires comportementalistes, pour aider votre chien à retrouver son calme.</p>
+    <p>Voici 7 méthodes naturelles, couramment utilisées par les éducateurs et vétérinaires comportementalistes, pour aider ton chien à retrouver son calme.</p>
     
-    <p>De l'exercice adapté aux techniques de relaxation, en passant par l'alimentation et l'aménagement de l'environnement, chaque solution présentée vous aidera à retrouver une relation sereine avec votre animal.</p>
+    <p>De l'exercice adapté aux techniques de relaxation, en passant par l'alimentation et l'aménagement de l'environnement, chaque solution présentée t'aidera à retrouver une relation sereine avec ton animal.</p>
 
     <h2>Comprendre l'hyperactivité chez le chien</h2>
     
@@ -62,17 +62,17 @@ const article = {
     
     <p>Le lien entre alimentation et hyperactivité est moins bien établi chez le chien que chez l'humain. Choisir un aliment de qualité, sans colorants inutiles, reste une précaution raisonnable.</p>
     
-    <p>Évitez aussi les friandises sucrées et les restes de table, qui n'apportent rien de bon.</p>
+    <p>Évite aussi les friandises sucrées et les restes de table, qui n'apportent rien de bon.</p>
 
-    <h2>7 méthodes naturelles pour calmer votre chien hyperactif</h2>
+    <h2>7 méthodes naturelles pour calmer ton chien hyperactif</h2>
     
     <h3>1. Exercice physique adapté et régulier</h3>
     
     <p>L'activité physique est le premier levier pour apaiser un chien hyperactif. Mais attention : chercher à l'épuiser à tout prix (lancers de balle à répétition, courses effrénées) entretient souvent l'excitation. Mieux vaut des exercices structurés.</p>
     
-    <p>Plusieurs <a href="/blog/promener-son-chien-frequence-duree-erreurs-a-eviter">sorties réparties dans la journée</a> valent mieux qu'une seule longue promenade : votre chien n'accumule pas autant d'énergie entre deux sorties.</p>
+    <p>Plusieurs <a href="/blog/promener-son-chien-frequence-duree-erreurs-a-eviter">sorties réparties dans la journée</a> valent mieux qu'une seule longue promenade : ton chien n'accumule pas autant d'énergie entre deux sorties.</p>
     
-    <p>Privilégiez les activités sollicitant concentration et obéissance : marche en laisse, rappel, exercices de pistage. Ces disciplines canalisent l'énergie tout en renforçant la complicité maître-chien.</p>
+    <p>Privilégie les activités sollicitant concentration et obéissance : marche en laisse, rappel, exercices de pistage. Ces disciplines canalisent l'énergie tout en renforçant la complicité maître-chien.</p>
     
     <h3>2. Stimulation mentale et jeux d'intelligence</h3>
     
@@ -91,37 +91,37 @@ const article = {
     
     <p>Un chien hyperactif doit aussi apprendre à se détendre. Les massages lents, comme la méthode TTouch développée par Linda Tellington-Jones, peuvent l'y aider.</p>
     
-    <p>Faites des mouvements circulaires lents sur la tête, les oreilles et le poitrail, dans une pièce calme, à un moment où votre chien est déjà un peu fatigué.</p>
-    
-    <p>Votre propre calme compte aussi : des gestes lents et une voix posée l'aident davantage que des paroles excitées.</p>
+    <p>Fais des mouvements circulaires lents sur la tête, les oreilles et le poitrail, dans une pièce calme, à un moment où ton chien est déjà un peu fatigué.</p>
+
+    <p>Ton propre calme compte aussi : des gestes lents et une voix posée l'aident davantage que des paroles excitées.</p>
     
     <h3>4. Aromathérapie et phytothérapie sécurisées</h3>
     
     <p>Prudence avec les huiles essentielles : le chien a un odorat très sensible et plusieurs huiles sont toxiques pour lui (et encore plus pour le chat). Les données sur leurs effets calmants sont limitées : une étude de la Queen's University de Belfast (2005) a par exemple observé que des chiens de refuge exposés à l'odeur de lavande se reposaient davantage.</p>
     
-    <p>N'appliquez jamais d'huile essentielle sur votre chien et ne diffusez rien sans l'avis de votre vétérinaire. Si vous en utilisez, la pièce doit être aérée et votre chien doit pouvoir s'en éloigner. Plus sûrs, les diffuseurs de phéromones apaisantes pour chien et les compléments à base de plantes vendus en pharmacie vétérinaire sont conçus pour cet usage.</p>
+    <p>N'applique jamais d'huile essentielle sur ton chien et ne diffuse rien sans l'avis de ton vétérinaire. Si tu en utilises, la pièce doit être aérée et ton chien doit pouvoir s'en éloigner. Plus sûrs, les diffuseurs de phéromones apaisantes pour chien et les compléments à base de plantes vendus en pharmacie vétérinaire sont conçus pour cet usage.</p>
     
     <ul>
       <li>Diffuseur de phéromones apaisantes : sans danger, à brancher près de son panier</li>
-      <li>Compléments vétérinaires à base de plantes : sur conseil de votre vétérinaire</li>
+      <li>Compléments vétérinaires à base de plantes : sur conseil de ton vétérinaire</li>
       <li>Lavande : seulement après avis vétérinaire, jamais appliquée sur le chien</li>
     </ul>
     
     <h3>5. Aménagement de l'environnement</h3>
     
-    <p>Un environnement agité entretient l'agitation. Prévoir un coin calme aide votre chien à apprendre à se poser.</p>
+    <p>Un environnement agité entretient l'agitation. Prévoir un coin calme aide ton chien à apprendre à se poser.</p>
+
+    <p>Aménage un espace refuge avec un panier confortable, à l'écart des passages et du bruit. Cet endroit doit rester exclusivement associé au repos, jamais utilisé pour les réprimandes ou l'isolement punitif.</p>
     
-    <p>Aménagez un espace refuge avec un panier confortable, à l'écart des passages et du bruit. Cet endroit doit rester exclusivement associé au repos, jamais utilisé pour les réprimandes ou l'isolement punitif.</p>
-    
-    <p>Réduisez les stimuli visuels en filtrant la vue sur l'extérieur avec des rideaux semi-occultants. Les mouvements incessants de passants ou d'animaux maintiennent l'état d'hypervigilance chez les chiens sensibles.</p>
+    <p>Réduis les stimuli visuels en filtrant la vue sur l'extérieur avec des rideaux semi-occultants. Les mouvements incessants de passants ou d'animaux maintiennent l'état d'hypervigilance chez les chiens sensibles.</p>
     
     <h3>6. Alimentation équilibrée et suppléments naturels</h3>
     
     <p>L'alimentation n'est pas une solution miracle, mais une ration de qualité, adaptée à son activité, fait partie de l'équilibre.</p>
     
-    <p>Évitez les friandises sucrées et les excès : un chien qui mange trop pour son activité n'en devient pas plus calme.</p>
+    <p>Évite les friandises sucrées et les excès : un chien qui mange trop pour son activité n'en devient pas plus calme.</p>
     
-    <p>Certains compléments sont parfois proposés, avec des preuves variables. Demandez l'avis de votre vétérinaire avant d'en donner :</p>
+    <p>Certains compléments sont parfois proposés, avec des preuves variables. Demande l'avis de ton vétérinaire avant d'en donner :</p>
     
     <ul>
       <li>L-théanine : acide aminé utilisé dans plusieurs compléments apaisants</li>
@@ -134,9 +134,9 @@ const article = {
     
     <p>Une <a href="/blog/routine-quotidienne-chien-importance-horaires">routine stable</a> rassure un chien hyperactif : il sait ce qui l'attend et apprend plus facilement à patienter.</p>
     
-    <p>Établissez des horaires fixes pour les repas, sorties et séances d'éducation. La prévisibilité aide l'animal à anticiper les événements et réduit son niveau de stress chronique.</p>
+    <p>Établis des horaires fixes pour les repas, sorties et séances d'éducation. La prévisibilité aide l'animal à anticiper les événements et réduit son niveau de stress chronique.</p>
     
-    <p>L'éducation positive, qui récompense les bons comportements, est la plus adaptée. Ignorez les comportements indésirables sans punition et récompensez immédiatement les moments de calme.</p>
+    <p>L'éducation positive, qui récompense les bons comportements, est la plus adaptée. Ignore les comportements indésirables sans punition et récompense immédiatement les moments de calme.</p>
 
     <h2>Quand consulter un professionnel</h2>
     
@@ -144,15 +144,15 @@ const article = {
     
     <h3>Signaux d'alarme à surveiller</h3>
     
-    <p>Consultez rapidement si votre chien présente des automutilations, des vomissements de stress répétés ou des troubles du sommeil persistants. Ces symptômes peuvent indiquer une détresse psychologique majeure.</p>
+    <p>Consulte rapidement si ton chien présente des automutilations, des vomissements de stress répétés ou des troubles du sommeil persistants. Ces symptômes peuvent indiquer une détresse psychologique majeure.</p>
     
-    <p>L'agressivité impulsive, les destructions massives ou l'incapacité totale à se concentrer malgré vos efforts nécessitent une évaluation professionnelle. Un diagnostic différentiel permettra d'exclure d'autres pathologies comportementales.</p>
+    <p>L'agressivité impulsive, les destructions massives ou l'incapacité totale à se concentrer malgré tes efforts nécessitent une évaluation professionnelle. Un diagnostic différentiel permettra d'exclure d'autres pathologies comportementales.</p>
     
     <h3>Approches thérapeutiques complémentaires</h3>
     
     <p>Un vétérinaire comportementaliste peut poser un diagnostic, écarter une cause médicale et, si nécessaire, prescrire un traitement adapté en plus de la rééducation.</p>
     
-    <p>Un éducateur canin formé aux méthodes positives peut ensuite vous accompagner sur le terrain, avec des exercices concrets pour apprendre le calme à votre chien.</p>
+    <p>Un éducateur canin formé aux méthodes positives peut ensuite t'accompagner sur le terrain, avec des exercices concrets pour apprendre le calme à ton chien.</p>
 
     <h2>Questions fréquentes</h2>
     
@@ -176,15 +176,15 @@ const article = {
     
     <p>La prévention de l'hyperactivité repose sur une socialisation précoce de qualité entre 3 et 16 semaines, une alimentation équilibrée sans additifs chimiques, et l'établissement d'une routine structurée dès l'arrivée du chiot. Bien qu'on ne puisse pas prévenir les facteurs génétiques, ces mesures réduisent significativement les risques de développement de troubles comportementaux.</p>
 
-    <h2>Retrouver la sérénité avec votre compagnon</h2>
+    <h2>Retrouver la sérénité avec ton compagnon</h2>
     
     <p>Gérer un <strong>chien hyperactif</strong> demande de la patience et de la cohérence, mais les progrès viennent souvent plus vite qu'on ne le pense.</p>
     
-    <p>L'approche holistique combinant exercice adapté, stimulation mentale, relaxation et environnement structuré offre les meilleures chances de succès. Chaque chien étant unique, n'hésitez pas à adapter ces techniques aux spécificités de votre compagnon.</p>
+    <p>L'approche holistique combinant exercice adapté, stimulation mentale, relaxation et environnement structuré offre les meilleures chances de succès. Chaque chien étant unique, n'hésite pas à adapter ces techniques aux spécificités de ton compagnon.</p>
     
-    <p>L'hyperactivité n'est pas une fatalité : avec les bonnes méthodes, votre chien peut devenir un compagnon équilibré. La clé réside dans la régularité des actions entreprises et la bienveillance de votre accompagnement.</p>
+    <p>L'hyperactivité n'est pas une fatalité : avec les bonnes méthodes, ton chien peut devenir un compagnon équilibré. La clé réside dans la régularité des actions entreprises et la bienveillance de ton accompagnement.</p>
     
-    <p>Si malgré vos efforts les troubles persistent, n'hésitez pas à consulter un professionnel. L'important est d'offrir à votre animal la meilleure qualité de vie possible, dans le respect de ses besoins spécifiques et de votre bien-être familial.</p>
+    <p>Si malgré tes efforts les troubles persistent, n'hésite pas à consulter un professionnel. L'important est d'offrir à ton animal la meilleure qualité de vie possible, dans le respect de ses besoins spécifiques et de ton bien-être familial.</p>
   `
 };
 

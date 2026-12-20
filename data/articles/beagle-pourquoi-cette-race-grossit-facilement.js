@@ -6,13 +6,13 @@ seoTitle: "Beagle en surpoids : pourquoi il grossit et comment l'éviter",
 date: '19 avril 2026',
 updated: '2026-12-05',
 color: '#7a5c1e',
-excerpt: 'Pourquoi le Beagle prend-il si facilement du poids ? Causes génétiques et comportementales, et solutions pour garder votre chien à son poids idéal.',
+excerpt: 'Pourquoi le Beagle prend-il si facilement du poids ? Causes génétiques et comportementales, et solutions pour garder ton chien à son poids idéal.',
 contentHtml: `
 <p>Le <strong>surpoids chez le Beagle</strong> est un grand classique en consultation : la race figure régulièrement parmi celles que les études vétérinaires identifient comme prédisposées à l'obésité. Ce n'est pas une fatalité, mais le résultat d'un mélange de génétique, de comportement et de mode de vie.</p>
 
 <p>Le Beagle a été sélectionné pendant des siècles pour chasser en meute en suivant une piste au flair, avec une endurance et une motivation pour la nourriture hors normes. Placé dans un appartement avec deux sorties par jour, ce chien taillé pour courir des heures prend facilement du poids.</p>
 
-<p>Comprendre les mécanismes qui prédisposent votre Beagle à l'obésité est essentiel pour préserver sa santé et son espérance de vie. Chez le chien en général, le surpoids peut coûter jusqu'à 2 ans et demi d'espérance de vie (étude de l'Université de Liverpool, 2019), sans compter les problèmes articulaires et respiratoires qui altèrent sa qualité de vie.</p>
+<p>Comprendre les mécanismes qui prédisposent ton Beagle à l'obésité est essentiel pour préserver sa santé et son espérance de vie. Chez le chien en général, le surpoids peut coûter jusqu'à 2 ans et demi d'espérance de vie (étude de l'Université de Liverpool, 2019), sans compter les problèmes articulaires et respiratoires qui altèrent sa qualité de vie.</p>
 
 <h2>Les causes génétiques du surpoids chez le beagle</h2>
 
@@ -76,7 +76,7 @@ contentHtml: `
 
 <p>L'alimentation fractionnée constitue la mesure préventive la plus efficace. Diviser la ration quotidienne pesée en 2 ou 3 repas, voire en utiliser une partie pour l'éducation, satisfait son besoin de manger souvent sans augmenter les quantités.</p>
 
-<p>Les <a href="/blog/chien-qui-mange-trop-vite-dangers-et-solutions">gamelles anti-glouton</a> et les tapis de fouille ralentissent fortement la prise alimentaire : le repas dure plus longtemps et occupe votre chien.</p>
+<p>Les <a href="/blog/chien-qui-mange-trop-vite-dangers-et-solutions">gamelles anti-glouton</a> et les tapis de fouille ralentissent fortement la prise alimentaire : le repas dure plus longtemps et occupe ton chien.</p>
 
 <h3>Programme d'exercice adapté</h3>
 
@@ -101,7 +101,7 @@ contentHtml: `
 
 <h3>Choix des aliments thérapeutiques</h3>
 
-<p>Les aliments vétérinaires conçus pour la perte de poids sont moins caloriques par gramme qu'un aliment standard : votre chien garde une gamelle bien remplie tout en mangeant moins de calories.</p>
+<p>Les aliments vétérinaires conçus pour la perte de poids sont moins caloriques par gramme qu'un aliment standard : ton chien garde une gamelle bien remplie tout en mangeant moins de calories.</p>
 
 <p>Ils sont aussi enrichis en protéines et en fibres, et contiennent souvent de la L-carnitine. Ils s'utilisent sur prescription, avec un suivi régulier du poids.</p>
 
@@ -133,7 +133,7 @@ contentHtml: `
 
 <p>La prévention reste l'approche la plus efficace, nécessitant une vigilance constante dès le plus jeune âge. L'adaptation de l'environnement alimentaire, la mise en place d'un programme d'exercice structuré et le choix d'une alimentation appropriée constituent les piliers d'une gestion réussie du poids chez le Beagle.</p>
 
-<p>Si votre Beagle est déjà en surpoids, votre vétérinaire peut calculer avec vous une ration précise et un objectif de perte de poids réaliste.</p>
+<p>Si ton Beagle est déjà en surpoids, ton vétérinaire peut calculer avec toi une ration précise et un objectif de perte de poids réaliste.</p>
 `
 };
 

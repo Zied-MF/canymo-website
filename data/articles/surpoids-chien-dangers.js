@@ -6,7 +6,7 @@ const article = {
   updated: '2026-12-05',
   color: '#2D6444',
   excerpt:
-    "Votre chien est en surpoids ? Les dangers de l'obésité canine et les solutions concrètes (alimentation, exercice, suivi) pour retrouver son poids idéal.",
+    "Ton chien est en surpoids ? Les dangers de l'obésité canine et les solutions concrètes (alimentation, exercice, suivi) pour retrouver son poids idéal.",
   contentHtml: `
 <p>Un chien est considéré en surpoids lorsque son poids dépasse de 10 à 20 % son <a href="/blog/poids-ideal-chien-race-tableau-complet">poids idéal</a>. Au-delà de 20 %, on parle d'obésité canine. C'est devenu très fréquent : aux États-Unis, 59 % des chiens examinés par un vétérinaire en 2022 étaient en surpoids ou obèses (Association for Pet Obesity Prevention), et les estimations disponibles en France vont dans le même sens. Cette condition affecte directement la santé et l'espérance de vie de l'animal.</p>
 

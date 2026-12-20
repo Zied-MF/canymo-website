@@ -5,7 +5,7 @@ const article = {
   date: '25 avril 2026',
   updated: '2026-12-05',
   color: '#7a5c1e',
-  excerpt: 'Découvrez tout sur l\'alimentation BARF pour chien : bienfaits, risques, transition et recettes. Guide pratique complet pour débuter sereinement.',
+  excerpt: 'Découvre tout sur l\'alimentation BARF pour chien : bienfaits, risques, transition et recettes. Guide pratique complet pour débuter sereinement.',
   contentHtml: `
     <p>L'alimentation <strong>BARF pour chien</strong> (Biologically Appropriate Raw Food) gagne en popularité auprès des propriétaires soucieux de la santé de leur compagnon. Le principe : nourrir son chien avec des aliments crus, en s'inspirant de ce que mangent les canidés sauvages.</p>
 
@@ -37,7 +37,7 @@ const article = {
 
     <p>L'amélioration de la qualité du pelage représente l'un des changements les plus visibles. Les acides gras oméga-3 naturellement présents dans les poissons gras et certaines viandes contribuent à un poil plus brillant et une peau plus saine. Beaucoup de propriétaires rapportent aussi moins d'odeurs corporelles.</p>
 
-    <p>La mastication d'os charnus crus peut limiter la plaque dentaire. Elle comporte en revanche des risques (dents cassées, obstruction) : choisissez des os adaptés à la taille du chien et surveillez-le pendant qu'il mange.</p>
+    <p>La mastication d'os charnus crus peut limiter la plaque dentaire. Elle comporte en revanche des risques (dents cassées, obstruction) : choisis des os adaptés à la taille du chien et surveille-le pendant qu'il mange.</p>
 
     <h3>Amélioration de la digestion et du transit</h3>
 
@@ -54,9 +54,9 @@ const article = {
 
     <p>La <a href="/blog/nutrition-chien-mythes">transition</a> vers le BARF doit s'effectuer progressivement sur une période de 7 à 14 jours minimum. Une approche trop rapide peut provoquer des troubles digestifs temporaires, particulièrement chez les chiens habitués aux croquettes depuis longtemps.</p>
 
-    <p>Commencez par introduire une seule source de protéine, généralement le poulet, qui est bien toléré par la majorité des chiens. Mélangez initialement 25% de BARF avec 75% de l'ancienne alimentation, puis augmentez progressivement la proportion sur deux semaines.</p>
+    <p>Commence par introduire une seule source de protéine, généralement le poulet, qui est bien toléré par la majorité des chiens. Mélange initialement 25% de BARF avec 75% de l'ancienne alimentation, puis augmente progressivement la proportion sur deux semaines.</p>
 
-    <p>La consultation d'un vétérinaire nutritionniste avant le changement alimentaire est fortement recommandée. Ce professionnel évaluera l'état de santé de votre chien et pourra identifier d'éventuelles contre-indications spécifiques.</p>
+    <p>La consultation d'un vétérinaire nutritionniste avant le changement alimentaire est fortement recommandée. Ce professionnel évaluera l'état de santé de ton chien et pourra identifier d'éventuelles contre-indications spécifiques.</p>
 
     <h3>Étapes de transition recommandées</h3>
 
@@ -124,7 +124,7 @@ const article = {
 
     <p>L'adaptation réussie au BARF se manifeste par plusieurs signes positifs : amélioration de la vitalité, pelage plus brillant, haleine moins forte et selles moins volumineuses et moins odorantes. Des analyses sanguines de contrôle après 3-4 mois confirment l'équilibre nutritionnel. Tout symptôme persistant (diarrhées, vomissements, léthargie) nécessite une consultation vétérinaire immédiate.</p>
 
-    <h2>Conclusion : le BARF, un choix éclairé pour votre chien</h2>
+    <h2>Conclusion : le BARF, un choix éclairé pour ton chien</h2>
 
     <p>Le <strong>BARF pour chien</strong> peut être une option pour les propriétaires qui veulent une alimentation plus naturelle et sont prêts à s'y investir. Ses bénéfices sont surtout rapportés par les propriétaires ; les études scientifiques restent limitées.</p>
 

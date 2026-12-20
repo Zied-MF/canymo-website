@@ -6,7 +6,7 @@ const article = {
   updated: '2026-12-05',
   color: '#1C3D2A',
   excerpt:
-    "Croquettes, viande crue, restes de table : découvrez 5 idées reçues sur l'alimentation du chien et ce que dit vraiment la science vétérinaire.",
+    "Croquettes, viande crue, restes de table : découvre 5 idées reçues sur l'alimentation du chien et ce que dit vraiment la science vétérinaire.",
   contentHtml: `
 <p>La nutrition canine fait l'objet de nombreuses croyances transmises entre propriétaires de chiens. Certaines de ces idées reçues sont non seulement fausses mais peuvent nuire à la santé de l'animal.</p>
 

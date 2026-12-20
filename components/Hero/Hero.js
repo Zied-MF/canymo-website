@@ -116,17 +116,6 @@ export default function Hero() {
                 imgClassName={styles.photoImg}
               />
             </m.div>
-            <m.span
-              className={styles.floatBadge1}
-              initial={{ opacity: 0, scale: 0.8 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.8, ease: EASE, delay: 1.6 }}
-            >
-              <span className={styles.floatInner}>
-                <span className={styles.floatIconGold}><MedalIcon size={16} /></span>
-                Plan personnalisé
-              </span>
-            </m.span>
           </m.div>
 
           <m.div style={{ y: phoneY }} className={styles.phoneWrap}>
@@ -202,19 +191,20 @@ export default function Hero() {
                     <p>Promenade légère 30 min + séance sniffing en herbe</p>
                   </div>
                 </m.div>
+
+                {/* Atouts affichés dans l'écran de l'app (et non plus en dehors du téléphone) */}
+                <m.div className={styles.screenBadges} variants={screenItem}>
+                  <span className={styles.floatInner}>
+                    <span className={styles.floatIconGold}><MedalIcon size={16} /></span>
+                    Plan personnalisé
+                  </span>
+                  <span className={`${styles.floatInner} ${styles.floatInnerAlt}`}>
+                    <span className={styles.floatIconGreen}><PinIcon size={16} /></span>
+                    Météo intégrée
+                  </span>
+                </m.div>
               </m.div>
             </m.div>
-            <m.span
-              className={styles.floatBadge2}
-              initial={{ opacity: 0, scale: 0.8 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.8, ease: EASE, delay: 1.8 }}
-            >
-              <span className={styles.floatInner}>
-                <span className={styles.floatIconGreen}><PinIcon size={16} /></span>
-                Météo intégrée
-              </span>
-            </m.span>
           </m.div>
 
         </div>

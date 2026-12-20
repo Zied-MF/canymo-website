@@ -6,7 +6,7 @@ const article = {
   date: '23 avril 2026',
   updated: '2026-12-05',
   color: '#7a5c1e',
-  excerpt: 'Découvrez comment adapter l\'exercice de votre Berger Allemand pour préserver ses articulations. Conseils d\'experts et programmes d\'activités adaptés.',
+  excerpt: 'Découvre comment adapter l\'exercice de ton Berger Allemand pour préserver ses articulations. Conseils d\'experts et programmes d\'activités adaptés.',
   contentHtml: `
     <p>L'<strong>exercice du Berger Allemand</strong> demande une approche particulière, car la race est prédisposée aux problèmes articulaires. Ces chiens athlétiques ont besoin d'activité physique régulière pour maintenir leur bien-être, mais leurs articulations fragiles exigent des précautions spécifiques.</p>
 
@@ -14,7 +14,7 @@ const article = {
 
     <p>L'exercice approprié peut considérablement réduire les risques de complications articulaires tout en préservant la vitalité naturelle de ces chiens de travail. Un programme bien conçu permet de maintenir la masse musculaire qui soutient les articulations fragiles.</p>
 
-    <p>Voici comment doser l'activité de votre Berger Allemand à chaque âge, les exercices à privilégier et ceux à éviter.</p>
+    <p>Voici comment doser l'activité de ton Berger Allemand à chaque âge, les exercices à privilégier et ceux à éviter.</p>
 
     <h2>Les besoins d'exercice spécifiques du berger allemand</h2>
 
@@ -22,7 +22,7 @@ const article = {
 
     <p>Les besoins varient selon l'âge, le poids et l'état de santé général. Un chiot de 3 mois ne devrait pas dépasser 15 minutes d'exercice structuré par jour, tandis qu'un adulte en bonne santé peut supporter des séances plus intenses.</p>
 
-    <p>Privilégiez une majorité d'exercices à faible impact (marche, nage, pistage), complétés par des activités plus intenses si ses articulations le permettent.</p>
+    <p>Privilégie une majorité d'exercices à faible impact (marche, nage, pistage), complétés par des activités plus intenses si ses articulations le permettent.</p>
 
     <h3>Facteurs influençant les besoins d'activité</h3>
 
@@ -61,7 +61,7 @@ const article = {
 
     <p>On cite souvent la règle des 5 minutes par mois d'âge : un chiot de 4 mois peut faire environ 20 minutes de promenade structurée, une ou deux fois par jour. C'est un repère prudent plutôt qu'une règle scientifique, mais il évite de surmener des articulations en croissance.</p>
 
-    <p>Privilégiez les jeux libres dans un espace sécurisé plutôt que les exercices forcés. Le chiot régule naturellement son activité selon ses capacités physiques.</p>
+    <p>Privilégie les jeux libres dans un espace sécurisé plutôt que les exercices forcés. Le chiot régule naturellement son activité selon ses capacités physiques.</p>
 
     <ul>
       <li>Jeux de socialisation avec d'autres chiots</li>
@@ -80,19 +80,19 @@ const article = {
 
     <p>Le Berger Allemand adulte peut pratiquer l'ensemble des activités physiques, sous réserve d'un état articulaire satisfaisant. C'est la période idéale pour les sports canins et l'entraînement intensif.</p>
 
-    <p>Maintenez une routine d'exercices variée incluant cardio, renforcement musculaire et assouplissement. La régularité prime sur l'intensité ponctuelle.</p>
+    <p>Maintiens une routine d'exercices variée incluant cardio, renforcement musculaire et assouplissement. La régularité prime sur l'intensité ponctuelle.</p>
 
     <h3>Senior (7 ans et plus)</h3>
 
-    <p>Les besoins diminuent progressivement mais l'activité reste essentielle pour maintenir la mobilité articulaire. Adaptez l'intensité selon les capacités individuelles et les éventuelles pathologies.</p>
+    <p>Les besoins diminuent progressivement mais l'activité reste essentielle pour maintenir la mobilité articulaire. Adapte l'intensité selon les capacités individuelles et les éventuelles pathologies.</p>
 
-    <p>Privilégiez les exercices à faible impact et surveillez attentivement les signes de fatigue ou d'inconfort. Les séances courtes et fréquentes sont préférables aux longues sorties.</p>
+    <p>Privilégie les exercices à faible impact et surveille attentivement les signes de fatigue ou d'inconfort. Les séances courtes et fréquentes sont préférables aux longues sorties.</p>
 
     <h2>Exercices recommandés pour préserver les articulations</h2>
 
     <p>La natation est l'exercice idéal pour un Berger Allemand : un entraînement complet sans contrainte pour les articulations. L'eau supporte le poids du corps tout en permettant un travail musculaire efficace.</p>
 
-    <p>Les promenades sur terrain varié stimulent la proprioception et renforcent les muscles stabilisateurs. Évitez les surfaces trop dures comme le béton lors de sorties prolongées.</p>
+    <p>Les promenades sur terrain varié stimulent la proprioception et renforcent les muscles stabilisateurs. Évite les surfaces trop dures comme le béton lors de sorties prolongées.</p>
 
     <h3>Activités à faible impact</h3>
 
@@ -108,7 +108,7 @@ const article = {
 
     <p>Le travail proprioceptif sur plateformes instables développe l'équilibre et renforce les muscles profonds. Ces exercices préviennent efficacement les blessures articulaires.</p>
 
-    <p>Les montées et descentes contrôlées sollicitent les muscles des membres postérieurs sans impact excessif. Utilisez des plans inclinés naturels ou des rampes adaptées.</p>
+    <p>Les montées et descentes contrôlées sollicitent les muscles des membres postérieurs sans impact excessif. Utilise des plans inclinés naturels ou des rampes adaptées.</p>
 
     <ul>
       <li>Travail sur coussin d'équilibre (5-10 minutes)</li>
@@ -121,7 +121,7 @@ const article = {
 
     <p>Les sauts répétitifs et les atterrissages brutaux représentent les principales menaces pour les articulations du Berger Allemand. Ces mouvements concentrent des forces importantes sur des structures déjà fragiles.</p>
 
-    <p>La course intensive sur béton ou asphalte provoque des micro-traumatismes cumulatifs particulièrement néfastes. Privilégiez systématiquement les surfaces naturelles pour les exercices soutenus.</p>
+    <p>La course intensive sur béton ou asphalte provoque des micro-traumatismes cumulatifs particulièrement néfastes. Privilégie systématiquement les surfaces naturelles pour les exercices soutenus.</p>
 
     <h3>Activités déconseillées</h3>
 
@@ -135,7 +135,7 @@ const article = {
 
     <h3>Signaux d'arrêt immédiat</h3>
 
-    <p>Apprenez à reconnaître les signaux de détresse que votre chien peut manifester durant l'exercice. L'arrêt immédiat de l'activité peut prévenir des blessures graves.</p>
+    <p>Apprends à reconnaître les signaux de détresse que ton chien peut manifester durant l'exercice. L'arrêt immédiat de l'activité peut prévenir des blessures graves.</p>
 
     <ul>
       <li>Halètement excessif et incontrôlable</li>
@@ -149,7 +149,7 @@ const article = {
 
     <p>L'alimentation joue aussi un rôle. Les oméga-3 ont des effets anti-inflammatoires utiles en cas d'arthrose.</p>
 
-    <p>Mais la mesure la plus efficace reste de garder votre chien mince : chaque kilo en trop surcharge des hanches et des coudes déjà fragiles. Chez le chiot de grande race, une croissance trop rapide due à une alimentation trop riche aggrave aussi le risque de dysplasie.</p>
+    <p>Mais la mesure la plus efficace reste de garder ton chien mince : chaque kilo en trop surcharge des hanches et des coudes déjà fragiles. Chez le chiot de grande race, une croissance trop rapide due à une alimentation trop riche aggrave aussi le risque de dysplasie.</p>
 
     <h3>Suppléments bénéfiques</h3>
 
@@ -157,7 +157,7 @@ const article = {
       <li><strong>Oméga-3 (EPA/DHA)</strong> : les compléments les mieux étudiés pour les articulations</li>
       <li><strong>Glucosamine et chondroïtine</strong> : souvent proposées, avec des résultats plus variables</li>
       <li><strong>Collagène</strong> : soutien du cartilage</li>
-      <li>Demandez la dose adaptée à votre vétérinaire, en fonction du poids et du produit</li>
+      <li>Demande la dose adaptée à ton vétérinaire, en fonction du poids et du produit</li>
     </ul>
 
     <h2>Suivi vétérinaire et prévention</h2>
@@ -181,26 +181,26 @@ const article = {
     <p>Un Berger Allemand adulte en bonne santé a besoin d'au moins une heure et demie à deux heures d'activité par jour, réparties en plusieurs séances. Cette durée inclut les promenades, jeux et exercices structurés, en privilégiant les activités à faible impact pour préserver les articulations.</p>
 
     <h3>À partir de quel âge peut-on intensifier l'exercice chez le berger allemand ?</h3>
-    <p>L'exercice peut être progressivement intensifié après 18 mois, lorsque les plaques de croissance se ferment. Avant cet âge, respectez la règle de 5 minutes d'exercice structuré par mois d'âge pour protéger le développement articulaire.</p>
+    <p>L'exercice peut être progressivement intensifié après 18 mois, lorsque les plaques de croissance se ferment. Avant cet âge, respecte la règle de 5 minutes d'exercice structuré par mois d'âge pour protéger le développement articulaire.</p>
 
     <h3>Comment reconnaître les signes de problèmes articulaires ?</h3>
-    <p>Les signes d'alerte incluent la boiterie, la difficulté à se lever, la réticence aux escaliers, une démarche modifiée et une diminution de l'activité spontanée. Consultez un vétérinaire dès l'apparition de ces symptômes pour un diagnostic précoce.</p>
+    <p>Les signes d'alerte incluent la boiterie, la difficulté à se lever, la réticence aux escaliers, une démarche modifiée et une diminution de l'activité spontanée. Consulte un vétérinaire dès l'apparition de ces symptômes pour un diagnostic précoce.</p>
 
     <h3>La natation est-elle vraiment bénéfique pour les articulations ?</h3>
     <p>La natation représente l'exercice idéal pour les Bergers Allemands, offrant un entraînement cardiovasculaire complet sans contrainte articulaire. L'eau supporte le poids du corps tout en permettant un renforcement musculaire efficace, particulièrement bénéfique pour les chiens arthrosiques.</p>
 
     <h3>Faut-il éviter totalement l'agility avec un berger allemand ?</h3>
-    <p>L'agility n'est pas interdite mais doit être pratiquée avec précaution. Évitez avant 18 mois et chez les chiens présentant des problèmes articulaires. Privilégiez un entraînement progressif sur surfaces souples avec un instructeur expérimenté en anatomie canine.</p>
+    <p>L'agility n'est pas interdite mais doit être pratiquée avec précaution. Évite avant 18 mois et chez les chiens présentant des problèmes articulaires. Privilégie un entraînement progressif sur surfaces souples avec un instructeur expérimenté en anatomie canine.</p>
 
     <h2>Conclusion</h2>
 
-    <p>Adapter l'<strong>exercice de votre Berger Allemand</strong> est un investissement essentiel pour sa qualité de vie à long terme. Une approche préventive et réfléchie peut considérablement réduire les risques de complications articulaires.</p>
+    <p>Adapter l'<strong>exercice de ton Berger Allemand</strong> est un investissement essentiel pour sa qualité de vie à long terme. Une approche préventive et réfléchie peut considérablement réduire les risques de complications articulaires.</p>
 
     <p>La clé du succès réside dans l'équilibre entre activité suffisante et protection articulaire. Cette race athlétique mérite un programme d'exercices qui respecte ses besoins énergétiques tout en préservant sa santé orthopédique.</p>
 
-    <p>N'hésitez pas à consulter régulièrement votre vétérinaire pour adapter le programme selon l'évolution de votre chien. </p>
+    <p>N'hésite pas à consulter régulièrement ton vétérinaire pour adapter le programme selon l'évolution de ton chien. </p>
 
-    <p>Investir dans la santé articulaire de votre Berger Allemand aujourd'hui, c'est lui offrir des années d'activité épanouie et de complicité partagée demain.</p>
+    <p>Investir dans la santé articulaire de ton Berger Allemand aujourd'hui, c'est lui offrir des années d'activité épanouie et de complicité partagée demain.</p>
   `
 };
 

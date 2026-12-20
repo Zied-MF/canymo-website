@@ -6,15 +6,15 @@ const article = {
   date: '3 mai 2026',
   updated: '2026-12-05',
   color: '#7a5c1e',
-  excerpt: 'Découvrez la liste complète des aliments toxiques pour chien. Guide expert pour protéger votre compagnon des intoxications alimentaires dangereuses.',
+  excerpt: 'Découvre la liste complète des aliments toxiques pour chien. Guide expert pour protéger ton compagnon des intoxications alimentaires dangereuses.',
   contentHtml: `
     <p>Les <strong>aliments toxiques pour chien</strong> sont une cause fréquente d'urgences vétérinaires, le plus souvent par méconnaissance : un carré de chocolat donné par un enfant, une grappe de raisin restée sur la table, un chewing-gum tombé d'un sac.</p>
     
     <p>Certains aliments que nous consommons quotidiennement peuvent s'avérer mortels pour nos compagnons à quatre pattes. Le chocolat, les <a href="/blog/nutrition-chien-mythes">raisins</a>, l'oignon ou le xylitol contiennent des substances que l'organisme du chien élimine mal, ou auxquelles il est particulièrement sensible.</p>
     
-    <p>La prévention reste le meilleur remède contre ces accidents domestiques. Connaître précisément quels aliments éviter, comprendre les doses toxiques et identifier les premiers symptômes d'intoxication peut sauver la vie de votre chien.</p>
+    <p>La prévention reste le meilleur remède contre ces accidents domestiques. Connaître précisément quels aliments éviter, comprendre les doses toxiques et identifier les premiers symptômes d'intoxication peut sauver la vie de ton chien.</p>
     
-    <p>Voici les principaux aliments dangereux, leurs effets, les ordres de grandeur des doses à risque et les bons réflexes en cas d'ingestion. Les doses citées sont des repères : au moindre doute, appelez votre vétérinaire sans attendre.</p>
+    <p>Voici les principaux aliments dangereux, leurs effets, les ordres de grandeur des doses à risque et les bons réflexes en cas d'ingestion. Les doses citées sont des repères : au moindre doute, appelle ton vétérinaire sans attendre.</p>
 
     <h2>Les aliments toxiques pour chien les plus dangereux</h2>
     
@@ -54,7 +54,7 @@ const article = {
     
     <p>Le principal danger est le noyau : avalé, il peut bloquer l'œsophage ou l'intestin et nécessiter une chirurgie en urgence.</p>
     
-    <p>Surveillez vomissements, diarrhée, douleurs abdominales et perte d'appétit dans les heures et jours qui suivent.</p>
+    <p>Surveille vomissements, diarrhée, douleurs abdominales et perte d'appétit dans les heures et jours qui suivent.</p>
 
     <h3>Cerises</h3>
     
@@ -102,13 +102,13 @@ const article = {
 
     <h2>Symptômes d'intoxication et gestes d'urgence</h2>
     
-    <p>Reconnaître rapidement les signes d'intoxication alimentaire permet d'augmenter significativement les chances de survie de votre chien.</p>
+    <p>Reconnaître rapidement les signes d'intoxication alimentaire permet d'augmenter significativement les chances de survie de ton chien.</p>
 
     <h3>Symptômes généraux à surveiller</h3>
     
     <p>Les premiers signes d'intoxication apparaissent souvent dans les heures qui suivent l'ingestion. Certaines substances provoquent des symptômes immédiats, d'autres ont un effet retardé de 24 à 48 heures.</p>
     
-    <p>Surveillez ces symptômes d'alerte majeurs :</p>
+    <p>Surveille ces symptômes d'alerte majeurs :</p>
     <ul>
       <li>Vomissements répétés et diarrhée sanglante</li>
       <li>Léthargie extrême ou agitation anormale</li>
@@ -122,26 +122,26 @@ const article = {
 
     <h3>Premiers secours et conduite à tenir</h3>
     
-    <p>En cas d'ingestion d'un aliment toxique, appelez immédiatement votre vétérinaire ou, en dehors de ses horaires, les urgences vétérinaires les plus proches. Vous pouvez aussi joindre un centre antipoison vétérinaire : le CNITV de Lyon (04 78 87 10 40) ou le CAPAE-Ouest de Nantes (02 40 68 77 40). Enregistrez ces numéros dans votre téléphone dès maintenant.</p>
+    <p>En cas d'ingestion d'un aliment toxique, appelle immédiatement ton vétérinaire ou, en dehors de ses horaires, les urgences vétérinaires les plus proches. Tu peux aussi joindre un centre antipoison vétérinaire : le CNITV de Lyon (04 78 87 10 40) ou le CAPAE-Ouest de Nantes (02 40 68 77 40). Enregistre ces numéros dans ton téléphone dès maintenant.</p>
     
     <p>Actions à entreprendre immédiatement :</p>
     <ul>
-      <li>Notez l'heure d'ingestion et la quantité approximative</li>
-      <li>Conservez un échantillon de l'aliment ou l'emballage</li>
-      <li>Ne faites PAS vomir sans avis vétérinaire</li>
-      <li>Maintenez le chien au calme et surveillez ses constantes</li>
-      <li>Préparez le transport vers la clinique vétérinaire</li>
+      <li>Note l'heure d'ingestion et la quantité approximative</li>
+      <li>Conserve un échantillon de l'aliment ou l'emballage</li>
+      <li>Ne fais PAS vomir sans avis vétérinaire</li>
+      <li>Maintiens le chien au calme et surveille ses constantes</li>
+      <li>Prépare le transport vers la clinique vétérinaire</li>
     </ul>
     
     <p>Le vomissement provoqué peut aggraver l'état du chien en cas d'ingestion de substances caustiques ou si l'animal présente déjà des troubles de conscience.</p>
 
     <h2>Prévention et sécurisation du domicile</h2>
     
-    <p>La prévention reste la stratégie la plus efficace pour éviter les intoxications accidentelles de votre compagnon canin.</p>
+    <p>La prévention reste la stratégie la plus efficace pour éviter les intoxications accidentelles de ton compagnon canin.</p>
 
     <h3>Organisation de la cuisine et du garde-manger</h3>
     
-    <p>Rangez les aliments dangereux dans des placards fermés ou en hauteur. Les chiens développent des stratégies surprenantes pour accéder à la nourriture interdite.</p>
+    <p>Range les aliments dangereux dans des placards fermés ou en hauteur. Les chiens développent des stratégies surprenantes pour accéder à la nourriture interdite.</p>
     
     <p>Mesures de sécurisation indispensables :</p>
     <ul>
@@ -152,11 +152,11 @@ const article = {
       <li>Médicaments dans une armoire à pharmacie</li>
     </ul>
     
-    <p>Sensibilisez tous les membres de la famille, particulièrement les enfants, aux dangers que représentent certains aliments pour les chiens.</p>
+    <p>Sensibilise tous les membres de la famille, particulièrement les enfants, aux dangers que représentent certains aliments pour les chiens.</p>
 
     <h3>Éducation et dressage préventif</h3>
     
-    <p>L'apprentissage de l'ordre "laisse" ou "pas toucher" constitue une protection fondamentale lors des promenades et à domicile. Cette commande peut sauver la vie de votre chien face à un aliment dangereux.</p>
+    <p>L'apprentissage de l'ordre "laisse" ou "pas toucher" constitue une protection fondamentale lors des promenades et à domicile. Cette commande peut sauver la vie de ton chien face à un aliment dangereux.</p>
     
     <p>Techniques d'éducation efficaces :</p>
     <ul>
@@ -172,10 +172,10 @@ const article = {
     <h2>Questions fréquentes</h2>
 
     <h3>Que faire si mon chien a mangé du chocolat ?</h3>
-    <p>Contactez immédiatement votre vétérinaire même si votre chien semble normal. La théobromine s'accumule progressivement et les symptômes peuvent apparaître plusieurs heures après ingestion. Le pronostic dépend de la rapidité de prise en charge médicale. Notez le type de chocolat, la quantité et l'heure d'ingestion pour informer le vétérinaire.</p>
+    <p>Contacte immédiatement ton vétérinaire même si ton chien semble normal. La théobromine s'accumule progressivement et les symptômes peuvent apparaître plusieurs heures après ingestion. Le pronostic dépend de la rapidité de prise en charge médicale. Note le type de chocolat, la quantité et l'heure d'ingestion pour informer le vétérinaire.</p>
 
     <h3>Mon chien peut-il manger des fruits en petite quantité ?</h3>
-    <p>Certains fruits sont totalement interdits même en infime quantité comme les raisins. D'autres, comme les pommes, sont autorisés sans les pépins ni le trognon. Les fruits sûrs incluent la pastèque, la banane et les myrtilles. Vérifiez toujours qu'un aliment est sans danger avant de le donner.</p>
+    <p>Certains fruits sont totalement interdits même en infime quantité comme les raisins. D'autres, comme les pommes, sont autorisés sans les pépins ni le trognon. Les fruits sûrs incluent la pastèque, la banane et les myrtilles. Vérifie toujours qu'un aliment est sans danger avant de le donner.</p>
 
     <h3>Combien de temps après ingestion les symptômes apparaissent-ils ?</h3>
     <p>Les délais varient selon l'aliment toxique : de 10 à 60 minutes pour le xylitol, 2 à 12 heures pour le chocolat, de 1 à plusieurs jours pour l'anémie due à l'ail et à l'oignon, et 24 à 72 heures pour l'atteinte rénale due aux raisins. Certaines substances comme les champignons vénéneux peuvent provoquer une rémission trompeuse avant une dégradation fatale. Ne jamais attendre l'apparition des symptômes pour consulter.</p>
@@ -190,9 +190,9 @@ const article = {
     
     <p>Connaître les <strong>aliments toxiques pour chien</strong> fait partie des bases pour tout propriétaire : chocolat, raisins, oignon et ail, xylitol, alcool et caféine sont les plus courants dans nos cuisines.</p>
     
-    <p>La prévention par la sécurisation du domicile et l'éducation canine reste votre meilleure protection. En cas d'ingestion accidentelle, la rapidité d'intervention détermine le pronostic vital de votre compagnon.</p>
-    
-    <p>Gardez toujours à portée de main les coordonnées de votre vétérinaire, des urgences vétérinaires et d'un centre antipoison. Face à une ingestion suspecte, mieux vaut un appel pour rien qu'une prise en charge trop tardive.</p>
+    <p>La prévention par la sécurisation du domicile et l'éducation canine reste ta meilleure protection. En cas d'ingestion accidentelle, la rapidité d'intervention détermine le pronostic vital de ton compagnon.</p>
+
+    <p>Garde toujours à portée de main les coordonnées de ton vétérinaire, des urgences vétérinaires et d'un centre antipoison. Face à une ingestion suspecte, mieux vaut un appel pour rien qu'une prise en charge trop tardive.</p>
     
     
   `

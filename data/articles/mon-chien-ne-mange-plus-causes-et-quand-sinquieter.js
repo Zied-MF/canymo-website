@@ -5,13 +5,13 @@ const article = {
   date: '12 avril 2026',
   updated: '2026-12-05',
   color: '#7a5c1e',
-  excerpt: 'Découvrez pourquoi votre chien ne mange plus, les causes possibles et les signaux d\'alarme qui nécessitent une consultation vétérinaire urgente.',
+  excerpt: 'Découvre pourquoi ton chien ne mange plus, les causes possibles et les signaux d\'alarme qui nécessitent une consultation vétérinaire urgente.',
   contentHtml: `
     <p>Voir son chien refuser sa gamelle est toujours inquiétant. La perte d'appétit (ou <strong>anorexie</strong>, en langage vétérinaire) est pourtant un motif de consultation fréquent, aux causes très variées : simple stress, douleur dentaire, trouble digestif ou maladie plus sérieuse.</p>
 
-    <p>Quand votre <strong>chien ne mange plus</strong> depuis 48 heures, il faut s'en occuper sérieusement. Les chiots, chiens âgés et animaux de petite taille sont encore plus vulnérables face à cette situation. Comprendre les causes possibles et savoir identifier les signaux d'alarme vous permettra de réagir rapidement et efficacement.</p>
+    <p>Quand ton <strong>chien ne mange plus</strong> depuis 48 heures, il faut s'en occuper sérieusement. Les chiots, chiens âgés et animaux de petite taille sont encore plus vulnérables face à cette situation. Comprendre les causes possibles et savoir identifier les signaux d'alarme te permettra de réagir rapidement et efficacement.</p>
 
-    <p>Voici les causes possibles, les symptômes qui doivent vous alerter et les délais au-delà desquels il faut consulter.</p>
+    <p>Voici les causes possibles, les symptômes qui doivent t'alerter et les délais au-delà desquels il faut consulter.</p>
 
     <h2>Pourquoi un chien ne mange plus : les principales causes</h2>
 
@@ -41,13 +41,13 @@ const article = {
 
     <h2>Comment identifier les signaux d'alarme</h2>
 
-    <p><strong>Un chien en bonne santé peut jeûner 24 à 48 heures sans danger</strong>, mais certains signaux doivent vous alerter immédiatement. La combinaison de plusieurs symptômes indique généralement un problème sérieux nécessitant une intervention rapide.</p>
+    <p><strong>Un chien en bonne santé peut jeûner 24 à 48 heures sans danger</strong>, mais certains signaux doivent t'alerter immédiatement. La combinaison de plusieurs symptômes indique généralement un problème sérieux nécessitant une intervention rapide.</p>
 
     <h3>Symptômes nécessitant une consultation immédiate</h3>
 
     <p>Certains signes accompagnant le refus de manger constituent des urgences vétérinaires. Les vomissements répétés, la diarrhée sanglante ou la léthargie extrême ne doivent jamais être pris à la légère.</p>
 
-    <p>La déshydratation progresse rapidement chez un chien qui ne mange plus. Pour la tester, pincez délicatement la peau du cou : si elle met plus de 2 secondes à reprendre sa place, consultez immédiatement.</p>
+    <p>La déshydratation progresse rapidement chez un chien qui ne mange plus. Pour la tester, pince délicatement la peau du cou : si elle met plus de 2 secondes à reprendre sa place, consulte immédiatement.</p>
 
     <p>Voici les signaux d'alarme à surveiller :</p>
 
@@ -62,9 +62,9 @@ const article = {
 
     <h3>Surveillance de l'évolution</h3>
 
-    <p>Tenez un carnet de bord précis indiquant les heures de refus, les quantités proposées et l'état général. Cette information s'avère précieuse pour le vétérinaire. Notez également les selles, l'activité et le comportement social.</p>
+    <p>Tiens un carnet de bord précis indiquant les heures de refus, les quantités proposées et l'état général. Cette information s'avère précieuse pour le vétérinaire. Note également les selles, l'activité et le comportement social.</p>
 
-    <p>Pesez votre chien quotidiennement si possible. Une perte de poids supérieure à 10% du poids initial en quelques jours constitue un signal d'alarme majeur nécessitant une consultation urgente.</p>
+    <p>Pèse ton chien quotidiennement si possible. Une perte de poids supérieure à 10% du poids initial en quelques jours constitue un signal d'alarme majeur nécessitant une consultation urgente.</p>
 
     <h2>Quand consulter un vétérinaire en urgence</h2>
 
@@ -94,13 +94,13 @@ const article = {
 
     <h2>Solutions pratiques pour stimuler l'appétit</h2>
 
-    <p><strong>Après avoir écarté toute cause médicale, plusieurs techniques peuvent relancer l'appétit de votre chien</strong>. Ces méthodes douces respectent son rythme tout en l'encourageant à reprendre une alimentation normale.</p>
+    <p><strong>Après avoir écarté toute cause médicale, plusieurs techniques peuvent relancer l'appétit de ton chien</strong>. Ces méthodes douces respectent son rythme tout en l'encourageant à reprendre une alimentation normale.</p>
 
     <h3>Modifications alimentaires efficaces</h3>
 
-    <p>Réchauffez légèrement la pâtée, autour de la température corporelle : les arômes se libèrent et l'odeur devient plus attirante pour un chien qui a peu d'appétit. Vérifiez qu'elle n'est pas brûlante.</p>
+    <p>Réchauffe légèrement la pâtée, autour de la température corporelle : les arômes se libèrent et l'odeur devient plus attirante pour un chien qui a peu d'appétit. Vérifie qu'elle n'est pas brûlante.</p>
 
-    <p>Variez les textures en proposant de la nourriture humide si votre chien mange habituellement des croquettes. L'ajout d'un peu de bouillon de poulet sans sel peut également stimuler l'intérêt pour la gamelle.</p>
+    <p>Varie les textures en proposant de la nourriture humide si ton chien mange habituellement des croquettes. L'ajout d'un peu de bouillon de poulet sans sel peut également stimuler l'intérêt pour la gamelle.</p>
 
     <p>Stratégies nutritionnelles à tester :</p>
 
@@ -113,25 +113,25 @@ const article = {
 
     <h3>Approches comportementales</h3>
 
-    <p>Créez un environnement calme au moment des repas. Éloignez les autres animaux et réduisez les sources de stress. Certains chiens préfèrent manger seuls, sans regard insistant ou encouragements vocaux.</p>
+    <p>Crée un environnement calme au moment des repas. Éloigne les autres animaux et réduis les sources de stress. Certains chiens préfèrent manger seuls, sans regard insistant ou encouragements vocaux.</p>
 
-    <p>Établissez une routine alimentaire stricte avec des horaires fixes. Le chien retrouve ses repères et anticipe positivement le moment du repas. La régularité rassure et stimule l'appétit naturellement.</p>
+    <p>Établis une routine alimentaire stricte avec des horaires fixes. Le chien retrouve ses repères et anticipe positivement le moment du repas. La régularité rassure et stimule l'appétit naturellement.</p>
 
     <h2>Prévention des troubles alimentaires</h2>
 
-    <p><strong>La prévention reste la meilleure approche pour éviter que votre chien ne mange plus</strong>. Une alimentation équilibrée, des examens vétérinaires réguliers et une attention aux changements comportementaux constituent les piliers d'une bonne santé alimentaire.</p>
+    <p><strong>La prévention reste la meilleure approche pour éviter que ton chien ne mange plus</strong>. Une alimentation équilibrée, des examens vétérinaires réguliers et une attention aux changements comportementaux constituent les piliers d'une bonne santé alimentaire.</p>
 
     <h3>Surveillance quotidienne</h3>
 
-    <p>Observez les habitudes alimentaires de votre chien pour détecter rapidement tout changement. Un chien qui mange normalement puis refuse soudainement sa nourriture envoie un signal important. Cette vigilance permet une intervention précoce.</p>
+    <p>Observe les habitudes alimentaires de ton chien pour détecter rapidement tout changement. Un chien qui mange normalement puis refuse soudainement sa nourriture envoie un signal important. Cette vigilance permet une intervention précoce.</p>
 
-    <p>Maintenez une gamelle toujours propre et renouvelez l'eau quotidiennement. Les bactéries qui se développent dans une gamelle sale peuvent dégoûter votre compagnon et provoquer des troubles digestifs légers.</p>
+    <p>Maintiens une gamelle toujours propre et renouvelle l'eau quotidiennement. Les bactéries qui se développent dans une gamelle sale peuvent dégoûter ton compagnon et provoquer des troubles digestifs légers.</p>
 
     <h3>Suivi vétérinaire préventif</h3>
 
-    <p>Programmez des bilans de santé annuels, semestriels après 7 ans. Ces consultations permettent de dépister précocement les pathologies susceptibles d'affecter l'appétit. Un détartrage régulier prévient les problèmes dentaires douloureux.</p>
+    <p>Programme des bilans de santé annuels, semestriels après 7 ans. Ces consultations permettent de dépister précocement les pathologies susceptibles d'affecter l'appétit. Un détartrage régulier prévient les problèmes dentaires douloureux.</p>
 
-    <p>Tenez à jour le carnet de vaccination et les traitements antiparasitaires. Ces mesures préventives réduisent significativement les risques d'infections pouvant provoquer une perte d'appétit.</p>
+    <p>Tiens à jour le carnet de vaccination et les traitements antiparasitaires. Ces mesures préventives réduisent significativement les risques d'infections pouvant provoquer une perte d'appétit.</p>
 
     <h2>Questions fréquentes</h2>
 
@@ -141,19 +141,19 @@ const article = {
 
     <h3>Mon chien boit mais ne mange plus, est-ce grave ?</h3>
 
-    <p>Le fait que votre chien continue à boire est plutôt rassurant car cela évite la déshydratation. Cependant, cette situation nécessite tout de même une attention particulière. Si l'anorexie persiste plus de 24-48 heures malgré une hydratation normale, consultez un vétérinaire. Cette combinaison peut indiquer des troubles digestifs, du stress ou des douleurs qui n'affectent pas encore l'instinct de boire.</p>
+    <p>Le fait que ton chien continue à boire est plutôt rassurant car cela évite la déshydratation. Cependant, cette situation nécessite tout de même une attention particulière. Si l'anorexie persiste plus de 24-48 heures malgré une hydratation normale, consulte un vétérinaire. Cette combinaison peut indiquer des troubles digestifs, du stress ou des douleurs qui n'affectent pas encore l'instinct de boire.</p>
 
     <h3>Peut-on forcer un chien à manger ?</h3>
 
-    <p>Il ne faut jamais forcer physiquement un chien à manger car cela peut créer une aversion alimentaire durable et augmenter son stress. Privilégiez plutôt des techniques douces : réchauffer la nourriture, proposer des aliments appétants, créer un environnement calme ou donner de petites quantités à la main. Si ces méthodes échouent après 48 heures, la consultation vétérinaire devient indispensable pour identifier et traiter la cause sous-jacente.</p>
+    <p>Il ne faut jamais forcer physiquement un chien à manger car cela peut créer une aversion alimentaire durable et augmenter son stress. Privilégie plutôt des techniques douces : réchauffer la nourriture, proposer des aliments appétants, créer un environnement calme ou donner de petites quantités à la main. Si ces méthodes échouent après 48 heures, la consultation vétérinaire devient indispensable pour identifier et traiter la cause sous-jacente.</p>
 
     <h3>Les changements de saison affectent-ils l'appétit du chien ?</h3>
 
-    <p>Oui, les variations saisonnières peuvent influencer l'appétit canin. En été, la chaleur peut diminuer naturellement la faim, tandis qu'en hiver, les besoins énergétiques augmentent généralement. Cependant, ces changements restent modérés et progressifs. Une perte d'appétit brutale ne doit pas être attribuée uniquement aux saisons. Si votre chien refuse complètement de manger pendant plus de 24 heures, même pendant les périodes chaudes, une évaluation vétérinaire reste nécessaire.</p>
+    <p>Oui, les variations saisonnières peuvent influencer l'appétit canin. En été, la chaleur peut diminuer naturellement la faim, tandis qu'en hiver, les besoins énergétiques augmentent généralement. Cependant, ces changements restent modérés et progressifs. Une perte d'appétit brutale ne doit pas être attribuée uniquement aux saisons. Si ton chien refuse complètement de manger pendant plus de 24 heures, même pendant les périodes chaudes, une évaluation vétérinaire reste nécessaire.</p>
 
     <h3>Quels aliments puis-je donner à un chien qui refuse ses croquettes ?</h3>
 
-    <p>Pour stimuler l'appétit, vous pouvez proposer temporairement du riz blanc cuit, du poulet bouilli sans peau ni os, ou de la nourriture humide de qualité vétérinaire. Évitez les aliments toxiques comme le chocolat, les oignons, l'ail ou les raisins. L'ajout d'un peu de bouillon de poule sans sel peut rendre les croquettes plus attractives. Ces solutions restent temporaires : si l'amélioration ne survient pas dans les 48 heures, consultez un vétérinaire pour identifier la cause du refus alimentaire.</p>
+    <p>Pour stimuler l'appétit, tu peux proposer temporairement du riz blanc cuit, du poulet bouilli sans peau ni os, ou de la nourriture humide de qualité vétérinaire. Évite les aliments toxiques comme le chocolat, les oignons, l'ail ou les raisins. L'ajout d'un peu de bouillon de poule sans sel peut rendre les croquettes plus attractives. Ces solutions restent temporaires : si l'amélioration ne survient pas dans les 48 heures, consulte un vétérinaire pour identifier la cause du refus alimentaire.</p>
 
     <h2>Conclusion</h2>
 
@@ -161,7 +161,7 @@ const article = {
 
     <p>La règle des 48 heures constitue un repère fiable pour la plupart des chiens adultes, mais les chiots, seniors et petits chiens requièrent une surveillance plus rapprochée. L'observation attentive des signes accompagnateurs permet de distinguer une situation bénigne d'une urgence vétérinaire.</p>
 
-    <p>N'hésitez jamais à contacter votre vétérinaire en cas de doute. Une consultation précoce permet souvent d'éviter les complications et de rassurer rapidement sur l'état de santé de votre compagnon. </p>
+    <p>N'hésite jamais à contacter ton vétérinaire en cas de doute. Une consultation précoce permet souvent d'éviter les complications et de rassurer rapidement sur l'état de santé de ton compagnon. </p>
   `
 };
 

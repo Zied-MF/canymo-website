@@ -6,11 +6,11 @@ const article = {
   date: '21 avril 2026',
   updated: '2026-12-05',
   color: '#7a5c1e',
-  excerpt: 'Débuter le canicross avec votre chien : équipement, commandes de base, préparation progressive et conseils pour une pratique en toute sécurité.',
+  excerpt: 'Débuter le canicross avec ton chien : équipement, commandes de base, préparation progressive et conseils pour une pratique en toute sécurité.',
   contentHtml: `
-    <p>Vous aimez courir et votre chien déborde d'énergie ? Le canicross, qui consiste à courir relié à son chien par un harnais et une ligne de trait, attire de plus en plus de coureurs. Ce guide du <strong>canicross pour débutant</strong> vous explique comment vous lancer en toute sécurité.</p>
+    <p>Tu aimes courir et ton chien déborde d'énergie ? Le canicross, qui consiste à courir relié à son chien par un harnais et une ligne de trait, attire de plus en plus de coureurs. Ce guide du <strong>canicross pour débutant</strong> t'explique comment te lancer en toute sécurité.</p>
 
-    <p>Cette activité renforce le lien avec votre chien, améliore votre condition physique à tous les deux et permet de découvrir de nouveaux terrains de course. C'est aussi un excellent moyen de dépenser un chien très énergique.</p>
+    <p>Cette activité renforce le lien avec ton chien, améliore votre condition physique à tous les deux et permet de découvrir de nouveaux terrains de course. C'est aussi un excellent moyen de dépenser un chien très énergique.</p>
 
     <p>Débuter le canicross nécessite une préparation méthodique et des connaissances spécifiques pour garantir la sécurité et le plaisir de tous. De l'équipement adapté aux techniques de course, en passant par la préparation progressive, chaque étape compte pour une pratique réussie.</p>
 
@@ -20,7 +20,7 @@ const article = {
 
     <p>Première règle : le chien doit avoir terminé sa croissance, soit au moins 12 mois (davantage pour les grandes races), pour ne pas abîmer des articulations encore en formation. Les compétitions officielles imposent d'ailleurs un âge minimum.</p>
 
-    <p>En compétition, les binômes confirmés courent souvent entre 12 et 18 km/h. Pour débuter, oubliez la vitesse : quelques séances courtes à allure modérée suffisent.</p>
+    <p>En compétition, les binômes confirmés courent souvent entre 12 et 18 km/h. Pour débuter, oublie la vitesse : quelques séances courtes à allure modérée suffisent.</p>
 
     <h3>Races de chiens adaptées au canicross</h3>
 
@@ -60,9 +60,9 @@ const article = {
 
     <h2>Préparation physique progressive</h2>
 
-    <p>Comptez au moins 6 à 8 semaines de progression avant de courir régulièrement plus de 30 minutes. Cette montée en charge prévient les blessures, chez vous comme chez votre chien.</p>
+    <p>Compte au moins 6 à 8 semaines de progression avant de courir régulièrement plus de 30 minutes. Cette montée en charge prévient les blessures, chez toi comme chez ton chien.</p>
 
-    <p>Durant les premières séances, limitez la durée à 15-20 minutes avec des phases de marche rapide alternées avec de courtes courses. L'objectif initial est l'adaptation à l'équipement et la synchronisation des mouvements.</p>
+    <p>Durant les premières séances, limite la durée à 15-20 minutes avec des phases de marche rapide alternées avec de courtes courses. L'objectif initial est l'adaptation à l'équipement et la synchronisation des mouvements.</p>
 
     <h3>Programme d'entraînement pour débutant</h3>
 
@@ -95,9 +95,9 @@ const article = {
 
     <h2>Techniques de base et commandes vocales</h2>
 
-    <p>Le canicross repose sur une bonne communication : votre chien court devant vous et doit comprendre vos indications à la voix.</p>
+    <p>Le canicross repose sur une bonne communication : ton chien court devant toi et doit comprendre tes indications à la voix.</p>
 
-    <p>Leur apprentissage demande de la patience et de la répétition : commencez en promenade, au pas, avant de les utiliser en courant.</p>
+    <p>Leur apprentissage demande de la patience et de la répétition : commence en promenade, au pas, avant de les utiliser en courant.</p>
 
     <h3>Commandes vocales essentielles</h3>
 
@@ -120,13 +120,13 @@ const article = {
 
     <h2>Sécurité et précautions importantes</h2>
 
-    <p>Votre chien ne vous dira pas qu'il est en difficulté avant qu'il soit trop tard : c'est à vous de surveiller son état et la météo. Au-delà de 18-20 °C, le risque de coup de chaleur devient réel, surtout s'il fait humide.</p>
+    <p>Ton chien ne te dira pas qu'il est en difficulté avant qu'il soit trop tard : c'est à toi de surveiller son état et la météo. Au-delà de 18-20 °C, le risque de coup de chaleur devient réel, surtout s'il fait humide.</p>
 
     <p>La plupart des blessures viennent d'une progression trop rapide ou de signaux de fatigue ignorés.</p>
 
     <h3>Signaux d'alerte à surveiller</h3>
 
-    <p>Arrêtez immédiatement l'activité si votre chien présente :</p>
+    <p>Arrête immédiatement l'activité si ton chien présente :</p>
 
     <ul>
       <li>Halètement excessif ou difficulté respiratoire</li>
@@ -137,9 +137,9 @@ const article = {
 
     <h3>Conditions météorologiques favorables</h3>
 
-    <p>Les conditions idéales pour débuter sont des températures entre 5 et 15°C avec un taux d'humidité modéré. Évitez absolument la pratique par forte chaleur ou sur sol gelé.</p>
+    <p>Les conditions idéales pour débuter sont des températures entre 5 et 15°C avec un taux d'humidité modéré. Évite absolument la pratique par forte chaleur ou sur sol gelé.</p>
 
-    <p>En cas de pluie légère, adaptez le parcours en évitant les zones boueuses qui augmentent le risque de glissade. Les terrains forestiers offrent généralement les meilleures conditions de sécurité.</p>
+    <p>En cas de pluie légère, adapte le parcours en évitant les zones boueuses qui augmentent le risque de glissade. Les terrains forestiers offrent généralement les meilleures conditions de sécurité.</p>
 
     <h2>Choisir ses premiers parcours</h2>
 
@@ -149,7 +149,7 @@ const article = {
 
     <h3>Types de terrains recommandés</h3>
 
-    <p>Pour débuter, privilégiez ces types de surfaces :</p>
+    <p>Pour débuter, privilégie ces types de surfaces :</p>
 
     <ul>
       <li><strong>Chemins forestiers :</strong> surface souple et ombragée</li>
@@ -162,7 +162,7 @@ const article = {
 
     <p>Certains éléments représentent des dangers pour les binômes débutants et doivent être évités lors des premières sorties. Les zones de circulation dense nécessitent une maîtrise parfaite des commandes.</p>
 
-    <p>Évitez systématiquement :</p>
+    <p>Évite systématiquement :</p>
 
     <ul>
       <li>Les terrains rocheux ou très accidentés</li>
@@ -183,23 +183,23 @@ const article = {
 
     <h3>Mon chien refuse de tirer, que faire ?</h3>
 
-    <p>Il est normal qu'un chien hésite à tirer au début, ce comportement allant à l'encontre de son éducation habituelle. Commencez par des exercices de motivation avec des friandises, utilisez un chien expérimenté comme modèle, et récompensez chaque tentative de traction. La patience reste la clé du succès.</p>
+    <p>Il est normal qu'un chien hésite à tirer au début, ce comportement allant à l'encontre de son éducation habituelle. Commence par des exercices de motivation avec des friandises, utilise un chien expérimenté comme modèle, et récompense chaque tentative de traction. La patience reste la clé du succès.</p>
 
     <h3>Peut-on pratiquer le canicross avec un petit chien ?</h3>
 
-    <p>Les chiens de moins de 15 kg peuvent pratiquer le canicross mais avec des adaptations. Réduisez les distances, évitez la traction forcée et privilégiez l'accompagnement plutôt que la traction pure. Des harnais spécifiques existent pour les petites races.</p>
+    <p>Les chiens de moins de 15 kg peuvent pratiquer le canicross mais avec des adaptations. Réduis les distances, évite la traction forcée et privilégie l'accompagnement plutôt que la traction pure. Des harnais spécifiques existent pour les petites races.</p>
 
     <h3>Comment savoir si mon chien est fatigué pendant l'effort ?</h3>
 
-    <p>Les signes de fatigue incluent une diminution notable de l'allure, un halètement excessif, une langue très pendante et une réticence à continuer. Un chien qui se couche, cherche l'ombre ou ne reprend pas son souffle après quelques minutes d'arrêt doit stopper la séance. En cas de doute, arrêtez, mouillez-le et laissez-le récupérer à l'ombre.</p>
+    <p>Les signes de fatigue incluent une diminution notable de l'allure, un halètement excessif, une langue très pendante et une réticence à continuer. Un chien qui se couche, cherche l'ombre ou ne reprend pas son souffle après quelques minutes d'arrêt doit stopper la séance. En cas de doute, arrête, mouille-le et laisse-le récupérer à l'ombre.</p>
 
     <h2>Conclusion</h2>
 
-    <p>Le canicross est une excellente façon de renforcer la complicité avec votre chien tout en faisant du sport ensemble. Cette discipline accessible nécessite néanmoins une approche méthodique et respectueuse du bien-être animal.</p>
+    <p>Le canicross est une excellente façon de renforcer la complicité avec ton chien tout en faisant du sport ensemble. Cette discipline accessible nécessite néanmoins une approche méthodique et respectueuse du bien-être animal.</p>
 
-    <p>La réussite de vos débuts en canicross repose sur trois piliers fondamentaux : un équipement adapté, une préparation progressive et une communication claire avec votre partenaire canin. N'hésitez pas à vous rapprocher des clubs locaux pour bénéficier des conseils d'experts et partager cette passion naissante.</p>
+    <p>La réussite de tes débuts en canicross repose sur trois piliers fondamentaux : un équipement adapté, une préparation progressive et une communication claire avec ton partenaire canin. N'hésite pas à te rapprocher des clubs locaux pour bénéficier des conseils d'experts et partager cette passion naissante.</p>
 
-    <p>Avec de la patience et de la régularité, vos premières sorties de <strong>canicross débutant</strong> se transformeront peu à peu en une vraie pratique sportive, et peut-être en vos premières courses ensemble.</p>
+    <p>Avec de la patience et de la régularité, tes premières sorties de <strong>canicross débutant</strong> se transformeront peu à peu en une vraie pratique sportive, et peut-être en tes premières courses ensemble.</p>
   `
 };
 

@@ -28,7 +28,7 @@ const article = {
 <p>Ces durées sont des moyennes indicatives. Certains chiens s'adaptent plus rapidement, d'autres nécessitent davantage de temps, notamment les chiens ayant vécu des traumatismes ou ayant passé de longues périodes en refuge.</p>
 
 <blockquote>
-  <p><strong>À retenir</strong> : Le chien que vous rencontrez au refuge ou pendant les premiers jours n'est pas le "vrai" chien. Sa personnalité réelle n'émerge qu'après plusieurs semaines, voire plusieurs mois.</p>
+  <p><strong>À retenir</strong> : Le chien que tu rencontres au refuge ou pendant les premiers jours n'est pas le "vrai" chien. Sa personnalité réelle n'émerge qu'après plusieurs semaines, voire plusieurs mois.</p>
 </blockquote>
 
 <h2>Les 3 premiers jours : la phase de décompression</h2>
@@ -72,9 +72,9 @@ const article = {
 
 <ul>
   <li><strong>Limiter les stimulations</strong> : pas de visiteurs, pas de sorties dans des lieux fréquentés</li>
-  <li><strong>Créer un espace refuge</strong> : un coin calme avec un couchage, de l'eau et un vêtement portant votre odeur</li>
+  <li><strong>Créer un espace refuge</strong> : un coin calme avec un couchage, de l'eau et un vêtement portant ton odeur</li>
   <li><strong>Établir une <a href="/blog/routine-quotidienne-chien-importance-horaires">routine</a> simple</strong> : heures de repas et de sorties fixes</li>
-  <li><strong>Respecter son rythme</strong> : le laisser venir vers vous plutôt que de le solliciter</li>
+  <li><strong>Respecter son rythme</strong> : le laisser venir vers toi plutôt que de le solliciter</li>
   <li><strong>Parler doucement</strong> : éviter les bruits forts, les gestes brusques</li>
   <li><strong>Sorties courtes et calmes</strong> : uniquement pour les besoins, en laisse, dans un environnement peu stimulant</li>
 </ul>

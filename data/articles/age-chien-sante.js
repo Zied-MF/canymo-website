@@ -6,7 +6,7 @@ const article = {
   updated: '2026-12-05',
   color: '#7a5c1e',
   excerpt:
-    "Chiot, adulte ou senior : découvrez les besoins de santé spécifiques à chaque âge du chien, les examens recommandés et les signes à surveiller.",
+    "Chiot, adulte ou senior : découvre les besoins de santé spécifiques à chaque âge du chien, les examens recommandés et les signes à surveiller.",
   contentHtml: `
 <p>Les besoins de santé d'un chien évoluent considérablement au cours de sa vie. Un chiot de 3 mois nécessite des vaccinations et un suivi de croissance, tandis qu'un chien de 10 ans requiert des bilans sanguins et une surveillance articulaire. Adapter les soins à chaque étape de vie permet de prévenir les maladies et d'optimiser l'espérance de vie de l'animal.</p>
 

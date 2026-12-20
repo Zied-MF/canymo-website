@@ -10,7 +10,7 @@ const article = {
   contentHtml: `
     <p>La <strong>santé du bouledogue français</strong> demande une attention particulière à cause de sa morphologie. Comme toutes les races brachycéphales (à face écrasée), il est très exposé aux problèmes respiratoires : une grande partie des bouledogues présentent des signes du syndrome brachycéphale, plus ou moins marqués.</p>
     
-    <p>Les propriétaires de ces adorables compagnons doivent être informés des précautions essentielles pour garantir leur bien-être. Des problèmes de thermorégulation aux difficultés respiratoires, en passant par les sensibilités digestives, chaque aspect de leur santé mérite une attention méticuleuse. La prévention reste la clé d'une vie longue et épanouie pour votre bouledogue français.</p>
+    <p>Les propriétaires de ces adorables compagnons doivent être informés des précautions essentielles pour garantir leur bien-être. Des problèmes de thermorégulation aux difficultés respiratoires, en passant par les sensibilités digestives, chaque aspect de leur santé mérite une attention méticuleuse. La prévention reste la clé d'une vie longue et épanouie pour ton bouledogue français.</p>
     
     <p>Voici les points de vigilance de la race et les précautions à prendre au quotidien.</p>
 
@@ -32,7 +32,7 @@ const article = {
     
     <h3>Prévention et gestion au quotidien</h3>
     
-    <p>L'aménagement de l'environnement joue un rôle crucial dans la prévention. Maintenir une température ambiante entre 18°C et 22°C optimise le confort respiratoire. Utilisez toujours un harnais plutôt qu'un collier, pour ne pas comprimer le cou et la trachée.</p>
+    <p>L'aménagement de l'environnement joue un rôle crucial dans la prévention. Maintenir une température ambiante entre 18°C et 22°C optimise le confort respiratoire. Utilise toujours un harnais plutôt qu'un collier, pour ne pas comprimer le cou et la trachée.</p>
 
     <h2>Chaleur : le principal danger pour le bouledogue français</h2>
     
@@ -84,7 +84,7 @@ const article = {
     
     <h3>Activités recommandées et interdites</h3>
     
-    <p>Certains exercices conviennent particulièrement aux bouledogues français tandis que d'autres présentent des risques. Attention à la <a href="/blog/natation-chien-bienfaits-precautions">natation</a> : la plupart des bouledogues nagent très mal (tête lourde, corps massif, respiration difficile) et peuvent se noyer en quelques secondes. Ne le laissez jamais près d'une piscine sans surveillance, et seulement avec un gilet de sauvetage s'il va dans l'eau. Les sports intensifs et les efforts prolongés sont à proscrire ; préférez la marche tranquille et les jeux de flair.</p>
+    <p>Certains exercices conviennent particulièrement aux bouledogues français tandis que d'autres présentent des risques. Attention à la <a href="/blog/natation-chien-bienfaits-precautions">natation</a> : la plupart des bouledogues nagent très mal (tête lourde, corps massif, respiration difficile) et peuvent se noyer en quelques secondes. Ne le laisse jamais près d'une piscine sans surveillance, et seulement avec un gilet de sauvetage s'il va dans l'eau. Les sports intensifs et les efforts prolongés sont à proscrire ; préfère la marche tranquille et les jeux de flair.</p>
 
     <h2>Soins préventifs et suivi vétérinaire spécialisé</h2>
     
@@ -106,15 +106,15 @@ const article = {
     
     <h3>Comment reconnaître un coup de chaleur chez un bouledogue français ?</h3>
     
-    <p>Les signes d'alerte incluent un halètement excessif, une salivation importante et une démarche chancelante. La température corporelle dépasse alors 40°C. Face à ces symptômes, mettez votre chien à l'ombre, mouillez-le abondamment avec de l'eau fraîche (pas glacée), ventilez-le et partez immédiatement chez le vétérinaire. Le coup de chaleur constitue une urgence vitale nécessitant une intervention rapide.</p>
+    <p>Les signes d'alerte incluent un halètement excessif, une salivation importante et une démarche chancelante. La température corporelle dépasse alors 40°C. Face à ces symptômes, mets ton chien à l'ombre, mouille-le abondamment avec de l'eau fraîche (pas glacée), ventile-le et pars immédiatement chez le vétérinaire. Le coup de chaleur constitue une urgence vitale nécessitant une intervention rapide.</p>
     
     <h3>Quelle alimentation privilégier pour un bouledogue français sensible ?</h3>
     
-    <p>Une alimentation hypoallergénique à base de protéine unique convient aux estomacs sensibles. Les croquettes plates facilitent la préhension et réduisent l'ingestion d'air. Privilégiez les marques vétérinaires spécialisées et évitez les changements alimentaires brusques qui perturbent l'équilibre digestif fragile.</p>
+    <p>Une alimentation hypoallergénique à base de protéine unique convient aux estomacs sensibles. Les croquettes plates facilitent la préhension et réduisent l'ingestion d'air. Privilégie les marques vétérinaires spécialisées et évite les changements alimentaires brusques qui perturbent l'équilibre digestif fragile.</p>
     
     <h3>Combien d'exercice nécessite quotidiennement un bouledogue français ?</h3>
     
-    <p>30 à 45 minutes d'activité répartie en plusieurs séances courtes suffisent. Privilégiez 3 sorties de 10 à 15 minutes plutôt qu'une longue promenade. Adaptez l'intensité selon la saison et surveillez constamment les signes de fatigue respiratoire. L'exercice mental par le jeu stimule également cette race intelligente.</p>
+    <p>30 à 45 minutes d'activité répartie en plusieurs séances courtes suffisent. Privilégie 3 sorties de 10 à 15 minutes plutôt qu'une longue promenade. Adapte l'intensité selon la saison et surveille constamment les signes de fatigue respiratoire. L'exercice mental par le jeu stimule également cette race intelligente.</p>
     
     <h3>Quand envisager une chirurgie corrective pour les voies respiratoires ?</h3>
     
@@ -124,9 +124,9 @@ const article = {
     
     <p>La <strong>santé du bouledogue français</strong> demande une approche préventive. La compréhension de ses spécificités anatomiques et physiologiques guide les propriétaires vers les bonnes pratiques. La collaboration étroite avec un vétérinaire spécialisé optimise la prise en charge de cette race exceptionnelle.</p>
     
-    <p>Les défis respiratoires, thermiques et digestifs ne constituent pas des obstacles insurmontables avec une gestion adaptée. L'anticipation des risques et l'adaptation de l'environnement permettent de préserver la santé à long terme. Votre vigilance quotidienne et les soins préventifs réguliers garantissent le bien-être de votre compagnon brachycéphale.</p>
-    
-    <p>Si vous envisagez d'adopter un bouledogue, choisissez un éleveur qui sélectionne des chiens au museau moins écrasé et aux narines bien ouvertes : c'est la meilleure prévention.</p>
+    <p>Les défis respiratoires, thermiques et digestifs ne constituent pas des obstacles insurmontables avec une gestion adaptée. L'anticipation des risques et l'adaptation de l'environnement permettent de préserver la santé à long terme. Ta vigilance quotidienne et les soins préventifs réguliers garantissent le bien-être de ton compagnon brachycéphale.</p>
+
+    <p>Si tu envisages d'adopter un bouledogue, choisis un éleveur qui sélectionne des chiens au museau moins écrasé et aux narines bien ouvertes : c'est la meilleure prévention.</p>
   `
 };
 

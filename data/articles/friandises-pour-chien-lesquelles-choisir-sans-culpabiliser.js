@@ -5,7 +5,7 @@ const article = {
   updated: '2026-12-05',
   category: 'Nutrition',
   color: '#7a5c1e',
-  excerpt: 'Découvrez comment choisir les meilleures friandises pour récompenser votre compagnon sans compromettre sa santé. Guide expert avec conseils pratiques.',
+  excerpt: 'Découvre comment choisir les meilleures friandises pour récompenser ton compagnon sans compromettre sa santé. Guide expert avec conseils pratiques.',
   contentHtml: `
     <p>Les <strong>friandises pour chien</strong> représentent bien plus qu'une simple gourmandise : elles constituent un outil éducatif essentiel et un moyen d'exprimer notre affection. Pourtant, face à l'explosion de l'offre commerciale, choisir devient un véritable casse-tête pour les propriétaires soucieux du bien-être de leur compagnon.</p>
 
@@ -15,11 +15,11 @@ const article = {
 
     <h2>Les critères essentiels pour choisir des friandises de qualité</h2>
 
-    <p>Commencez par l'étiquette : une liste d'ingrédients courte et compréhensible est généralement bon signe.</p>
+    <p>Commence par l'étiquette : une liste d'ingrédients courte et compréhensible est généralement bon signe.</p>
 
-    <p>Regardez ensuite la source de protéines : une viande nommée (poulet, bœuf, poisson) en premier ingrédient vaut mieux qu'une mention vague comme « viandes et sous-produits animaux », qui ne dit pas ce que contient le produit.</p>
+    <p>Regarde ensuite la source de protéines : une viande nommée (poulet, bœuf, poisson) en premier ingrédient vaut mieux qu'une mention vague comme « viandes et sous-produits animaux », qui ne dit pas ce que contient le produit.</p>
 
-    <p>Enfin, surveillez la teneur en matières grasses : les friandises très grasses sont aussi très caloriques et peuvent irriter l'estomac des chiens sensibles.</p>
+    <p>Enfin, surveille la teneur en matières grasses : les friandises très grasses sont aussi très caloriques et peuvent irriter l'estomac des chiens sensibles.</p>
 
     <h3>Les additifs à éviter absolument</h3>
 
@@ -33,7 +33,7 @@ const article = {
 
     <h3>Les labels de qualité reconnus</h3>
 
-    <p>Quelques mentions peuvent orienter votre choix. Le label « Agriculture Biologique » garantit des ingrédients issus de l'agriculture biologique. La mention « sans céréales », en revanche, n'est pas un label de qualité : elle n'est utile que pour les chiens réellement intolérants.</p>
+    <p>Quelques mentions peuvent orienter ton choix. Le label « Agriculture Biologique » garantit des ingrédients issus de l'agriculture biologique. La mention « sans céréales », en revanche, n'est pas un label de qualité : elle n'est utile que pour les chiens réellement intolérants.</p>
 
     <p>Une fabrication en France ou dans l'Union européenne offre une meilleure traçabilité, la réglementation européenne sur les aliments pour animaux étant parmi les plus encadrées.</p>
 
@@ -58,7 +58,7 @@ const article = {
 
     <p>Leur taille et leur teneur en calories varient aussi d'un morceau à l'autre, ce qui rend le dosage moins précis.</p>
 
-    <h2>Quelles friandises selon l'âge de votre chien</h2>
+    <h2>Quelles friandises selon l'âge de ton chien</h2>
 
     <p>L'âge oriente beaucoup le choix. Les jeunes chiots ont besoin de friandises molles, faciles à mâcher et de très petite taille.</p>
 
@@ -96,9 +96,9 @@ const article = {
 
     <p>Faire ses friandises maison permet de savoir exactement ce qu'on donne, et revient généralement moins cher que les produits haut de gamme.</p>
 
-    <p>Les friandises maison se conservent 5 à 10 jours au réfrigérateur ou 3 mois au congélateur. Préparez donc de petites quantités, ou congelez-en une partie.</p>
+    <p>Les friandises maison se conservent 5 à 10 jours au réfrigérateur ou 3 mois au congélateur. Prépare donc de petites quantités, ou congèles-en une partie.</p>
 
-    <p>La préparation hebdomadaire de friandises maison s'intègre facilement dans la routine domestique. Comptez 30 minutes pour produire l'équivalent de 2-3 semaines de récompenses pour un chien de taille moyenne.</p>
+    <p>La préparation hebdomadaire de friandises maison s'intègre facilement dans la routine domestique. Compte 30 minutes pour produire l'équivalent de 2-3 semaines de récompenses pour un chien de taille moyenne.</p>
 
     <h3>Recette de base : biscuits au poulet et patate douce</h3>
 
@@ -111,21 +111,21 @@ const article = {
       <li>100g de farine d'avoine</li>
     </ul>
 
-    <p><strong>Préparation :</strong> Mélangez tous les ingrédients jusqu'à obtenir une pâte homogène. Étalez sur 5mm d'épaisseur et découpez des formes de 2cm. Cuisez 15 minutes à 180°C jusqu'à coloration dorée.</p>
+    <p><strong>Préparation :</strong> Mélange tous les ingrédients jusqu'à obtenir une pâte homogène. Étale sur 5mm d'épaisseur et découpe des formes de 2cm. Cuis 15 minutes à 180°C jusqu'à coloration dorée.</p>
 
     <h3>Alternative express : friandises congelées</h3>
 
-    <p>Pour les journées chaudes, préparez des friandises glacées rafraîchissantes. Mixez 200ml de bouillon de volaille sans sel avec 2 cuillères à soupe de yaourt nature et quelques morceaux de fruits autorisés.</p>
+    <p>Pour les journées chaudes, prépare des friandises glacées rafraîchissantes. Mixe 200ml de bouillon de volaille sans sel avec 2 cuillères à soupe de yaourt nature et quelques morceaux de fruits autorisés.</p>
 
-    <p>Versez dans des bacs à glaçons et congelez 4 heures minimum. Ces friandises hydratantes conviennent parfaitement aux chiens actifs et constituent une excellente alternative aux récompenses traditionnelles.</p>
+    <p>Verse dans des bacs à glaçons et congèle 4 heures minimum. Ces friandises hydratantes conviennent parfaitement aux chiens actifs et constituent une excellente alternative aux récompenses traditionnelles.</p>
 
     <h2>Gérer la quantité : éviter la suralimentation sans frustrer</h2>
 
     <p>C'est la quantité qui fait la différence entre plaisir et surpoids. Un chien de 20 kg a besoin d'environ 800 à 1 200 kcal par jour selon son activité : ses friandises ne devraient pas dépasser 80 à 120 kcal.</p>
 
-    <p>Cette limite se traduit concrètement par 15-20g de friandises sèches commerciales ou 30-40g de friandises humides maison. Pour faciliter le dosage, utilisez une balance de cuisine précise au gramme près.</p>
+    <p>Cette limite se traduit concrètement par 15-20g de friandises sèches commerciales ou 30-40g de friandises humides maison. Pour faciliter le dosage, utilise une balance de cuisine précise au gramme près.</p>
 
-    <p>Fractionnez cette ration en petites portions, distribuées lors des séances d'éducation, des moments de complicité ou comme récompense comportementale.</p>
+    <p>Fractionne cette ration en petites portions, distribuées lors des séances d'éducation, des moments de complicité ou comme récompense comportementale.</p>
 
     <h3>Techniques de distribution intelligente</h3>
 
@@ -135,13 +135,13 @@ const article = {
       <li><strong>Stimulation mentale</strong> : 20% cachées ou dans des jouets</li>
     </ul>
 
-    <p>Les jouets distributeurs prolongent le plaisir et <a href="/blog/chien-qui-s-ennuie-7-signes-comment-y-remedier">occupent votre chien</a> : la même quantité de friandises dure beaucoup plus longtemps.</p>
+    <p>Les jouets distributeurs prolongent le plaisir et <a href="/blog/chien-qui-s-ennuie-7-signes-comment-y-remedier">occupent ton chien</a> : la même quantité de friandises dure beaucoup plus longtemps.</p>
 
     <h3>Signaux d'alarme de la suralimentation</h3>
 
-    <p>Surveillez attentivement les indicateurs de suralimentation en friandises. Un gain de poids supérieur à 5% en un mois constitue le premier signal d'alerte. Pesez votre chien mensuellement pour détecter précocement toute dérive pondérale.</p>
+    <p>Surveille attentivement les indicateurs de suralimentation en friandises. Un gain de poids supérieur à 5% en un mois constitue le premier signal d'alerte. Pèse ton chien mensuellement pour détecter précocement toute dérive pondérale.</p>
 
-    <p>Les troubles digestifs récurrents (diarrhées, vomissements, flatulences excessives) peuvent indiquer un excès quantitatif ou une intolérance. Réduisez temporairement les friandises et consultez un vétérinaire si les symptômes persistent.</p>
+    <p>Les troubles digestifs récurrents (diarrhées, vomissements, flatulences excessives) peuvent indiquer un excès quantitatif ou une intolérance. Réduis temporairement les friandises et consulte un vétérinaire si les symptômes persistent.</p>
 
     <h2>Friandises thérapeutiques : allier plaisir et santé</h2>
 
@@ -149,7 +149,7 @@ const article = {
 
     <p>Leur efficacité dépend de la dose réellement apportée, souvent faible. Elles ne remplacent ni un traitement ni un complément prescrit.</p>
 
-    <p>Pour les dents, privilégiez les produits portant le sceau du VOHC (Veterinary Oral Health Council), dont l'efficacité a été évaluée.</p>
+    <p>Pour les dents, privilégie les produits portant le sceau du VOHC (Veterinary Oral Health Council), dont l'efficacité a été évaluée.</p>
 
     <h3>Principales catégories thérapeutiques disponibles</h3>
 
@@ -163,23 +163,23 @@ const article = {
 
     <h3>Dosage et précautions d'usage</h3>
 
-    <p>Respectez scrupuleusement les dosages recommandés par les fabricants et votre vétérinaire. La surdose de certains principes actifs peut provoquer des effets indésirables graves, particulièrement avec les vitamines liposolubles A, D, E et K.</p>
+    <p>Respecte scrupuleusement les dosages recommandés par les fabricants et ton vétérinaire. La surdose de certains principes actifs peut provoquer des effets indésirables graves, particulièrement avec les vitamines liposolubles A, D, E et K.</p>
 
-    <p>Informez systématiquement votre vétérinaire de l'usage de friandises thérapeutiques lors des consultations. Ces informations influencent les prescriptions médicamenteuses et préviennent les interactions potentiellement dangereuses.</p>
+    <p>Informe systématiquement ton vétérinaire de l'usage de friandises thérapeutiques lors des consultations. Ces informations influencent les prescriptions médicamenteuses et préviennent les interactions potentiellement dangereuses.</p>
 
     <h2>Questions fréquentes</h2>
 
     <h3>Combien de friandises puis-je donner par jour à mon chien ?</h3>
-    <p>La quantité quotidienne de friandises ne doit pas dépasser 10% de l'apport calorique total de votre chien. Pour un chien de 20kg consommant 1000 calories par jour, limitez-vous à 100 calories de friandises, soit environ 15-25g selon le type de produit. Pesez les friandises au début pour calibrer vos portions et éviter les excès involontaires.</p>
+    <p>La quantité quotidienne de friandises ne doit pas dépasser 10% de l'apport calorique total de ton chien. Pour un chien de 20kg consommant 1000 calories par jour, limite-toi à 100 calories de friandises, soit environ 15-25g selon le type de produit. Pèse les friandises au début pour calibrer tes portions et éviter les excès involontaires.</p>
 
     <h3>Les friandises sans céréales sont-elles meilleures pour tous les chiens ?</h3>
-    <p>Les friandises sans céréales ne sont pas automatiquement supérieures pour tous les chiens. Elles sont surtout utiles aux rares chiens réellement intolérants aux céréales (les allergies alimentaires du chien concernent d'ailleurs plus souvent les protéines animales que les céréales). Pour les autres chiens, les céréales complètes de qualité apportent des fibres et nutriments bénéfiques. Consultez votre vétérinaire pour déterminer si votre chien nécessite un régime sans céréales.</p>
+    <p>Les friandises sans céréales ne sont pas automatiquement supérieures pour tous les chiens. Elles sont surtout utiles aux rares chiens réellement intolérants aux céréales (les allergies alimentaires du chien concernent d'ailleurs plus souvent les protéines animales que les céréales). Pour les autres chiens, les céréales complètes de qualité apportent des fibres et nutriments bénéfiques. Consulte ton vétérinaire pour déterminer si ton chien nécessite un régime sans céréales.</p>
 
     <h3>À partir de quel âge peut-on donner des friandises à un chiot ?</h3>
-    <p>Les chiots peuvent recevoir leurs premières friandises dès l'âge de 8 semaines, une fois le sevrage terminé. Choisissez des friandises spécialement formulées pour chiots, plus tendres et facilement digestibles. Limitez les portions à 5% de l'apport calorique quotidien pour préserver l'équilibre nutritionnel crucial durant la croissance. Privilégiez les friandises d'éducation de petite taille pour faciliter les séances de dressage.</p>
+    <p>Les chiots peuvent recevoir leurs premières friandises dès l'âge de 8 semaines, une fois le sevrage terminé. Choisis des friandises spécialement formulées pour chiots, plus tendres et facilement digestibles. Limite les portions à 5% de l'apport calorique quotidien pour préserver l'équilibre nutritionnel crucial durant la croissance. Privilégie les friandises d'éducation de petite taille pour faciliter les séances de dressage.</p>
 
     <h3>Comment savoir si mon chien est allergique à une friandise ?</h3>
-    <p>Les signes d'allergie alimentaire incluent démangeaisons persistantes, rougeurs cutanées, troubles digestifs (diarrhée, vomissements) et changements comportementaux. Ces symptômes apparaissent généralement 2 à 48 heures après consommation. En cas de suspicion, arrêtez immédiatement la friandise incriminée et tenez un journal alimentaire détaillé. Consultez votre vétérinaire pour confirmer le diagnostic et identifier l'allergène responsable.</p>
+    <p>Les signes d'allergie alimentaire incluent démangeaisons persistantes, rougeurs cutanées, troubles digestifs (diarrhée, vomissements) et changements comportementaux. Ces symptômes apparaissent généralement 2 à 48 heures après consommation. En cas de suspicion, arrête immédiatement la friandise incriminée et tiens un journal alimentaire détaillé. Consulte ton vétérinaire pour confirmer le diagnostic et identifier l'allergène responsable.</p>
 
     <h3>Peut-on remplacer complètement les friandises par des légumes et fruits ?</h3>
     <p>Les fruits et légumes autorisés constituent d'excellentes friandises naturelles mais ne remplacent pas totalement les friandises commerciales. Pommes, carottes, courgettes et myrtilles offrent vitamines et fibres tout en limitant l'apport calorique. Cependant, certaines situations d'éducation nécessitent des récompenses plus appétentes et pratiques. L'idéal est d'alterner : légumes pour les petites récompenses du quotidien, friandises plus appétentes pour les apprentissages difficiles.</p>
@@ -190,7 +190,7 @@ const article = {
 
     <p>Alterner friandises de qualité, préparations maison et petits morceaux de légumes évite la lassitude.</p>
 
-    <p>Et gardez la règle des 10 % en tête : les friandises complètent la ration, elles ne la remplacent pas. Si vous en donnez beaucoup pendant une période d'éducation, réduisez un peu sa gamelle. La culpabilité n'a pas sa place quand les choix sont éclairés et les quantités maîtrisées.</p>
+    <p>Et garde la règle des 10 % en tête : les friandises complètent la ration, elles ne la remplacent pas. Si tu en donnes beaucoup pendant une période d'éducation, réduis un peu sa gamelle. La culpabilité n'a pas sa place quand les choix sont éclairés et les quantités maîtrisées.</p>
   `
 };
 

@@ -5,17 +5,17 @@ const article = {
   updated: '2026-12-05',
   category: 'Santé',
   color: '#7a5c1e',
-  excerpt: 'Un programme en 8 semaines, inspiré des recommandations vétérinaires, pour faire maigrir votre chien en sécurité : ration, exercice et suivi.',
+  excerpt: 'Un programme en 8 semaines, inspiré des recommandations vétérinaires, pour faire maigrir ton chien en sécurité : ration, exercice et suivi.',
   contentHtml: `
     <p>Le <a href="/blog/surpoids-chien-dangers">surpoids</a> est devenu le problème de santé le plus fréquent chez le chien : aux États-Unis, <strong>59 % des chiens</strong> examinés par un vétérinaire en 2022 étaient en surpoids ou obèses (Association for Pet Obesity Prevention). Et ce n'est pas anodin : selon une étude de l'Université de Liverpool (2019), les chiens en surpoids vivent jusqu'à 2 ans et demi de moins. <strong>Faire maigrir son chien</strong>, c'est donc lui offrir des années de vie en bonne santé.</p>
     
     <p>Contrairement aux idées reçues, la perte de poids chez le chien ne se résume pas à réduire les portions. Un programme structuré sur 8 semaines, combinant nutrition adaptée et exercice progressif, permet d'obtenir des résultats durables sans compromettre la santé de l'animal.</p>
     
-    <p>Ce guide présente un programme de 8 semaines, inspiré des recommandations vétérinaires, pour lancer la perte de poids de votre chien en toute sécurité : les étapes semaine par semaine, les erreurs à éviter et les signaux d'alarme. Pour un chien très en surpoids, ces 8 semaines ne sont qu'une première étape : atteindre le <a href="/blog/poids-ideal-chien-race-tableau-complet">poids idéal</a> prend souvent plusieurs mois.</p>
+    <p>Ce guide présente un programme de 8 semaines, inspiré des recommandations vétérinaires, pour lancer la perte de poids de ton chien en toute sécurité : les étapes semaine par semaine, les erreurs à éviter et les signaux d'alarme. Pour un chien très en surpoids, ces 8 semaines ne sont qu'une première étape : atteindre le <a href="/blog/poids-ideal-chien-race-tableau-complet">poids idéal</a> prend souvent plusieurs mois.</p>
 
-    <h2>Évaluation initiale : déterminer le surpoids de votre chien</h2>
+    <h2>Évaluation initiale : déterminer le surpoids de ton chien</h2>
     
-    <p><strong>On considère généralement qu'un chien est en surpoids au-delà de 10 à 15 % de son poids idéal</strong>, et obèse au-delà de 20 à 30 %. Faites évaluer ce poids idéal par votre vétérinaire avant de commencer : c'est lui qui servira à calculer la ration.</p>
+    <p><strong>On considère généralement qu'un chien est en surpoids au-delà de 10 à 15 % de son poids idéal</strong>, et obèse au-delà de 20 à 30 %. Fais évaluer ce poids idéal par ton vétérinaire avant de commencer : c'est lui qui servira à calculer la ration.</p>
     
     <p>La <a href="/blog/comment-savoir-si-mon-chien-est-en-surpoids-test-visuel">méthode de palpation des côtes</a> reste l'indicateur le plus fiable. Chez un chien au poids optimal, les côtes se sentent facilement sous une fine couche de graisse, sans pression excessive des doigts.</p>
     
@@ -27,11 +27,11 @@ const article = {
       <li><strong>Score 5 :</strong> Obésité (côtes non palpables, pas de taille visible)</li>
     </ul>
     
-    <p>Pesez votre chien chaque semaine, idéalement le même jour et à la même heure. Cette régularité permet un suivi précis des progrès et d'ajuster le programme si nécessaire.</p>
+    <p>Pèse ton chien chaque semaine, idéalement le même jour et à la même heure. Cette régularité permet un suivi précis des progrès et d'ajuster le programme si nécessaire.</p>
 
     <h2>Programme nutritionnel pour faire maigrir son chien efficacement</h2>
     
-    <p><strong>La ration est en général réduite de 20 à 30 % par rapport à l'apport habituel</strong>, ou calculée par le vétérinaire à partir du poids idéal. Diminuer simplement les croquettes habituelles de moitié est une mauvaise idée : votre chien risque de manquer de protéines, de vitamines et de minéraux.</p>
+    <p><strong>La ration est en général réduite de 20 à 30 % par rapport à l'apport habituel</strong>, ou calculée par le vétérinaire à partir du poids idéal. Diminuer simplement les croquettes habituelles de moitié est une mauvaise idée : ton chien risque de manquer de protéines, de vitamines et de minéraux.</p>
     
     <p>C'est pourquoi les aliments vétérinaires spécial perte de poids sont souvent la meilleure option : moins caloriques, ils sont enrichis en protéines (pour préserver les muscles) et en fibres (pour rassasier).</p>
     
@@ -43,13 +43,13 @@ const article = {
       <li><strong>Semaines 7-8 :</strong> 2 repas par jour (ajustement selon résultats)</li>
     </ul>
     
-    <p>Ajouter des légumes verts cuits (courgettes, haricots verts) augmente le volume de la gamelle avec très peu de calories. Restez raisonnable sur les quantités pour ne pas déséquilibrer la ration.</p>
+    <p>Ajouter des légumes verts cuits (courgettes, haricots verts) augmente le volume de la gamelle avec très peu de calories. Reste raisonnable sur les quantités pour ne pas déséquilibrer la ration.</p>
 
     <h2>Plan d'exercice progressif sur 8 semaines</h2>
     
     <p><strong>L'activité physique doit augmenter progressivement, semaine après semaine</strong>, pour éviter les blessures chez un chien en surpoids, dont les articulations et le cœur sont déjà sollicités.</p>
     
-    <p>La natation est un excellent exercice pour les chiens obèses : l'eau porte une grande partie de leur poids et soulage leurs articulations, tout en demandant un vrai effort. Commencez par quelques minutes, sous surveillance.</p>
+    <p>La natation est un excellent exercice pour les chiens obèses : l'eau porte une grande partie de leur poids et soulage leurs articulations, tout en demandant un vrai effort. Commence par quelques minutes, sous surveillance.</p>
     
     <h3>Progression hebdomadaire d'exercice</h3>
     <ul>
@@ -59,7 +59,7 @@ const article = {
       <li><strong>Semaines 7-8 :</strong> 50 min marche + 25 min sport canin</li>
     </ul>
     
-    <p>Surveillez constamment la respiration de votre chien. Un halètement excessif ou une langue bleutée indiquent un arrêt immédiat de l'exercice et une consultation vétérinaire urgente.</p>
+    <p>Surveille constamment la respiration de ton chien. Un halètement excessif ou une langue bleutée indiquent un arrêt immédiat de l'exercice et une consultation vétérinaire urgente.</p>
 
     <h2>Suivi vétérinaire et ajustements du programme</h2>
     
@@ -91,30 +91,30 @@ const article = {
       <li><strong>Commerciales :</strong> Friandises light vétérinaires</li>
     </ul>
     
-    <p>Impliquez toute la famille dans le programme : il suffit d'une personne qui donne des extras en cachette pour annuler des semaines d'efforts.</p>
+    <p>Implique toute la famille dans le programme : il suffit d'une personne qui donne des extras en cachette pour annuler des semaines d'efforts.</p>
 
     <h2>Questions fréquentes</h2>
     
     <h3>Mon chien semble affamé en permanence, est-ce normal ?</h3>
-    <p>Cette sensation de faim persistante est normale les 10 premiers jours. L'estomac s'adapte progressivement aux nouvelles portions. Augmentez la fréquence des repas plutôt que les quantités pour améliorer la satiété. Les légumes verts ajoutés aux rations procurent une sensation de satiété sans calories supplémentaires.</p>
+    <p>Cette sensation de faim persistante est normale les 10 premiers jours. L'estomac s'adapte progressivement aux nouvelles portions. Augmente la fréquence des repas plutôt que les quantités pour améliorer la satiété. Les légumes verts ajoutés aux rations procurent une sensation de satiété sans calories supplémentaires.</p>
     
     <h3>À partir de quel âge peut-on faire maigrir son chien ?</h3>
     <p>Un vrai régime ne se fait pas sur un chiot en croissance. Pour un chiot trop rond, seul un ajustement des portions, encadré par le vétérinaire, est envisageable : une restriction sévère pourrait perturber sa croissance.</p>
     
     <h3>Les compléments alimentaires sont-ils indispensables ?</h3>
-    <p>Les compléments ne sont pas systématiquement nécessaires si l'alimentation reste équilibrée. La L-carnitine est souvent ajoutée aux aliments spécial perte de poids, mais son effet seul reste modeste. Consultez votre vétérinaire avant tout ajout de suppléments pour éviter les interactions médicamenteuses.</p>
+    <p>Les compléments ne sont pas systématiquement nécessaires si l'alimentation reste équilibrée. La L-carnitine est souvent ajoutée aux aliments spécial perte de poids, mais son effet seul reste modeste. Consulte ton vétérinaire avant tout ajout de suppléments pour éviter les interactions médicamenteuses.</p>
     
     <h3>Que faire si mon chien refuse son nouvel aliment ?</h3>
-    <p>La transition alimentaire doit s'étaler sur 7 jours minimum en mélangeant progressivement l'ancien et le nouvel aliment. Commencez par 75% ancien/25% nouveau les deux premiers jours, puis 50/50, et enfin 25% ancien/75% nouveau. Cette méthode évite les troubles digestifs et favorise l'acceptation.</p>
+    <p>La transition alimentaire doit s'étaler sur 7 jours minimum en mélangeant progressivement l'ancien et le nouvel aliment. Commence par 75% ancien/25% nouveau les deux premiers jours, puis 50/50, et enfin 25% ancien/75% nouveau. Cette méthode évite les troubles digestifs et favorise l'acceptation.</p>
     
     <h3>Mon chien a perdu trop de poids rapidement, que faire ?</h3>
-    <p>Une perte nettement supérieure à 2 % par semaine, surtout si votre chien est abattu ou mange moins, justifie d'appeler votre vétérinaire. Il ajustera la ration et vérifiera qu'aucune maladie ne se cache derrière.</p>
+    <p>Une perte nettement supérieure à 2 % par semaine, surtout si ton chien est abattu ou mange moins, justifie d'appeler ton vétérinaire. Il ajustera la ration et vérifiera qu'aucune maladie ne se cache derrière.</p>
 
     <h2>Maintenir le poids idéal après le programme</h2>
     
     <p><strong>La reprise de poids après un régime est très fréquente</strong> : une étude de l'Université de Liverpool a montré qu'environ la moitié des chiens reprenaient du poids après la fin de leur programme. La phase de stabilisation demande donc autant de vigilance que le régime lui-même.</p>
     
-    <p>Une fois le poids cible atteint, augmentez la ration très progressivement, en pesant votre chien chaque semaine, jusqu'à trouver la quantité qui maintient son poids. Ne revenez surtout pas d'un coup à l'ancienne ration.</p>
+    <p>Une fois le poids cible atteint, augmente la ration très progressivement, en pesant ton chien chaque semaine, jusqu'à trouver la quantité qui maintient son poids. Ne reviens surtout pas d'un coup à l'ancienne ration.</p>
     
     <p>Maintenir un exercice régulier reste indispensable à vie. Les chiens ayant été obèses conservent une prédisposition à reprendre du poids en cas de sédentarité. Une activité quotidienne de 45 minutes minimum prévient efficacement les récidives.</p>
     

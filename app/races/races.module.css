@@ -289,6 +289,11 @@
   letter-spacing: -0.015em;
 }
 
+.cardNameSm {
+  font-size: 1.1rem;
+  line-height: 1.35;
+}
+
 .cardFacts {
   flex: 1;
   font-size: 0.88rem;

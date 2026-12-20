@@ -12,6 +12,7 @@ import {
   getRaceBySlug, lifespanSentence, measureLabel, raceFaq, racePath, raceSources, rationTable,
   relatedRaces, weightText,
 } from '@/lib/races'
+import { getRaceArticles } from '@/lib/raceLinks'
 import styles from '../races.module.css'
 
 const BASE_URL = 'https://www.canymo.com'
@@ -70,6 +71,7 @@ export default async function RacePage({ params }) {
   const ration = rationTable(race)
   const related = relatedRaces(race)
   const sources = raceSources(race)
+  const raceArticles = getRaceArticles(race)
   const w = race.weight
   const h = race.height
   const l = race.lifespan
@@ -351,6 +353,27 @@ export default async function RacePage({ params }) {
           </ul>
         </div>
       </section>
+
+      {/* Articles sur cette race */}
+      {raceArticles.length > 0 && (
+        <section className={styles.section} aria-labelledby="articles">
+          <div className={styles.container}>
+            <h2 id="articles" className={`display ${styles.sectionTitle}`}>Articles sur <em>le {race.lower}</em></h2>
+            <ul className={styles.cards}>
+              {raceArticles.map((a) => (
+                <li key={a.slug}>
+                  <Link href={`/blog/${a.slug}`} className={styles.card}>
+                    <span className={styles.cardTag}>{a.category || 'Article'}</span>
+                    <span className={`${styles.cardName} ${styles.cardNameSm}`}>{frenchTypo(a.title)}</span>
+                    <span className={styles.cardFacts}>{a.excerpt}</span>
+                    <span className={styles.cardCta}>Lire l’article <ArrowIcon size={14} /></span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
 
       {/* Races proches */}
       <section className={styles.section} aria-labelledby="races-proches">

@@ -10,6 +10,7 @@ import Link from 'next/link'
 import Image from 'next/image'
 import { getArticleImage } from '@/data/articleImages'
 import { frenchTypo, frenchTypoHeadings } from '@/lib/frenchTypography'
+import { linkRaceMentions } from '@/lib/raceLinks'
 import { PawIcon, ArrowIcon } from '@/components/Icons/Icons'
 
 const TableOfContents = dynamic(() => import('@/components/TableOfContents/TableOfContents'))
@@ -175,7 +176,8 @@ export default async function ArticlePage({ params }) {
   let faqItems = []
 
   if (article.contentHtml) {
-    processedHtml = frenchTypoHeadings(injectH2Ids(article.contentHtml))
+    // Première mention de chaque race → lien vers sa fiche /races/[race]
+    processedHtml = frenchTypoHeadings(injectH2Ids(linkRaceMentions(article.contentHtml)))
     headings = extractHeadingsFromHtml(article.contentHtml).map((h) => ({ ...h, title: frenchTypo(h.title) }))
     faqItems = extractFaqFromHtml(article.contentHtml)
   } else if (article.content) {

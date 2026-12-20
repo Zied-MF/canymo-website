@@ -58,3 +58,9 @@ Les fiches `/races/[race]` et le hub `/races` sont générés depuis `data/races
 - La ration type utilise `computeRation` de `lib/ration.js` (chien stérilisé, croquettes à 360 kcal pour 100 g).
 - `calcBreed` relie la fiche à une race du calculateur (`BREEDS` de `lib/ration.js`) : le bouton ouvre alors `/calculateur-ration-chien?race=…`, pré-rempli.
 - Mets `RACES_UPDATED` à jour quand les données changent (date visible, sitemap, données structurées).
+
+### Liens automatiques vers les fiches races
+
+`lib/raceLinks.js` ajoute, au rendu de chaque article, un lien vers la fiche à la **première mention** de chaque race (une fois par race et par article, jamais dans un titre ni dans un lien existant). Les formes reconnues (singulier, pluriel, nom long) sont dans `RACE_TERMS` : ajoute une entrée pour chaque nouvelle fiche. Le contenu des articles n'est pas modifié ; les nouveaux articles en profitent automatiquement.
+
+Sur chaque fiche, le bloc « Articles sur le … » liste jusqu'à 6 articles qui citent la race : d'abord ceux dont le titre la nomme, puis ceux qui la citent le plus.

@@ -1,6 +1,7 @@
 import FadeUp from '@/components/FadeUp/FadeUp'
 import { articles } from '@/data/articles/index'
 import BlogClient from './BlogClient'
+import CategoryNav from '@/components/CategoryNav/CategoryNav'
 import Breadcrumb from '@/components/Breadcrumb/Breadcrumb'
 import StructuredData from '@/components/StructuredData/StructuredData'
 import PageHero from '@/components/PageHero/PageHero'
@@ -48,6 +49,7 @@ export default function Blog() {
 
       <section className={styles.gridSection}>
         <div className={styles.container}>
+          <CategoryNav active={null} />
           {/* Only send what the cards need (not the full article HTML) */}
           <BlogClient
             articles={articles.map(({ slug, title, excerpt, date, category, color }) => ({

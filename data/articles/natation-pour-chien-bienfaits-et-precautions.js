@@ -160,6 +160,8 @@ contentHtml: `
 
 <p>Un rinçage à l'eau claire est conseillé pour éliminer le chlore, le sel ou les impuretés. Un shampooing n'est pas nécessaire à chaque fois : trop fréquent, il dessèche la peau. Empêchez aussi votre chien de boire trop d'eau de mer ou de piscine. Un séchage minutieux, particulièrement au niveau des oreilles, complète ces soins post-aquatiques.</p>
 
+<h2>Conclusion</h2>
+
 <p>La <strong>natation pour chien</strong> est une activité complète : elle muscle, ménage les articulations et dépense les chiens énergiques. À condition de respecter quelques règles : progressivité, surveillance constante, gilet si besoin, et vigilance sur la qualité de l'eau.</p>
 `
 };

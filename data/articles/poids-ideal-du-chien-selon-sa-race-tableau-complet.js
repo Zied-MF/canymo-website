@@ -172,6 +172,8 @@ const article = {
 
     <p>La prise de poids chez le senior résulte souvent de la diminution d'activité et du ralentissement métabolique. Une augmentation de 10-15% nécessite un ajustement nutritionnel vers une alimentation senior moins calorique. Au-delà, consultez votre vétérinaire car certaines pathologies (hypothyroïdie, diabète) peuvent expliquer cette évolution et nécessiter un traitement spécifique.</p>
 
+    <h2>Conclusion</h2>
+
     <p>Les fourchettes de poids par race sont un bon repère, mais c'est l'état corporel de votre chien qui tranche : des côtes palpables, une taille marquée et un ventre remonté valent mieux qu'un chiffre. Pesez-le régulièrement, ajustez sa ration au moindre écart, et demandez à votre vétérinaire de fixer avec vous un poids cible.</p>
   `
 };

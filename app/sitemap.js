@@ -2,6 +2,8 @@ import { articles } from '@/data/articles/index'
 import { getArticleImage } from '@/data/articleImages'
 import { hubPath } from '@/data/categories'
 import { getActiveHubs, getHubArticles } from '@/lib/blogHubs'
+import { RACES, RACES_UPDATED } from '@/data/races'
+import { racePath } from '@/lib/races'
 
 const baseUrl = 'https://www.canymo.com'
 
@@ -69,5 +71,16 @@ export default function sitemap() {
     }
   })
 
-  return [...staticPages, ...hubPages, ...blogPages]
+  // Hub /races et fiches races
+  const racePages = [
+    { url: `${baseUrl}/races`, lastModified: new Date(RACES_UPDATED), changeFrequency: 'weekly', priority: 0.8 },
+    ...RACES.map((race) => ({
+      url: `${baseUrl}${racePath(race)}`,
+      lastModified: new Date(RACES_UPDATED),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    })),
+  ]
+
+  return [...staticPages, ...hubPages, ...racePages, ...blogPages]
 }

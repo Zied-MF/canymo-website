@@ -1,6 +1,6 @@
 'use client'
 
-import { useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { ACTIVITY_LEVELS, GOALS, BREEDS, DEFAULT_KCAL_PER_100G, computeRation } from '@/lib/ration'
 import { ArrowIcon } from '@/components/Icons/Icons'
 import styles from './page.module.css'
@@ -57,6 +57,16 @@ export default function RationCalculator() {
     // Pré-remplit le poids idéal avec le milieu de la fourchette si le champ est vide
     if (r && idealWeight === '') setIdealWeight(fmt(Math.round(((r[0] + r[1]) / 2) * 2) / 2))
   }
+
+  // Pré-remplissage depuis une fiche race : /calculateur-ration-chien?race=Labrador%20Retriever
+  useEffect(() => {
+    const race = new URLSearchParams(window.location.search).get('race')
+    if (race && BREEDS[race]) {
+      setBreed(race)
+      const r = BREEDS[race]
+      setIdealWeight(fmt(Math.round(((r[0] + r[1]) / 2) * 2) / 2))
+    }
+  }, [])
 
   // Lien vers l'app avec les données déjà saisies, pour ne pas les retaper
   const appUrl = (() => {

@@ -43,6 +43,7 @@ export default function Header() {
                 ))}
               </div>
             </div>
+            <Link href="/races" onClick={close}>Races</Link>
             <Link href="/faq" onClick={close}>FAQ</Link>
             <Link href="https://app.canymo.com" className={styles.ctaBtn} onClick={close}>Essayer</Link>
           </nav>

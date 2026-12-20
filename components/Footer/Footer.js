@@ -43,6 +43,7 @@ export default function Footer() {
             <div className={styles.col}>
               <span className={styles.colTitle}>Ressources</span>
               <Link href="/blog">Blog</Link>
+              <Link href="/races">Races de chiens</Link>
               <Link href="/faq">FAQ</Link>
               <Link href="/contact">Contact</Link>
             </div>

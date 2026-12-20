@@ -46,3 +46,15 @@ Chaque catégorie d'article a sa page hub, `/blog/categorie/[categorie]`, défin
 Un hub sans article n'est pas publié. Une nouvelle catégorie d'article sans entrée dans `CATEGORY_HUBS` reste visible sur `/blog`, mais n'a pas de hub ni de lien dans le fil d'Ariane : ajoute son entrée pour l'intégrer au menu, au pied de page et au sitemap.
 
 Le balisage FAQ des articles est extrait de la section dont le titre H2 commence par « Questions fréquentes » : chaque H3 est une question, et tout ce qui suit jusqu'au H3 suivant (ou au H2 suivant) forme la réponse. Termine donc la section par un nouveau H2 (« Conclusion », « Sources ») avant tout texte qui ne fait pas partie de la dernière réponse.
+
+## Fiches races
+
+Les fiches `/races/[race]` et le hub `/races` sont générés depuis `data/races.js` ; les textes (réponse directe, FAQ, ration type) sont calculés dans `lib/races.js`.
+
+- Chaque chiffre a sa source (`url`) : poids et taille d'après les standards FCI, AKC ou Royal Kennel Club, espérance de vie d'après des études vétérinaires publiées, exercice d'après le Royal Kennel Club, maladies d'après des études ou des programmes de santé de race. Jamais de blog, d'éleveur, de marque ni d'assureur.
+- Une race sans source fiable pour le poids, l'espérance de vie et la santé n'a pas de fiche (Pomsky et chien-loup tchécoslovaque écartés du lot 1).
+- `weight.kind` : `standard` (fourchette), `moyen` (valeur unique du standard), `minimum` (poids minimal seulement), `observe` (poids médian relevé dans une étude, quand aucun standard ne fixe de poids).
+- `lifespan.measure` : `mediane` (âge médian au décès), `naissance` (espérance de vie à la naissance), `categorie` (catégorie du Royal Kennel Club, faute d'étude publiée).
+- La ration type utilise `computeRation` de `lib/ration.js` (chien stérilisé, croquettes à 360 kcal pour 100 g).
+- `calcBreed` relie la fiche à une race du calculateur (`BREEDS` de `lib/ration.js`) : le bouton ouvre alors `/calculateur-ration-chien?race=…`, pré-rempli.
+- Mets `RACES_UPDATED` à jour quand les données changent (date visible, sitemap, données structurées).

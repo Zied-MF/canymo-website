@@ -2,16 +2,87 @@ const article = {
   slug: 'poids-ideal-chien-race-tableau-complet',
   category: 'Santé',
   title: "Poids idéal du chien selon sa race : tableau complet",
+  seoTitle: 'Tableau des poids du chien par race (mâle et femelle)',
   date: '29 avril 2026',
-  updated: '2026-12-05',
+  updated: '2026-12-21',
   color: '#7a5c1e',
-  excerpt: 'Découvre le poids idéal pour ton chien selon sa race avec notre tableau complet. Guide expert pour maintenir ton compagnon en parfaite santé.',
+  excerpt: 'Tableau des poids du chien pour 26 races, du Chihuahua au Mastiff, mâle et femelle, avec la méthode pour vérifier chez toi si ton chien est au bon poids.',
   contentHtml: `
+    <p>Le poids idéal d'un chien dépend d'abord de sa race et de son sexe : 1,5 à 3 kg pour un Chihuahua, 30 à 36 kg pour un Labrador mâle, jusqu'à 90 kg pour un Dogue Allemand mâle. Le <strong>tableau des poids du chien par race</strong> ci-dessous donne la fourchette de 26 races ; elle est plus utile qu'une moyenne générale, mais c'est la silhouette de ton chien qui tranche.</p>
+
     <p>Connaître le <strong>poids idéal de son chien selon sa race</strong> est le point de départ pour savoir s'il est en forme. Le <a href="/blog/surpoids-chien-dangers">surpoids</a> est devenu la norme plutôt que l'exception : aux États-Unis, 59 % des chiens examinés par un vétérinaire en 2022 étaient en surpoids ou obèses (Association for Pet Obesity Prevention). Et ce n'est pas qu'une question d'esthétique : une étude de l'Université de Liverpool (2019) a montré que les chiens en surpoids vivaient jusqu'à 2 ans et demi de moins.</p>
 
-    <p>Les variations peuvent être considérables : un Chihuahua adulte pèse entre 1,5 et 3 kg, tandis qu'un Dogue Allemand peut atteindre 90 kg. D'où l'intérêt de se référer à la fourchette de sa race plutôt qu'à une moyenne générale.</p>
+    <p>Les fourchettes sont établies à partir des standards de race (FCI, Kennel Club, AKC). Tu trouveras ensuite la méthode pour vérifier à la maison si ton chien est dans la bonne zone.</p>
 
-    <p>Tu trouveras ci-dessous les fourchettes de poids des races les plus courantes, établies à partir des standards de race (FCI, Kennel Club, AKC), puis la méthode pour vérifier à la maison si ton chien est dans la bonne zone.</p>
+    <h2>Tableau des poids du chien par race</h2>
+
+    <p>Les fourchettes ci-dessous sont des repères pour des adultes. Quand le standard distingue mâles et femelles, les deux poids sont indiqués ; sinon, une seule fourchette vaut pour les deux.</p>
+
+    <h3>Races toy et naines (1-10 kg)</h3>
+
+    <table>
+        <thead>
+          <tr><th>Race</th><th>Poids du mâle</th><th>Poids de la femelle</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Chihuahua</td><td colspan="2">1,5 à 3 kg</td></tr>
+          <tr><td>Yorkshire Terrier</td><td colspan="2">2 à 3,5 kg</td></tr>
+          <tr><td>Spitz Nain (Poméranien)</td><td colspan="2">1,8 à 3,5 kg</td></tr>
+          <tr><td>Papillon</td><td colspan="2">3,5 à 5 kg</td></tr>
+          <tr><td>Bichon Maltais</td><td colspan="2">3 à 4 kg</td></tr>
+          <tr><td>Cavalier King Charles</td><td colspan="2">5,5 à 8 kg</td></tr>
+          <tr><td>Carlin</td><td colspan="2">6,5 à 8,5 kg</td></tr>
+          <tr><td>Shih Tzu</td><td colspan="2">4 à 7,5 kg</td></tr>
+        </tbody>
+      </table>
+
+    <h3>Petites et moyennes races (5-25 kg)</h3>
+
+    <table>
+        <thead>
+          <tr><th>Race</th><th>Poids du mâle</th><th>Poids de la femelle</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Jack Russell Terrier</td><td colspan="2">5 à 8 kg</td></tr>
+          <tr><td>Cocker Spaniel</td><td colspan="2">12 à 16 kg</td></tr>
+          <tr><td>Beagle</td><td colspan="2">13 à 18 kg</td></tr>
+          <tr><td>Border Collie</td><td>16 à 23 kg</td><td>14 à 20 kg</td></tr>
+          <tr><td>Bouledogue Français</td><td colspan="2">8 à 14 kg</td></tr>
+          <tr><td>Shar Peï</td><td colspan="2">18 à 25 kg</td></tr>
+          <tr><td>Épagneul Breton</td><td colspan="2">13 à 18 kg</td></tr>
+        </tbody>
+      </table>
+
+    <h3>Races moyennes à grandes (20-45 kg)</h3>
+
+    <table>
+        <thead>
+          <tr><th>Race</th><th>Poids du mâle</th><th>Poids de la femelle</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Labrador Retriever</td><td>30 à 36 kg</td><td>25 à 32 kg</td></tr>
+          <tr><td>Golden Retriever</td><td>30 à 34 kg</td><td>25 à 32 kg</td></tr>
+          <tr><td>Berger Allemand</td><td>30 à 40 kg</td><td>22 à 32 kg</td></tr>
+          <tr><td>Husky Sibérien</td><td>20 à 27 kg</td><td>16 à 23 kg</td></tr>
+          <tr><td>Boxer</td><td>27 à 32 kg</td><td>25 à 32 kg</td></tr>
+          <tr><td>Pointer</td><td>25 à 34 kg</td><td>20 à 30 kg</td></tr>
+        </tbody>
+      </table>
+
+    <h3>Races géantes (45-90 kg)</h3>
+
+    <table>
+        <thead>
+          <tr><th>Race</th><th>Poids du mâle</th><th>Poids de la femelle</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Dogue Allemand</td><td>55 à 90 kg</td><td>45 à 60 kg</td></tr>
+          <tr><td>Saint-Bernard</td><td>65 à 85 kg</td><td>55 à 70 kg</td></tr>
+          <tr><td>Terre-Neuve</td><td>60 à 70 kg</td><td>45 à 55 kg</td></tr>
+          <tr><td>Mastiff Anglais</td><td>73 à 100 kg</td><td>55 à 77 kg</td></tr>
+          <tr><td>Léonberg</td><td>60 à 77 kg</td><td>45 à 60 kg</td></tr>
+        </tbody>
+      </table>
 
     <h2>Comprendre les standards de poids par race</h2>
 
@@ -30,56 +101,6 @@ const article = {
       <li><strong>Sexe :</strong> les mâles sont en général plus lourds que les femelles</li>
       <li><strong>Lignée :</strong> les lignées de travail sont souvent plus légères que les lignées d'exposition</li>
       <li><strong>Ossature et musculature :</strong> un chien très musclé peut dépasser la fourchette sans être en surpoids</li>
-    </ul>
-
-    <h2>Tableau complet du poids idéal par race</h2>
-
-    <p>Les fourchettes ci-dessous sont des repères pour des adultes. Quand le standard distingue mâles et femelles, les deux sont indiqués.</p>
-
-    <h3>Races toy et naines (1-10 kg)</h3>
-
-    <ul>
-      <li><strong>Chihuahua :</strong> 1,5-3 kg (mâles et femelles)</li>
-      <li><strong>Yorkshire Terrier :</strong> 2-3,5 kg</li>
-      <li><strong>Spitz Nain (Poméranien) :</strong> 1,8-3,5 kg</li>
-      <li><strong>Papillon :</strong> 3,5-5 kg</li>
-      <li><strong>Bichon Maltais :</strong> 3-4 kg</li>
-      <li><strong>Cavalier King Charles :</strong> 5,5-8 kg</li>
-      <li><strong>Carlin :</strong> 6,5-8,5 kg</li>
-      <li><strong>Shih Tzu :</strong> 4-7,5 kg</li>
-    </ul>
-
-    <h3>Petites et moyennes races (5-25 kg)</h3>
-
-    <ul>
-      <li><strong>Jack Russell Terrier :</strong> 5-8 kg</li>
-      <li><strong>Cocker Spaniel :</strong> 12-16 kg</li>
-      <li><strong>Beagle :</strong> 13-18 kg</li>
-      <li><strong>Border Collie :</strong> 14-20 kg (femelles), 16-23 kg (mâles)</li>
-      <li><strong>Bouledogue Français :</strong> 8-14 kg</li>
-      <li><strong>Shar Peï :</strong> 18-25 kg</li>
-      <li><strong>Épagneul Breton :</strong> 13-18 kg</li>
-    </ul>
-
-    <h3>Races moyennes à grandes (20-45 kg)</h3>
-
-    <ul>
-      <li><strong>Labrador Retriever :</strong> 25-32 kg (femelles), 30-36 kg (mâles)</li>
-      <li><strong>Golden Retriever :</strong> 25-32 kg (femelles), 30-34 kg (mâles)</li>
-      <li><strong>Berger Allemand :</strong> 22-32 kg (femelles), 30-40 kg (mâles)</li>
-      <li><strong>Husky Sibérien :</strong> 16-23 kg (femelles), 20-27 kg (mâles)</li>
-      <li><strong>Boxer :</strong> 25-32 kg (femelles), 27-32 kg (mâles)</li>
-      <li><strong>Pointer :</strong> 20-30 kg (femelles), 25-34 kg (mâles)</li>
-    </ul>
-
-    <h3>Races géantes (45-90 kg)</h3>
-
-    <ul>
-      <li><strong>Dogue Allemand :</strong> 45-60 kg (femelles), 55-90 kg (mâles)</li>
-      <li><strong>Saint-Bernard :</strong> 55-70 kg (femelles), 65-85 kg (mâles)</li>
-      <li><strong>Terre-Neuve :</strong> 45-55 kg (femelles), 60-70 kg (mâles)</li>
-      <li><strong>Mastiff Anglais :</strong> 55-77 kg (femelles), 73-100 kg (mâles)</li>
-      <li><strong>Léonberg :</strong> 45-60 kg (femelles), 60-77 kg (mâles)</li>
     </ul>
 
     <h2>Comment évaluer le poids idéal de ton chien</h2>
@@ -137,7 +158,7 @@ const article = {
 
     <p>Maintenir son chien au bon poids, c'est équilibrer ce qu'il mange et ce qu'il dépense. Dans la pratique, la ration pèse plus lourd que l'exercice : il est bien plus facile de donner trop de calories que de les faire brûler.</p>
 
-    <p>Rapportés au kilo, les besoins caloriques sont beaucoup plus élevés chez les petits chiens que chez les grands : environ 50 kcal par kilo et par jour pour un chien géant peu actif, plus du double pour un chien toy actif. Une ration se calcule donc au cas par cas.</p>
+    <p>Rapportés au kilo, les besoins caloriques sont beaucoup plus élevés chez les petits chiens que chez les grands : environ 50 kcal par kilo et par jour pour un chien géant peu actif, plus du double pour un chien toy actif. Une ration se calcule donc au cas par cas : <a href="/calculateur-ration-chien">notre calculateur de ration</a> le fait à partir du poids idéal de ton chien.</p>
 
     <h3>Adaptation nutritionnelle par race</h3>
 

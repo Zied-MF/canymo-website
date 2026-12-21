@@ -16,7 +16,7 @@ const article = {
 
     <h2>Tableau des poids du chien par race</h2>
 
-    <p>Les fourchettes ci-dessous sont des repères pour des adultes. Quand le standard distingue mâles et femelles, les deux poids sont indiqués ; sinon, une seule fourchette vaut pour les deux.</p>
+    <p>Les fourchettes ci-dessous sont des repères pour des adultes. Quand le standard distingue mâles et femelles, les deux poids sont indiqués ; sinon, la même fourchette vaut pour les deux.</p>
 
     <h3>Races toy et naines (1-10 kg)</h3>
 
@@ -25,14 +25,14 @@ const article = {
           <tr><th>Race</th><th>Poids du mâle</th><th>Poids de la femelle</th></tr>
         </thead>
         <tbody>
-          <tr><td>Chihuahua</td><td colspan="2">1,5 à 3 kg</td></tr>
-          <tr><td>Yorkshire Terrier</td><td colspan="2">2 à 3,5 kg</td></tr>
-          <tr><td>Spitz Nain (Poméranien)</td><td colspan="2">1,8 à 3,5 kg</td></tr>
-          <tr><td>Papillon</td><td colspan="2">3,5 à 5 kg</td></tr>
-          <tr><td>Bichon Maltais</td><td colspan="2">3 à 4 kg</td></tr>
-          <tr><td>Cavalier King Charles</td><td colspan="2">5,5 à 8 kg</td></tr>
-          <tr><td>Carlin</td><td colspan="2">6,5 à 8,5 kg</td></tr>
-          <tr><td>Shih Tzu</td><td colspan="2">4 à 7,5 kg</td></tr>
+          <tr><td>Chihuahua</td><td>1,5 à 3 kg</td><td>1,5 à 3 kg</td></tr>
+          <tr><td>Yorkshire Terrier</td><td>2 à 3,5 kg</td><td>2 à 3,5 kg</td></tr>
+          <tr><td>Spitz Nain (Poméranien)</td><td>1,8 à 3,5 kg</td><td>1,8 à 3,5 kg</td></tr>
+          <tr><td>Papillon</td><td>3,5 à 5 kg</td><td>3,5 à 5 kg</td></tr>
+          <tr><td>Bichon Maltais</td><td>3 à 4 kg</td><td>3 à 4 kg</td></tr>
+          <tr><td>Cavalier King Charles</td><td>5,5 à 8 kg</td><td>5,5 à 8 kg</td></tr>
+          <tr><td>Carlin</td><td>6,5 à 8,5 kg</td><td>6,5 à 8,5 kg</td></tr>
+          <tr><td>Shih Tzu</td><td>4 à 7,5 kg</td><td>4 à 7,5 kg</td></tr>
         </tbody>
       </table>
 
@@ -43,13 +43,13 @@ const article = {
           <tr><th>Race</th><th>Poids du mâle</th><th>Poids de la femelle</th></tr>
         </thead>
         <tbody>
-          <tr><td>Jack Russell Terrier</td><td colspan="2">5 à 8 kg</td></tr>
-          <tr><td>Cocker Spaniel</td><td colspan="2">12 à 16 kg</td></tr>
-          <tr><td>Beagle</td><td colspan="2">13 à 18 kg</td></tr>
+          <tr><td>Jack Russell Terrier</td><td>5 à 8 kg</td><td>5 à 8 kg</td></tr>
+          <tr><td>Cocker Spaniel</td><td>12 à 16 kg</td><td>12 à 16 kg</td></tr>
+          <tr><td>Beagle</td><td>13 à 18 kg</td><td>13 à 18 kg</td></tr>
           <tr><td>Border Collie</td><td>16 à 23 kg</td><td>14 à 20 kg</td></tr>
-          <tr><td>Bouledogue Français</td><td colspan="2">8 à 14 kg</td></tr>
-          <tr><td>Shar Peï</td><td colspan="2">18 à 25 kg</td></tr>
-          <tr><td>Épagneul Breton</td><td colspan="2">13 à 18 kg</td></tr>
+          <tr><td>Bouledogue Français</td><td>8 à 14 kg</td><td>8 à 14 kg</td></tr>
+          <tr><td>Shar Peï</td><td>18 à 25 kg</td><td>18 à 25 kg</td></tr>
+          <tr><td>Épagneul Breton</td><td>13 à 18 kg</td><td>13 à 18 kg</td></tr>
         </tbody>
       </table>
 

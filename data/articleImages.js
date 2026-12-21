@@ -4,6 +4,9 @@
 // `position` = CSS object-position, to keep the dog in frame when cropped.
 
 const articleImages = {
+  'programme-sport-chien-planning-personnalise': {
+    alt: "Rottweiler en harnais marchant d'un bon pas en laisse aux côtés de son maître, au bord de l'eau",
+  },
   'surpoids-chien-dangers': {
     alt: "Chien blanc trapu et enveloppé, debout sur le sol d'un marché",
   },

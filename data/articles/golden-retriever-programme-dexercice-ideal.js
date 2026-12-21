@@ -142,7 +142,7 @@ const article = {
 
     <h3>Conditions météorologiques</h3>
 
-    <p>Les Golden Retrievers supportent mal les fortes chaleurs en raison de leur pelage dense. Au-dessus de 25°C, l'exercice doit être adapté.</p>
+    <p>Les Golden Retrievers supportent mal les <a href="/blog/chien-chaleur-ete-exercice-precautions">fortes chaleurs</a> en raison de leur pelage dense. Au-dessus de 25°C, l'exercice doit être adapté.</p>
 
     <p>Les précautions incluent :</p>
     <ul>

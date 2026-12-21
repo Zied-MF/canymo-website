@@ -5,18 +5,18 @@ const article = {
   category: 'Santé',
   color: '#7a5c1e',
   excerpt: 'Pèse ton chien régulièrement pour repérer tôt une prise ou une perte de poids. Voici la méthode, le rythme et les repères concrets à suivre à la maison.',
-  contentHtml: '<p>Le suivi du poids de ton chien consiste à le peser à intervalles réguliers, dans les mêmes conditions, et à noter chaque résultat pour repérer les tendances. C’est l’un des moyens les plus simples de détecter tôt un surpoids, un amaigrissement anormal ou un problème de santé. Une pesée par mois suffit en général pour un chien adulte en bonne santé, davantage pour un chiot ou pendant un régime.</p>' +
+  contentHtml: '<p>Le suivi du poids de ton chien consiste à le peser à intervalles réguliers, dans les mêmes conditions, et à noter chaque résultat pour repérer les tendances. C’est l’un des moyens les plus simples de détecter tôt un surpoids, un <a href="/blog/chien-trop-maigre-causes-et-solutions">amaigrissement anormal</a> ou un problème de santé. Une pesée par mois suffit en général pour un chien adulte en bonne santé, davantage pour un chiot ou pendant un régime.</p>' +
   '<p>Tu n’as pas besoin de matériel sophistiqué : un pèse-personne, un carnet et un peu de régularité font l’essentiel. Dans cet article, tu vas voir pourquoi cette habitude compte, à quel rythme peser ton chien, comment t’y prendre selon sa taille et comment interpréter les variations sans paniquer. Un chiffre isolé dit peu de choses : c’est la courbe dans le temps qui t’apprend vraiment quelque chose.</p>' +
 
   '<h2>Pourquoi peser ton chien régulièrement</h2>' +
   '<p>Peser ton chien te permet de repérer une variation avant qu’elle ne se voie à l’œil nu. Le poil, surtout quand il est long ou épais, masque très bien les kilos en trop comme les kilos perdus.</p>' +
   '<p>Une pesée régulière te donne des repères objectifs, là où l’impression du quotidien est trompeuse. Voici ce qu’elle t’apporte concrètement :</p>' +
   '<ul>' +
-  '<li><strong>Détecter un surpoids tôt</strong>, quand il suffit souvent d’ajuster légèrement les rations ou l’activité.</li>' +
+  '<li><strong>Détecter un <a href="/blog/surpoids-chien-dangers">surpoids</a> tôt</strong>, quand il suffit souvent d’ajuster légèrement les rations ou l’activité.</li>' +
   '<li><strong>Repérer un amaigrissement</strong> qui peut être le signe d’un souci de santé.</li>' +
   '<li><strong>Adapter les repas</strong> à l’évolution réelle de ton chien, et non à une habitude ancienne.</li>' +
   '<li><strong>Suivre la croissance</strong> d’un chiot et vérifier qu’elle reste régulière.</li>' +
-  '<li><strong>Mesurer l’effet d’un régime</strong> ou d’une reprise d’activité.</li>' +
+  '<li><strong>Mesurer l’effet d’un <a href="/blog/faire-maigrir-son-chien-programme-8-semaines">régime</a></strong> ou d’une reprise d’activité.</li>' +
   '<li><strong>Informer ton vétérinaire</strong> avec des données fiables, d’autant que la dose de certains médicaments dépend du poids.</li>' +
   '</ul>' +
   '<p>Le surpoids n’est pas qu’une question d’apparence. Il est associé à un risque accru de problèmes articulaires, de difficultés à l’effort et de certaines maladies comme le diabète. À l’inverse, une perte de poids que tu n’as pas provoquée mérite toujours une attention particulière.</p>' +
@@ -24,7 +24,7 @@ const article = {
   '<h2>À quelle fréquence peser ton chien</h2>' +
   '<p>Le bon rythme dépend de l’âge et de la situation de ton chien. Plus il change vite, plus les pesées doivent être rapprochées.</p>' +
   '<h3>Chez le chiot</h3>' +
-  '<p>Pendant la croissance, une pesée par semaine est en général un bon rythme. Les chiots prennent du poids vite, et un ralentissement ou une stagnation se repère mieux avec des données rapprochées. Le poids adulte attendu varie beaucoup selon la race : demande à ton vétérinaire une courbe de croissance adaptée.</p>' +
+  '<p>Pendant la croissance, une pesée par semaine est en général un bon rythme. Les chiots prennent du poids vite, et un ralentissement ou une stagnation se repère mieux avec des données rapprochées. Le poids adulte attendu varie beaucoup <a href="/blog/poids-ideal-chien-race-tableau-complet">selon la race</a> : demande à ton vétérinaire une courbe de croissance adaptée.</p>' +
   '<h3>Chez le chien adulte</h3>' +
   '<p>Une pesée par mois convient à la plupart des adultes en bonne santé. Si ton chien est stérilisé, très gourmand ou issu d’une race qui prend facilement du poids, garde ce rythme sans le relâcher. La stérilisation modifie en général les besoins énergétiques, et les rations doivent parfois être revues.</p>' +
   '<h3>Chez le chien senior</h3>' +
@@ -49,7 +49,7 @@ const article = {
   '</ul>' +
 
   '<h2>Compléter la balance avec le score corporel</h2>' +
-  '<p>Le score de condition corporelle est une évaluation à la fois visuelle et tactile de la silhouette de ton chien. Il est souvent noté sur une échelle de 1 à 9, où un chien en forme se situe en général autour de 4 à 5.</p>' +
+  '<p>Le <a href="/blog/comment-savoir-si-mon-chien-est-en-surpoids-test-visuel">score de condition corporelle</a> est une évaluation à la fois visuelle et tactile de la silhouette de ton chien. Il est souvent noté sur une échelle de 1 à 9, où un chien en forme se situe en général autour de 4 à 5.</p>' +
   '<p>Ce repère est précieux, car une balance ne distingue pas la graisse du muscle. Deux chiens de même poids peuvent avoir une forme très différente. Voici les points à vérifier :</p>' +
   '<ul>' +
   '<li><strong>Les côtes :</strong> tu dois pouvoir les sentir sous les doigts, avec une fine couche de graisse, sans avoir à appuyer fort.</li>' +
@@ -60,7 +60,7 @@ const article = {
   '<p>Si tu ne sens plus du tout les côtes, ou au contraire si elles ressortent nettement, parles-en à ton vétérinaire. Il pourra te montrer le geste lors d’une consultation et t’aider à situer ton chien sur l’échelle.</p>' +
 
   '<h2>Tenir un carnet de suivi</h2>' +
-  '<p>Noter chaque pesée dans un carnet ou un tableur transforme des chiffres épars en information utile. En quelques mois, tu visualises la tendance et tu repères un changement qui t’aurait échappé.</p>' +
+  '<p>Noter chaque pesée dans un carnet, un tableur ou <a href="/blog/application-chien-sante-outils-suivi">une application pour chien</a> transforme des chiffres épars en information utile. En quelques mois, tu visualises la tendance et tu repères un changement qui t’aurait échappé.</p>' +
   '<p>Pour chaque pesée, tu peux inscrire :</p>' +
   '<ul>' +
   '<li>la date et le poids relevé ;</li>' +
@@ -73,7 +73,7 @@ const article = {
 
   '<h2>Interpréter les variations de poids</h2>' +
   '<p>Une variation ne devient significative que si elle se confirme sur plusieurs pesées. Le poids d’un chien fluctue légèrement d’un jour à l’autre selon son dernier repas, sa vessie ou son hydratation.</p>' +
-  '<p>Regarde donc la direction générale. Une hausse lente et continue indique en général que les apports dépassent les dépenses : revois les rations, les friandises et l’activité, sans réduire drastiquement. Une baisse progressive alors que tu n’as rien changé doit, elle, être expliquée.</p>' +
+  '<p>Regarde donc la direction générale. Une hausse lente et continue indique en général que les apports dépassent les dépenses : revois les <a href="/blog/quantite-croquettes-chien-calculer-ration">rations</a>, les friandises et l’activité, sans réduire drastiquement. Une baisse progressive alors que tu n’as rien changé doit, elle, être expliquée.</p>' +
   '<p>Consulte ton vétérinaire rapidement dans les situations suivantes :</p>' +
   '<ul>' +
   '<li>perte de poids que tu n’expliques pas, même si ton chien mange normalement ;</li>' +

@@ -20,7 +20,7 @@ const article = {
   '<li>un ventre creusé, parfois accompagné de selles anormales.</li>' +
   '</ul>' +
   '<h3>Utiliser la grille d’état corporel</h3>' +
-  '<p>Les vétérinaires évaluent l’état d’un chien avec une grille d’état corporel, en général notée sur 9, où le milieu de l’échelle correspond à un poids idéal. Ton vétérinaire peut te montrer comment te situer, et il pèsera ton chien pour suivre son évolution. Certaines races sont naturellement fines, comme le lévrier ou le whippet, ce qui ne signifie pas qu’elles sont en sous-poids.</p>' +
+  '<p>Les vétérinaires évaluent l’état d’un chien avec une grille d’état corporel, en général notée sur 9, où le milieu de l’échelle correspond à un <a href="/blog/poids-ideal-chien-race-tableau-complet">poids idéal</a>. Ton vétérinaire peut te montrer comment te situer, et il pèsera ton chien pour <a href="/blog/suivi-poids-chien-pourquoi-comment">suivre son évolution</a>. Certaines races sont naturellement fines, comme le lévrier ou le whippet, ce qui ne signifie pas qu’elles sont en sous-poids.</p>' +
 
   '<h2>Les causes les plus fréquentes d’un amaigrissement</h2>' +
   '<p>Un chien maigre souffre le plus souvent d’un déséquilibre entre ce qu’il mange et ce qu’il dépense, mais d’autres causes, plus médicales, sont fréquentes. Distinguer les deux est essentiel, car la solution n’est pas la même.</p>' +
@@ -34,7 +34,7 @@ const article = {
   '<p>Plusieurs affections provoquent une perte de poids malgré un appétit normal, voire augmenté. Les troubles digestifs chroniques, les problèmes hormonaux, certaines maladies du foie ou des reins, le diabète et les cancers en font partie. Seul un examen clinique, souvent complété par des analyses, permet de les identifier.</p>' +
   '<p>C’est pourquoi une maigreur qui s’installe sans raison apparente justifie toujours une consultation, avant toute modification de l’alimentation.</p>' +
   '<h3>Les problèmes dentaires et la douleur</h3>' +
-  '<p>Un chien qui a mal à la bouche mange moins, mâche mal ou laisse tomber ses croquettes. Tartre important, gencives enflammées, dent cassée ou abcès peuvent passer inaperçus tant que tu ne regardes pas sa bouche. Une douleur ailleurs dans le corps, par exemple articulaire, peut aussi réduire l’appétit.</p>' +
+  '<p>Un chien qui a mal à la bouche mange moins, mâche mal ou laisse tomber ses croquettes. Tartre important, gencives enflammées, dent cassée ou abcès peuvent passer inaperçus tant que tu ne regardes pas sa bouche. Une douleur ailleurs dans le corps, par exemple articulaire, peut aussi <a href="/blog/mon-chien-ne-mange-plus-causes-et-quand-sinquieter">réduire l’appétit</a>.</p>' +
   '<h3>Le stress et les changements de vie</h3>' +
   '<p>Un déménagement, l’arrivée d’un bébé ou d’un autre animal, une séparation ou un chenil peuvent faire baisser l’appétit. Certains chiens anxieux mangent mal quand l’ambiance est agitée. Dans ce cas, le calme et la régularité des repas comptent autant que la composition de la gamelle.</p>' +
 
@@ -54,7 +54,7 @@ const article = {
   '<h2>Comment aider ton chien à reprendre du poids</h2>' +
   '<p>La reprise de poids repose sur une ration plus riche en énergie, mieux répartie dans la journée, et sur une progression lente. Elle ne commence qu’une fois les causes médicales écartées ou prises en charge.</p>' +
   '<h3>Choisir une alimentation plus énergétique</h3>' +
-  '<p>Un aliment complet de qualité, riche en protéines et en graisses adaptées, apporte plus de calories à volume égal. Les gammes pour chiens actifs, ou certaines gammes de convalescence prescrites par le vétérinaire, sont parfois utiles. Évite de remplacer la ration par des restes de table, souvent déséquilibrés et mal tolérés.</p>' +
+  '<p>Un aliment complet de qualité, riche en protéines et en graisses adaptées, apporte plus de calories à volume égal. Les gammes pour chiens actifs, ou certaines gammes de convalescence prescrites par le vétérinaire, sont parfois utiles. Évite de remplacer la ration par des <a href="/blog/nutrition-chien-mythes">restes de table</a>, souvent déséquilibrés et mal tolérés.</p>' +
   '<p>Si tu préfères une ration ménagère ou crue, fais-la valider par un vétérinaire ou un spécialiste en nutrition. Un mélange mal équilibré risque d’aggraver les carences au lieu de les corriger.</p>' +
   '<h3>Fractionner les repas</h3>' +
   '<p>Répartir la ration en plusieurs petits repas facilite la digestion et stimule l’appétit des chiens qui boudent leur gamelle. En général, deux à trois repas par jour conviennent à un adulte, davantage pour un chiot. Garde des horaires réguliers et un endroit calme.</p>' +

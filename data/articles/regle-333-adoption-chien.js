@@ -160,7 +160,7 @@ const article = {
 
 <ul>
   <li>Agressivité envers les humains ou les autres animaux</li>
-  <li>Anxiété de séparation sévère (destruction, vocalises, automutilation)</li>
+  <li><a href="/blog/anxiete-separation-chien-solutions">Anxiété de séparation sévère</a> (destruction, vocalises, automutilation)</li>
   <li>Peurs paralysantes empêchant les sorties</li>
   <li>Comportements compulsifs (léchage excessif, tourner en rond)</li>
   <li>Absence totale de progrès malgré un environnement adapté</li>

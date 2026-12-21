@@ -102,9 +102,9 @@ const article = {
 
     <p><strong>Refais ce test chaque mois pour repérer tôt toute prise de poids.</strong> Cette surveillance régulière permet d'intervenir avant l'installation d'un surpoids significatif, moment où la perte de poids devient plus difficile.</p>
 
-    <p>Tiens un carnet de suivi avec photos et observations. Cette documentation objective aide à percevoir des évolutions graduelles que l'œil habituel pourrait manquer. De nombreux propriétaires sous-estiment l'embonpoint de leur compagnon par accoutumance visuelle.</p>
+    <p>Tiens un carnet de suivi (ou utilise <a href="/blog/application-chien-sante-outils-suivi">une application pour chien</a>) avec photos et observations. Cette documentation objective aide à percevoir des évolutions graduelles que l'œil habituel pourrait manquer. De nombreux propriétaires sous-estiment l'embonpoint de leur compagnon par accoutumance visuelle.</p>
 
-    <p>Associe cette surveillance à une pesée mensuelle si possible. La combinaison du test visuel et du contrôle pondéral offre une précision diagnostique optimale, particulièrement chez les races à pelage dense où l'observation seule peut être trompeuse.</p>
+    <p>Associe cette surveillance à une <a href="/blog/suivi-poids-chien-pourquoi-comment">pesée mensuelle</a> si possible. La combinaison du test visuel et du contrôle pondéral offre une précision diagnostique optimale, particulièrement chez les races à pelage dense où l'observation seule peut être trompeuse.</p>
 
     <h2>Questions fréquentes</h2>
 

@@ -27,7 +27,7 @@ const article = {
 '<p>Les fonctions les plus utiles sont une courbe de poids, des rappels personnalisables, un carnet de santé daté et des notes libres. Le reste relève du confort. Mieux vaut un outil simple que tu utilises vraiment qu’une application très complète que tu abandonnes après deux semaines.</p>' +
 
 '<h3>Courbe de poids et état corporel</h3>' +
-'<p>Le suivi du poids est la fonction la plus parlante pour la santé générale de ton chien. En général, une pesée par mois suffit pour un chien adulte, alors qu’un chiot en croissance se pèse plus souvent, selon les conseils de ton vétérinaire.</p>' +
+'<p>Le <a href="/blog/suivi-poids-chien-pourquoi-comment">suivi du poids</a> est la fonction la plus parlante pour la santé générale de ton chien. En général, une pesée par mois suffit pour un chien adulte, alors qu’un chiot en croissance se pèse plus souvent, selon les conseils de ton vétérinaire.</p>' +
 '<p>Certaines applications proposent aussi une note d’état corporel, souvent sur une échelle de 1 à 9 largement utilisée en clinique vétérinaire. Elle complète la balance, car deux chiens du même poids peuvent avoir une silhouette très différente. Une variation rapide ou inexpliquée du poids justifie toujours une consultation.</p>' +
 
 '<h3>Carnet de vaccination et rappels</h3>' +
@@ -35,12 +35,12 @@ const article = {
 '<p>Garde à l’esprit que l’application n’a pas de valeur officielle. Le carnet de santé papier ou le passeport reste le document de référence, notamment pour les voyages, les pensions et les formalités administratives.</p>' +
 
 '<h3>Alimentation et rationnement</h3>' +
-'<p>Noter ce que mange ton chien aide à garder une ration stable et à ne pas oublier les friandises, qui pèsent plus qu’on ne le pense dans le bilan de la journée. Certaines applis calculent une ration indicative, mais cette valeur doit toujours être validée par ton vétérinaire, car les besoins dépendent de l’âge, de la race, de l’activité et de l’état de santé.</p>' +
-'<p>Si tu changes d’aliment, l’historique te permet de relier une éventuelle modification des selles, du poids ou de l’appétit à cette transition. Une perte d’appétit qui dure ou qui survient brutalement mérite un avis vétérinaire, sans attendre.</p>' +
+'<p>Noter ce que mange ton chien aide à garder une ration stable et à ne pas oublier les <a href="/blog/friandises-pour-chien-lesquelles-choisir-sans-culpabiliser">friandises</a>, qui pèsent plus qu’on ne le pense dans le bilan de la journée. Certaines applis calculent une ration indicative, mais cette valeur doit toujours être validée par ton vétérinaire, car les besoins dépendent de l’âge, de la race, de l’activité et de l’état de santé.</p>' +
+'<p>Si tu changes d’aliment, l’historique te permet de relier une éventuelle modification des selles, du poids ou de l’appétit à cette transition. Une <a href="/blog/mon-chien-ne-mange-plus-causes-et-quand-sinquieter">perte d’appétit</a> qui dure ou qui survient brutalement mérite un avis vétérinaire, sans attendre.</p>' +
 
 '<h3>Activité et sorties</h3>' +
 '<p>Le suivi de l’activité te renseigne sur la régularité des sorties et sur les périodes où ton chien bouge moins. C’est un bon indicateur de forme, à condition de l’interpréter avec bon sens : la météo, l’âge ou une saison de chaleur expliquent souvent une baisse d’entrain.</p>' +
-'<p>En revanche, une réticence nouvelle à marcher, à sauter ou à monter les escaliers peut signaler une douleur. Dans ce cas, ne cherche pas à "compenser" avec des objectifs d’activité : parles-en à ton vétérinaire.</p>' +
+'<p>En revanche, une <a href="/blog/chien-qui-ne-veut-pas-marcher-causes-et-solutions">réticence nouvelle à marcher</a>, à sauter ou à monter les escaliers peut signaler une douleur. Dans ce cas, ne cherche pas à "compenser" avec des objectifs d’activité : parles-en à ton vétérinaire.</p>' +
 
 '<h3>Notes, photos et symptômes</h3>' +
 '<p>Un espace de notes libre est souvent la fonction la plus utile le jour où un problème apparaît. Tu y consignes la date d’un vomissement, d’une boiterie, d’une diarrhée ou d’une toux, avec une photo si nécessaire. En consultation, ces repères valent mieux que des souvenirs approximatifs.</p>' +

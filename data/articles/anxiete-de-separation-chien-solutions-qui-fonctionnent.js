@@ -21,7 +21,7 @@ const article = {
   '<li><strong>Retrouvailles exagérées</strong> : excitation intense, sauts, gémissements qui mettent du temps à retomber.</li>' +
   '</ul>' +
   '<h3>Ne pas confondre avec l’ennui ou un problème de santé</h3>' +
-  '<p>Un chien qui s’ennuie fait des bêtises, mais il reste en général détendu et se calme assez vite. Dans l’anxiété, la détresse est visible et ne cède pas facilement. Une caméra ou un simple enregistrement audio pendant ton absence permet de faire la différence.</p>' +
+  '<p>Un <a href="/blog/chien-qui-s-ennuie-7-signes-comment-y-remedier">chien qui s’ennuie</a> fait des bêtises, mais il reste en général détendu et se calme assez vite. Dans l’anxiété, la détresse est visible et ne cède pas facilement. Une caméra ou un simple enregistrement audio pendant ton absence permet de faire la différence.</p>' +
   '<p>Certains troubles médicaux peuvent aussi provoquer des accidents de propreté, de l’agitation ou des vocalises : infection urinaire, douleur, troubles digestifs, vieillissement cognitif. Si ces comportements sont récents ou brutaux, consulte d’abord ton vétérinaire.</p>' +
 
   '<h2>Pourquoi certains chiens supportent mal la solitude</h2>' +
@@ -30,7 +30,7 @@ const article = {
   '<ul>' +
   '<li>un apprentissage insuffisant de la solitude pendant le jeune âge ;</li>' +
   '<li>un passé d’abandon, de séjour en refuge ou de changements de foyer ;</li>' +
-  '<li>un bouleversement de routine : déménagement, reprise du travail après une longue période à la maison, arrivée d’un bébé, deuil dans la famille ;</li>' +
+  '<li>un bouleversement de <a href="/blog/routine-quotidienne-chien-importance-horaires">routine</a> : déménagement, reprise du travail après une longue période à la maison, arrivée d’un bébé, deuil dans la famille ;</li>' +
   '<li>un lien devenu très dépendant, où le chien ne quitte jamais son humain d’une semelle ;</li>' +
   '<li>le vieillissement, qui peut rendre certains chiens plus fragiles émotionnellement.</li>' +
   '</ul>' +
@@ -79,7 +79,7 @@ const article = {
 
   '<h2>Anxiété, appétit et poids : des liens à surveiller</h2>' +
   '<p>Le stress chronique peut modifier le comportement alimentaire de ton chien, et donc son poids. Certains chiens anxieux mangent moins, d’autres quémandent davantage ou deviennent plus sédentaires.</p>' +
-  '<p>Évite de compenser ton absence par des friandises en grande quantité : elles s’ajoutent vite à la ration quotidienne. Privilégie des jeux où une partie des croquettes habituelles sert de récompense. Une perte d’appétit persistante ou une variation de poids inexpliquée justifie un contrôle vétérinaire, car elle peut avoir une cause autre que l’anxiété.</p>' +
+  '<p>Évite de compenser ton absence par des <a href="/blog/friandises-pour-chien-lesquelles-choisir-sans-culpabiliser">friandises</a> en grande quantité : elles s’ajoutent vite à la ration quotidienne. Privilégie des jeux où une partie des croquettes habituelles sert de récompense. Une <a href="/blog/mon-chien-ne-mange-plus-causes-et-quand-sinquieter">perte d’appétit persistante</a> ou une variation de poids inexpliquée justifie un contrôle vétérinaire, car elle peut avoir une cause autre que l’anxiété.</p>' +
 
   '<h2>Questions fréquentes</h2>' +
   '<h3>Combien de temps faut-il pour améliorer la situation ?</h3>' +

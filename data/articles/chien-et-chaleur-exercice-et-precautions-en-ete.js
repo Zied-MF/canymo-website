@@ -17,7 +17,7 @@ const article = {
 '<h2>Quand sortir ton chien et quels moments éviter</h2>' +
 '<p>Les meilleurs moments pour sortir ton chien en été sont le début de matinée et la fin de soirée, quand le soleil est bas et que le sol a eu le temps de se rafraîchir. Évite le milieu de journée, même pour une courte balade.</p>' +
 '<h3>Adapter les horaires et la durée</h3>' +
-'<p>Une bonne habitude consiste à décaler tes sorties plutôt qu’à les supprimer. Une promenade principale à l’aube et une autre à la tombée de la nuit permettent de répartir l’effort. Entre les deux, une courte sortie pour les besoins suffit.</p>' +
+'<p>Une bonne habitude consiste à décaler tes sorties plutôt qu’à les supprimer. Une <a href="/blog/promener-son-chien-frequence-duree-erreurs-a-eviter">promenade principale</a> à l’aube et une autre à la tombée de la nuit permettent de répartir l’effort. Entre les deux, une courte sortie pour les besoins suffit.</p>' +
 '<ul>' +
 '<li>Raccourcis les balades les jours de forte chaleur, surtout si l’air est humide ou sans vent.</li>' +
 '<li>Choisis des parcours ombragés : sous-bois, bords de rivière, allées arborées.</li>' +
@@ -32,7 +32,7 @@ const article = {
 '<p>Quand il fait chaud, mieux vaut des activités calmes, courtes et rafraîchissantes qu’un effort intense et continu. Ton chien a toujours besoin de se dépenser, mais l’intensité doit baisser.</p>' +
 '<h3>Les activités bien adaptées</h3>' +
 '<ul>' +
-'<li><strong>La baignade</strong> : dans un cours d’eau calme ou un point d’eau autorisé, elle permet de se dépenser en douceur. Surveille toujours ton chien, et vérifie que l’eau est propre (méfie-toi des eaux stagnantes ou des algues).</li>' +
+'<li><strong>La <a href="/blog/natation-chien-bienfaits-precautions">baignade</a></strong> : dans un cours d’eau calme ou un point d’eau autorisé, elle permet de se dépenser en douceur. Surveille toujours ton chien, et vérifie que l’eau est propre (méfie-toi des eaux stagnantes ou des algues).</li>' +
 '<li><strong>Les jeux d’odorat</strong> : cacher des friandises dans l’herbe ou dans la maison fatigue le cerveau sans épuiser le corps.</li>' +
 '<li><strong>L’apprentissage de petits tours</strong> : quelques minutes d’entraînement à l’intérieur, dans une pièce fraîche, apportent une vraie stimulation.</li>' +
 '<li><strong>Les balades lentes à l’ombre</strong> : en laissant ton chien renifler à son rythme, tu limites l’effort.</li>' +
@@ -51,8 +51,8 @@ const article = {
 '<h2>Les chiens qui demandent une vigilance renforcée</h2>' +
 '<p>Certains chiens supportent nettement moins bien la chaleur et nécessitent des précautions supplémentaires, quelle que soit la saison estivale. Si ton chien fait partie de ces profils, réduis encore les sorties et parles-en à ton vétérinaire.</p>' +
 '<ul>' +
-'<li><strong>Les chiens à museau court</strong> (bouledogue, carlin, boxer, bouledogue français) : leurs voies respiratoires rendent le halètement moins efficace.</li>' +
-'<li><strong>Les chiens en surpoids</strong> : la graisse isole du froid comme du chaud, et l’effort leur demande plus d’énergie.</li>' +
+'<li><strong>Les chiens à museau court</strong> (bouledogue, carlin, boxer, <a href="/blog/bouledogue-francais-besoins-specifiques-precautions">bouledogue français</a>) : leurs voies respiratoires rendent le halètement moins efficace.</li>' +
+'<li><strong>Les <a href="/blog/surpoids-chien-dangers">chiens en surpoids</a></strong> : la graisse isole du froid comme du chaud, et l’effort leur demande plus d’énergie.</li>' +
 '<li><strong>Les chiots et les seniors</strong> : leur thermorégulation est moins fiable.</li>' +
 '<li><strong>Les chiens à poil dense ou foncé</strong> : ils emmagasinent davantage la chaleur au soleil.</li>' +
 '<li><strong>Les chiens souffrant d’un problème cardiaque, respiratoire ou rénal</strong> : leur organisme gère mal le stress thermique.</li>' +

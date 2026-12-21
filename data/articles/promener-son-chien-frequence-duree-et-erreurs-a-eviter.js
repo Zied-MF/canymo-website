@@ -70,7 +70,7 @@ const article = {
 
     <p>L'erreur la plus commune consiste à promener son chien aux heures les plus chaudes. Entre 11h et 16h en été, l'asphalte peut atteindre 60°C et brûler les coussinets. Teste toujours la température au sol avec ta main.</p>
 
-    <p>Beaucoup de propriétaires imposent un rythme inadapté à leur animal. Un chien qui halète excessivement, traîne la patte ou refuse d'avancer manifeste une fatigue qu'il faut respecter.</p>
+    <p>Beaucoup de propriétaires imposent un rythme inadapté à leur animal. Un chien qui halète excessivement, traîne la patte ou <a href="/blog/chien-qui-ne-veut-pas-marcher-causes-et-solutions">refuse d'avancer</a> manifeste une fatigue qu'il faut respecter.</p>
 
     <p>Avant un effort intense (course, jeu de balle), commence par 5 à 10 minutes de marche : comme nous, les chiens se blessent plus facilement à froid.</p>
 
@@ -154,7 +154,7 @@ const article = {
     <p>Les erreurs critiques incluent : promener aux heures chaudes (risque de brûlures), imposer un rythme inadapté (épuisement), utiliser un équipement mal ajusté (blessures), et ignorer les signaux de fatigue ou stress. Empêcher systématiquement ton chien de renifler prive aussi la promenade d'une bonne partie de son intérêt.</p>
 
     <h3>Comment savoir si mon chien est suffisamment promené ?</h3>
-    <p>Un chien correctement exercé présente un comportement calme mais alerte au retour, un appétit normal, un sommeil réparateur et de l'enthousiasme pour les sorties suivantes. À l'inverse, hyperactivité, comportements destructeurs, prise de poids ou apathie signalent un exercice insuffisant ou inadapté.</p>
+    <p>Un chien correctement exercé présente un comportement calme mais alerte au retour, un appétit normal, un sommeil réparateur et de l'enthousiasme pour les sorties suivantes. À l'inverse, <a href="/blog/chien-hyperactif-comment-calmer-naturellement">hyperactivité</a>, comportements destructeurs, prise de poids ou apathie signalent un exercice insuffisant ou inadapté.</p>
 
     <h2>Conclusion</h2>
 

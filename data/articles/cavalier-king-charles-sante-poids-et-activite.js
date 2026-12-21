@@ -66,7 +66,7 @@ const article = {
     
     <h3>Prévention de l'obésité</h3>
     
-    <p>Le Cavalier fait partie des races qui prennent facilement du poids : il est gourmand, sait réclamer, et vit souvent en appartement avec des sorties limitées.</p>
+    <p>Le Cavalier fait partie des races qui prennent facilement du poids : il est gourmand, sait réclamer, et vit souvent <a href="/blog/exercice-chien-appartement-rester-actif-sans-jardin">en appartement</a> avec des sorties limitées.</p>
     
     <p>La méthode de notation corporelle (Body Condition Score) permet d'évaluer objectivement l'état d'embonpoint. Un score de 3/5 correspond au poids idéal, avec les côtes facilement palpables sous une fine couche de graisse.</p>
     

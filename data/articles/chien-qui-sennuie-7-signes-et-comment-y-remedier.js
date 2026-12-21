@@ -20,7 +20,7 @@ const article = {
     <h3>1. Comportements destructeurs</h3>
     <p>Faute d'occupation, le chien s'en prend aux objets : il mâche les meubles, déchire les coussins ou gratte les portes, le plus souvent quand il est seul.</p>
     
-    <p>Les destructions n'ont pas toujours l'ennui pour cause : l'anxiété de séparation peut produire les mêmes dégâts (voir plus bas comment les distinguer). Les races de travail comme le Border Collie sont particulièrement concernées par l'ennui.</p>
+    <p>Les destructions n'ont pas toujours l'ennui pour cause : l'<a href="/blog/anxiete-separation-chien-solutions">anxiété de séparation</a> peut produire les mêmes dégâts (voir plus bas comment les distinguer). Les races de travail comme le Border Collie sont particulièrement concernées par l'ennui.</p>
 
     <h3>2. Aboiements et vocalises excessives</h3>
     <p>Un chien désœuvré aboie souvent sans raison apparente, même quand rien ne se passe dehors. Il cherche à attirer l'attention ou simplement à faire quelque chose.</p>
@@ -112,7 +112,7 @@ const article = {
     <h3>Adaptation aux besoins de race</h3>
     <p>Tiens compte de ce pour quoi sa race a été sélectionnée. Un chien de berger aime les activités de conduite et d'obéissance, un chien de chasse les exercices de pistage, et un chien de traîneau l'effort d'endurance.</p>
     
-    <p>Recherche des activités spécialisées comme l'agility, le canicross ou le travail de flair selon les prédispositions naturelles de ton animal.</p>
+    <p>Recherche des activités spécialisées comme l'agility, le <a href="/blog/canicross-debutant-comment-commencer-courir-avec-son-chien">canicross</a> ou le travail de flair selon les prédispositions naturelles de ton animal.</p>
 
     <h2>Erreurs courantes à éviter</h2>
     

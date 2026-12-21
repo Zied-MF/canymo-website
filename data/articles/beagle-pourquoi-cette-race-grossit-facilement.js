@@ -1,18 +1,41 @@
 const article = {
 slug: 'beagle-surpoids-pourquoi-cette-race-grossit-facilement',
   category: 'Race',
-title: "Beagle en surpoids : pourquoi cette race grossit facilement et comment l'éviter",
-seoTitle: "Beagle en surpoids : pourquoi il grossit et comment l'éviter",
+title: "Beagle obèse ou en surpoids : pourquoi cette race grossit et comment l'aider",
+seoTitle: "Beagle obèse : signes, causes et ration pour maigrir",
 date: '19 avril 2026',
-updated: '2026-12-05',
+updated: '2026-12-21',
 color: '#7a5c1e',
-excerpt: 'Pourquoi le Beagle prend-il si facilement du poids ? Causes génétiques et comportementales, et solutions pour garder ton chien à son poids idéal.',
+excerpt: 'Ton beagle est obèse ou un peu trop rond ? Les seuils à connaître, un tableau de ration selon son poids idéal et les solutions pour le faire maigrir.',
 contentHtml: `
+<p>Un <strong>beagle est obèse</strong> quand il dépasse son poids idéal d'environ 20 % : par exemple 14,4 kg pour un chien qui devrait en peser 12. C'est très courant, puisque 24 % des beagles suivis en clinique vétérinaire au Royaume-Uni sont obèses (<a href="https://link.springer.com/article/10.1186/s40575-024-00140-9">étude VetCompass, 2025</a>), et cela se corrige avec une ration calculée sur son poids idéal.</p>
+
 <p>Le <strong>surpoids chez le Beagle</strong> est un grand classique en consultation : la race figure régulièrement parmi celles que les études vétérinaires identifient comme prédisposées à l'obésité. Ce n'est pas une fatalité, mais le résultat d'un mélange de génétique, de comportement et de mode de vie.</p>
 
 <p>Le Beagle a été sélectionné pendant des siècles pour chasser en meute en suivant une piste au flair, avec une endurance et une motivation pour la nourriture hors normes. Placé dans un appartement avec deux sorties par jour, ce chien taillé pour courir des heures prend facilement du poids.</p>
 
 <p>Comprendre les mécanismes qui prédisposent ton Beagle à l'obésité est essentiel pour préserver sa santé et son espérance de vie. Chez le chien en général, le surpoids peut coûter jusqu'à 2 ans et demi d'espérance de vie (étude de l'Université de Liverpool, 2019), sans compter les problèmes articulaires et respiratoires qui altèrent sa qualité de vie.</p>
+
+<h2>Beagle obèse : à partir de quel poids, et quelle ration ?</h2>
+
+<p>Aucun standard de race ne fixe de poids pour le beagle : le poids idéal dépend du gabarit de ton chien, et c'est ton vétérinaire qui le confirme. Une fois ce poids connu, ce tableau te donne le seuil d'obésité et la ration de départ pour le faire maigrir, en calories et en grammes de croquettes.</p>
+
+<table>
+<thead>
+<tr><th>Poids idéal</th><th>Obèse dès</th><th>Ration par jour</th></tr>
+</thead>
+<tbody>
+<tr><td>10 kg</td><td>12 kg</td><td>390 kcal (110 g)</td></tr>
+<tr><td>12 kg</td><td>14,4 kg</td><td>450 kcal (125 g)</td></tr>
+<tr><td>14 kg</td><td>16,8 kg</td><td>510 kcal (140 g)</td></tr>
+<tr><td>16 kg</td><td>19,2 kg</td><td>560 kcal (155 g)</td></tr>
+<tr><td>18 kg</td><td>21,6 kg</td><td>610 kcal (170 g)</td></tr>
+</tbody>
+</table>
+
+<p>Le calcul : 70 × poids idéal<sup>0,75</sup>, soit le besoin énergétique au repos, avec des croquettes à 360 kcal pour 100 g et sans friandise. Regarde la valeur énergétique sur ton paquet, puis refais le calcul avec <a href="/calculateur-ration-chien">notre calculateur de ration</a>. C'est un point de départ, à valider avec ton vétérinaire avant tout régime.</p>
+
+<p>Pas de balance sous la main ? Les côtes difficiles à sentir et la taille effacée vue de dessus sont les premiers signes : le <a href="/blog/comment-savoir-si-mon-chien-est-en-surpoids-test-visuel">test visuel du surpoids</a> prend deux minutes. Si le diagnostic se confirme, suis le <a href="/blog/faire-maigrir-son-chien-programme-8-semaines">programme pour faire maigrir ton chien</a> étape par étape.</p>
 
 <h2>Les causes génétiques du surpoids chez le beagle</h2>
 
@@ -134,6 +157,13 @@ contentHtml: `
 <p>La prévention reste l'approche la plus efficace, nécessitant une vigilance constante dès le plus jeune âge. L'adaptation de l'environnement alimentaire, la mise en place d'un programme d'exercice structuré et le choix d'une alimentation appropriée constituent les piliers d'une gestion réussie du poids chez le Beagle.</p>
 
 <p>Si ton Beagle est déjà en surpoids, ton vétérinaire peut calculer avec toi une ration précise et un objectif de perte de poids réaliste.</p>
+
+<h2>Sources</h2>
+
+<ul>
+<li><a href="https://link.springer.com/article/10.1186/s40575-024-00140-9">O'Neill et al., 2025, Companion Animal Health and Genetics</a> : étude VetCompass sur la santé des beagles au Royaume-Uni (part de chiens obèses)</li>
+<li><a href="https://www.fci.be/Nomenclature/Standards/161g06-fr.pdf">Standard FCI n° 161, Beagle</a> : taille de la race, sans poids fixé</li>
+</ul>
 `
 };
 

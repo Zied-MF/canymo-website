@@ -18,18 +18,18 @@ contentHtml: `
 
 <h2>Beagle obèse : à partir de quel poids, et quelle ration ?</h2>
 
-<p>Aucun standard de race ne fixe de poids pour le beagle : le poids idéal dépend du gabarit de ton chien, et c'est ton vétérinaire qui le confirme. Une fois ce poids connu, ce tableau te donne le seuil d'obésité et la ration de départ pour une perte de poids.</p>
+<p>Aucun standard de race ne fixe de poids pour le beagle : le poids idéal dépend du gabarit de ton chien, et c'est ton vétérinaire qui le confirme. Une fois ce poids connu, ce tableau te donne le seuil d'obésité et la ration de départ pour le faire maigrir, en calories et en grammes de croquettes.</p>
 
 <table>
 <thead>
-<tr><th>Poids idéal</th><th>Obésité à partir de</th><th>Calories par jour pour maigrir</th><th>Croquettes par jour</th></tr>
+<tr><th>Poids idéal</th><th>Obèse dès</th><th>Ration par jour</th></tr>
 </thead>
 <tbody>
-<tr><td>10 kg</td><td>12 kg</td><td>390 kcal</td><td>110 g</td></tr>
-<tr><td>12 kg</td><td>14,4 kg</td><td>450 kcal</td><td>125 g</td></tr>
-<tr><td>14 kg</td><td>16,8 kg</td><td>510 kcal</td><td>140 g</td></tr>
-<tr><td>16 kg</td><td>19,2 kg</td><td>560 kcal</td><td>155 g</td></tr>
-<tr><td>18 kg</td><td>21,6 kg</td><td>610 kcal</td><td>170 g</td></tr>
+<tr><td>10 kg</td><td>12 kg</td><td>390 kcal (110 g)</td></tr>
+<tr><td>12 kg</td><td>14,4 kg</td><td>450 kcal (125 g)</td></tr>
+<tr><td>14 kg</td><td>16,8 kg</td><td>510 kcal (140 g)</td></tr>
+<tr><td>16 kg</td><td>19,2 kg</td><td>560 kcal (155 g)</td></tr>
+<tr><td>18 kg</td><td>21,6 kg</td><td>610 kcal (170 g)</td></tr>
 </tbody>
 </table>
 

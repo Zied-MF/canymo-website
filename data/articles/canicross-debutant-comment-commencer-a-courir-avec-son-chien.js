@@ -120,7 +120,7 @@ const article = {
 
     <h2>Sécurité et précautions importantes</h2>
 
-    <p>Ton chien ne te dira pas qu'il est en difficulté avant qu'il soit trop tard : c'est à toi de surveiller son état et la météo. Au-delà de 18-20 °C, le risque de coup de chaleur devient réel, surtout s'il fait humide.</p>
+    <p>Ton chien ne te dira pas qu'il est en difficulté avant qu'il soit trop tard : c'est à toi de surveiller son état et la météo. Au-delà de 18-20 °C, le risque de <a href="/blog/chien-chaleur-ete-exercice-precautions">coup de chaleur</a> devient réel, surtout s'il fait humide.</p>
 
     <p>La plupart des blessures viennent d'une progression trop rapide ou de signaux de fatigue ignorés.</p>
 

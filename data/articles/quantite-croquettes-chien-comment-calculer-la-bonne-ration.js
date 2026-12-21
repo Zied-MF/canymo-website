@@ -7,7 +7,7 @@ const article = {
   excerpt: 'Comment déterminer la quantité de croquettes de ton chien ? Poids, âge, activité, calories : voici la méthode pour ajuster sa ration au quotidien.',
   contentHtml: '' +
 '<p>La quantité de croquettes à donner à ton chien dépend avant tout de ses besoins énergétiques, c’est-à-dire de son poids idéal, de son âge, de son niveau d’activité et de la teneur en calories de son aliment. Le tableau imprimé au dos du sac donne un point de départ, mais il ne tient pas compte de la vie réelle de ton compagnon. Pour obtenir une ration juste, il faut estimer ses besoins en calories, les convertir en grammes, puis ajuster selon l’évolution de sa silhouette.</p>' +
-'<p>Cette méthode n’a rien de compliqué : elle demande une calculatrice, la balance de la cuisine et un peu d’observation. Dans cet article, tu verras comment passer des calories aux grammes, avec un exemple concret, comment adapter la portion selon l’âge, et comment vérifier que ton chien reçoit ni trop, ni trop peu. En cas de doute sur sa santé, ton vétérinaire reste le meilleur interlocuteur.</p>' +
+'<p>Cette méthode n’a rien de compliqué : elle demande une calculatrice, la balance de la cuisine et un peu d’observation. Pour aller plus vite, tu peux aussi utiliser <a href="/calculateur-ration-chien">notre calculateur de ration</a>. Dans cet article, tu verras comment passer des calories aux grammes, avec un exemple concret, comment adapter la portion selon l’âge, et comment vérifier que ton chien reçoit ni trop, ni trop peu. En cas de doute sur sa santé, ton vétérinaire reste le meilleur interlocuteur.</p>' +
 
 '<h2>Pourquoi le tableau de l’emballage ne suffit pas</h2>' +
 '<p>Le tableau de rationnement d’un sac de croquettes fournit une moyenne, pas une prescription. Il se base généralement sur le poids du chien, parfois sur son âge, sans connaître son mode de vie. Deux chiens de même poids peuvent pourtant avoir des besoins très différents.</p>' +
@@ -17,13 +17,13 @@ const article = {
 '<h2>Les facteurs qui font varier la ration</h2>' +
 '<p>Cinq éléments principaux modifient les besoins d’un chien : son poids idéal, son âge, son niveau d’activité, son statut (stérilisé ou non) et son état de santé. Les connaître permet de comprendre pourquoi une ration n’est jamais universelle.</p>' +
 '<h3>Poids idéal, âge et gabarit</h3>' +
-'<p>Le calcul se fait sur le poids idéal de ton chien, pas forcément sur son poids actuel. Si ton chien est en surpoids, se baser sur le chiffre de la balance entretiendrait le problème. Ton vétérinaire peut t’aider à estimer ce poids de référence.</p>' +
-'<p>L’âge compte aussi : un chiot a des besoins élevés par rapport à son poids, un adulte a des besoins stables, et un chien senior dépense souvent moins d’énergie. Les petites races ont par ailleurs un métabolisme plus rapide, kilo pour kilo, que les grandes races.</p>' +
+'<p>Le calcul se fait sur le <a href="/blog/poids-ideal-chien-race-tableau-complet">poids idéal de ton chien</a>, pas forcément sur son poids actuel. Si ton <a href="/blog/surpoids-chien-dangers">chien est en surpoids</a>, se baser sur le chiffre de la balance entretiendrait le problème. Ton vétérinaire peut t’aider à estimer ce poids de référence.</p>' +
+'<p>L’âge compte aussi : un chiot a des besoins élevés par rapport à son poids, un adulte a des besoins stables, et un <a href="/blog/chien-senior-adapter-exercice-alimentation-apres-7-ans">chien senior</a> dépense souvent moins d’énergie. Les petites races ont par ailleurs un métabolisme plus rapide, kilo pour kilo, que les grandes races.</p>' +
 '<h3>Activité et stérilisation</h3>' +
-'<p>Plus ton chien bouge, plus il a besoin de calories. Une promenade tranquille quotidienne n’a rien à voir avec une journée de travail, de canicross ou de randonnée. Pense à tenir compte de la saison, car l’activité varie parfois beaucoup entre l’été et l’hiver.</p>' +
+'<p>Plus ton chien bouge, plus il a besoin de calories. Une promenade tranquille quotidienne n’a rien à voir avec une journée de travail, de <a href="/blog/canicross-debutant-comment-commencer-courir-avec-son-chien">canicross</a> ou de randonnée. Pense à tenir compte de la saison, car l’activité varie parfois beaucoup entre l’été et l’hiver.</p>' +
 '<p>La stérilisation modifie le métabolisme et peut augmenter l’appétit, ce qui expose davantage au surpoids. Les besoins d’un chien stérilisé sont en général un peu inférieurs à ceux d’un chien non stérilisé. Surveille sa silhouette dans les mois qui suivent l’opération.</p>' +
 '<h3>Santé et tempérament</h3>' +
-'<p>Certaines maladies, des troubles digestifs ou un traitement peuvent modifier les besoins. Un chien très nerveux ou très calme n’aura pas non plus la même dépense d’énergie au quotidien. Si ton chien maigrit ou grossit sans raison apparente, consulte ton vétérinaire plutôt que de modifier seul la ration.</p>' +
+'<p>Certaines maladies, des troubles digestifs ou un traitement peuvent modifier les besoins. Un chien très nerveux ou très calme n’aura pas non plus la même dépense d’énergie au quotidien. Si ton <a href="/blog/chien-trop-maigre-causes-et-solutions">chien maigrit</a> ou grossit sans raison apparente, consulte ton vétérinaire plutôt que de modifier seul la ration.</p>' +
 
 '<h2>Calculer les besoins énergétiques de ton chien</h2>' +
 '<p>Pour calculer la ration, on estime d’abord les besoins en kilocalories par jour, puis on les divise par l’apport calorique des croquettes. Cette démarche s’appuie sur une formule largement utilisée en nutrition vétérinaire, qui donne une estimation et non une valeur exacte.</p>' +
@@ -71,7 +71,7 @@ const article = {
 '<p>Si ton chien grossit, réduis légèrement la ration, puis contrôle le poids après deux à quatre semaines. S’il maigrit sans raison apparente, ne te contente pas d’augmenter les portions : consulte ton vétérinaire pour écarter un problème de santé.</p>' +
 
 '<h2>Répartir les repas et compter les friandises</h2>' +
-'<p>La ration journalière se divise en général en deux repas, et tout ce que ton chien mange en plus doit être déduit de ce total. Les friandises, les restes et les récompenses d’éducation comptent dans le bilan calorique.</p>' +
+'<p>La ration journalière se divise en général en deux repas, et tout ce que ton chien mange en plus doit être déduit de ce total. Les <a href="/blog/friandises-pour-chien-lesquelles-choisir-sans-culpabiliser">friandises</a>, les restes et les récompenses d’éducation comptent dans le bilan calorique.</p>' +
 '<p>Les friandises ne devraient pas dépasser environ dix pour cent des calories quotidiennes, une valeur de repère couramment admise. Si tu utilises beaucoup de récompenses lors de l’éducation, retire simplement quelques croquettes du repas. Tu peux aussi utiliser une partie de la ration comme récompense, ce qui évite tout excès.</p>' +
 '<p>Quelques habitudes simples aident à garder la maîtrise de la ration :</p>' +
 '<ul>' +

@@ -149,7 +149,7 @@ const article = {
 
 <p><strong>Calculer la ration quotidienne :</strong></p>
 
-<p>Pour un chien en surpoids, la ration calorique quotidienne se calcule sur la base du poids cible, pas du poids actuel. Un chien au poids idéal a besoin d'environ 30 calories par kilogramme de poids corporel et par jour pour un chien peu actif, ou 40 calories pour un chien modérément actif.</p>
+<p>Pour un chien en surpoids, la <a href="/calculateur-ration-chien">ration calorique quotidienne</a> se calcule sur la base du poids cible, pas du poids actuel. Un chien au poids idéal a besoin d'environ 30 calories par kilogramme de poids corporel et par jour pour un chien peu actif, ou 40 calories pour un chien modérément actif.</p>
 
 <p><strong>Choisir une alimentation adaptée :</strong></p>
 
@@ -162,7 +162,7 @@ const article = {
 <p><strong>Modifier les habitudes alimentaires :</strong></p>
 
 <ul>
-  <li>Peser chaque ration à l'aide d'une balance de cuisine</li>
+  <li><a href="/blog/quantite-croquettes-chien-calculer-ration">Peser chaque ration</a> à l'aide d'une balance de cuisine</li>
   <li>Diviser la ration quotidienne en 2 ou 3 repas</li>
   <li>Utiliser une gamelle anti-glouton pour ralentir l'ingestion</li>
   <li>Supprimer les restes de table</li>

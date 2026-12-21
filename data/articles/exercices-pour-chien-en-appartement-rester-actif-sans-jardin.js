@@ -11,13 +11,13 @@ const article = {
 
 '<h2>Un chien en appartement a-t-il assez d’activité ?</h2>' +
 '<p>Oui, à condition que ses besoins soient couverts par des sorties quotidiennes et des activités complémentaires à la maison. Ce n’est pas la surface du logement qui décide, mais la façon dont tu organises ses journées. Un chien calme et de petit gabarit peut très bien s’épanouir dans un studio, alors qu’un chien très énergique demandera plus d’efforts de ta part.</p>' +
-'<p>Les besoins varient beaucoup selon la race, l’âge, le tempérament et l’état de santé. Un border collie ou un berger belge n’a rien à voir avec un bouledogue ou un cavalier king charles. Si tu hésites sur la quantité d’activité qui convient à ton chien, ton vétérinaire pourra t’orienter.</p>' +
+'<p>Les besoins varient beaucoup <a href="/blog/exercice-selon-race">selon la race</a>, l’âge, le tempérament et l’état de santé. Un border collie ou un berger belge n’a rien à voir avec un bouledogue ou un cavalier king charles. Si tu hésites sur la quantité d’activité qui convient à ton chien, ton vétérinaire pourra t’orienter.</p>' +
 '<p>L’activité joue aussi un rôle direct dans le contrôle du poids. Un chien qui bouge peu tout en recevant la même ration prend facilement des kilos, ce qui fatigue ses articulations et son cœur. Bouger tous les jours, même par petites séances, fait donc partie de sa santé au même titre que son alimentation.</p>' +
 
 '<h2>Les sorties : la base de l’activité quotidienne</h2>' +
-'<p>Sans jardin, les promenades deviennent le pilier de la dépense physique et de l’équilibre de ton chien. Elles ne servent pas seulement à faire ses besoins : elles lui permettent de marcher, de flairer, de découvrir et de se défouler. Mieux vaut plusieurs sorties de durées différentes qu’une seule balade expédiée.</p>' +
+'<p>Sans jardin, les <a href="/blog/promener-son-chien-frequence-duree-erreurs-a-eviter">promenades</a> deviennent le pilier de la dépense physique et de l’équilibre de ton chien. Elles ne servent pas seulement à faire ses besoins : elles lui permettent de marcher, de flairer, de découvrir et de se défouler. Mieux vaut plusieurs sorties de durées différentes qu’une seule balade expédiée.</p>' +
 '<h3>Varier les parcours et le rythme</h3>' +
-'<p>Un chien qui refait chaque jour le même tour de pâté de maisons s’ennuie vite. Change de quartier, passe par un parc, longe un cours d’eau ou emmène-le en lisière de forêt quand tu en as la possibilité. Chaque nouvel environnement lui apporte des odeurs, des sons et des surfaces différentes.</p>' +
+'<p>Un chien qui refait chaque jour le même tour de pâté de maisons <a href="/blog/chien-qui-s-ennuie-7-signes-comment-y-remedier">s’ennuie vite</a>. Change de quartier, passe par un parc, longe un cours d’eau ou emmène-le en lisière de forêt quand tu en as la possibilité. Chaque nouvel environnement lui apporte des odeurs, des sons et des surfaces différentes.</p>' +
 '<p>Alterne aussi les allures au cours d’une même sortie :</p>' +
 '<ul>' +
 '<li><strong>marche rapide</strong> pour entretenir sa condition physique ;</li>' +
@@ -42,7 +42,7 @@ const article = {
 '<p>Les escaliers d’un immeuble peuvent servir d’exercice, mais avec modération. Évite-les chez un chiot en pleine croissance, chez un chien âgé ou chez un chien qui a des problèmes articulaires, sauf avis contraire de ton vétérinaire.</p>' +
 
 '<h2>La stimulation mentale, un allié sous-estimé</h2>' +
-'<p>Faire réfléchir ton chien le fatigue souvent autant qu’une dépense physique, ce qui en fait un excellent complément en appartement. Quelques minutes de concentration peuvent l’apaiser et réduire son agitation. C’est particulièrement utile les jours de pluie ou quand tu manques de temps pour une longue balade.</p>' +
+'<p>Faire réfléchir ton chien le fatigue souvent autant qu’une dépense physique, ce qui en fait un excellent complément en appartement. Quelques minutes de concentration peuvent l’apaiser et <a href="/blog/chien-hyperactif-comment-calmer-naturellement">réduire son agitation</a>. C’est particulièrement utile les jours de pluie ou quand tu manques de temps pour une longue balade.</p>' +
 '<p>Voici des activités faciles à mettre en place :</p>' +
 '<ul>' +
 '<li><strong>Le tapis de fouille ou de léchage :</strong> la nourriture y est dispersée, et ton chien doit la chercher avec son museau ou sa langue.</li>' +
@@ -62,7 +62,7 @@ const article = {
 '<h3>Chien senior ou fragile</h3>' +
 '<p>Un chien âgé garde besoin de bouger, mais à un rythme plus doux. Multiplie les petites balades, évite les sols glissants et les sauts, et surveille sa façon de se lever ou de monter les marches. En cas de raideur, de boiterie ou de baisse d’énergie, consulte ton vétérinaire pour écarter un problème de santé.</p>' +
 '<h3>Chien en surpoids ou à museau court</h3>' +
-'<p>Un chien en surpoids doit reprendre l’activité progressivement, avec des marches régulières et courtes avant d’augmenter l’effort. Les chiens à museau court, comme le bouledogue ou le carlin, supportent mal la chaleur et les efforts intenses, car leur respiration est plus difficile. Dans les deux cas, un avis vétérinaire est précieux avant de démarrer un programme d’exercice.</p>' +
+'<p>Un <a href="/blog/surpoids-chien-dangers">chien en surpoids</a> doit reprendre l’activité progressivement, avec des marches régulières et courtes avant d’augmenter l’effort. Les chiens à museau court, comme le bouledogue ou le carlin, supportent mal <a href="/blog/chien-chaleur-ete-exercice-precautions">la chaleur</a> et les efforts intenses, car leur respiration est plus difficile. Dans les deux cas, un avis vétérinaire est précieux avant de démarrer un programme d’exercice.</p>' +
 
 '<h2>Exemple de journée type pour un chien en appartement</h2>' +
 '<p>Une bonne journée alterne sorties, jeux et moments de repos, sans chercher à tout concentrer en une seule fois. Voici un modèle à adapter à ton emploi du temps et aux besoins de ton chien :</p>' +
@@ -84,7 +84,7 @@ const article = {
 '<li>comportements d’attention excessive envers toi ;</li>' +
 '<li>prise de poids progressive malgré une ration inchangée.</li>' +
 '</ul>' +
-'<p>Ces comportements peuvent aussi avoir une origine médicale, comme la douleur, un trouble hormonal ou une anxiété de séparation. Si ton chien change brusquement d’attitude, perd l’appétit, boite ou semble souffrir, consulte ton vétérinaire avant d’augmenter l’activité. Un éducateur canin peut ensuite t’aider à ajuster son quotidien.</p>' +
+'<p>Ces comportements peuvent aussi avoir une origine médicale, comme la douleur, un trouble hormonal ou une <a href="/blog/anxiete-separation-chien-solutions">anxiété de séparation</a>. Si ton chien change brusquement d’attitude, perd l’appétit, boite ou semble souffrir, consulte ton vétérinaire avant d’augmenter l’activité. Un éducateur canin peut ensuite t’aider à ajuster son quotidien.</p>' +
 
 '<h2>Questions fréquentes</h2>' +
 '<h3>Combien de sorties par jour faut-il pour un chien en appartement ?</h3>' +

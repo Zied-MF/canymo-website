@@ -8,7 +8,7 @@ const article = {
   excerpt:
     "Découvre le temps d'exercice quotidien adapté à chaque race de chien : besoins par catégorie, activités recommandées et signes de manque d'activité.",
   contentHtml: `
-<p>Le besoin d'exercice d'un chien varie de 30 minutes à plus de 2 heures par jour selon sa race. Un Bouledogue français nécessite environ 30 à 45 minutes d'activité quotidienne, tandis qu'un Border Collie a besoin de 90 à 120 minutes minimum pour rester équilibré.</p>
+<p>Le besoin d'exercice d'un chien varie de 30 minutes à plus de 2 heures par jour selon sa race. Un <a href="/blog/bouledogue-francais-besoins-specifiques-precautions">Bouledogue français</a> nécessite environ 30 à 45 minutes d'activité quotidienne, tandis qu'un Border Collie a besoin de 90 à 120 minutes minimum pour rester équilibré.</p>
 
 <p>Adapter l'exercice physique à la race de son chien est essentiel pour sa santé physique et mentale. Un chien sous-stimulé développe des troubles du comportement, tandis qu'un chien sur-sollicité risque des blessures articulaires. Ce guide détaille les besoins d'exercice par race et les activités adaptées à chaque profil.</p>
 
@@ -47,7 +47,7 @@ const article = {
 
 <h3>Races à faible besoin d'exercice (30 à 45 minutes)</h3>
 
-<p>Ces races sont adaptées à la vie en appartement et aux propriétaires peu sportifs. Elles nécessitent 2 à 3 sorties courtes par jour.</p>
+<p>Ces races sont adaptées à la <a href="/blog/exercice-chien-appartement-rester-actif-sans-jardin">vie en appartement</a> et aux propriétaires peu sportifs. Elles nécessitent 2 à 3 sorties courtes par jour.</p>
 
 <ul>
   <li><strong>Bouledogue français</strong> : 30 minutes, sensible à la chaleur</li>
@@ -227,7 +227,7 @@ const article = {
 
 <h3>Mon chien refuse de marcher, que faire ?</h3>
 
-<p>Un chien qui refuse de marcher peut avoir une douleur physique (articulation, coussinets), être anxieux (peur de l'environnement) ou simplement fatigué. Consulter un vétérinaire pour exclure une cause médicale. Si le chien est en bonne santé, commencer par des sorties très courtes dans un environnement calme et augmenter progressivement la durée.</p>
+<p>Un <a href="/blog/chien-qui-ne-veut-pas-marcher-causes-et-solutions">chien qui refuse de marcher</a> peut avoir une douleur physique (articulation, coussinets), être anxieux (peur de l'environnement) ou simplement fatigué. Consulter un vétérinaire pour exclure une cause médicale. Si le chien est en bonne santé, commencer par des sorties très courtes dans un environnement calme et augmenter progressivement la durée.</p>
 
 <h3>La course à pied est-elle adaptée à tous les chiens ?</h3>
 

@@ -118,7 +118,7 @@ const article = {
     
     <p>Maintenir un exercice régulier reste indispensable à vie. Les chiens ayant été obèses conservent une prédisposition à reprendre du poids en cas de sédentarité. Une activité quotidienne de 45 minutes minimum prévient efficacement les récidives.</p>
     
-    <p>Pour <strong>faire maigrir son chien</strong>, il n'y a pas de recette miracle : une ration calculée et pesée, une activité qui augmente progressivement, des pesées régulières et un suivi vétérinaire. Avec de la régularité et de la patience, les résultats arrivent, et un chien au poids idéal vit plus longtemps et en meilleure forme.</p>
+    <p>Pour <strong>faire maigrir son chien</strong>, il n'y a pas de recette miracle : une <a href="/blog/quantite-croquettes-chien-calculer-ration">ration calculée et pesée</a>, une activité qui augmente progressivement, des pesées régulières et un suivi vétérinaire. Avec de la régularité et de la patience, les résultats arrivent, et un chien au poids idéal vit plus longtemps et en meilleure forme.</p>
   `
 };
 

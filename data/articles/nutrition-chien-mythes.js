@@ -189,7 +189,7 @@ const article = {
   <li><strong>Respecter 2 repas par jour</strong> : pour les chiens adultes, 3 à 4 pour les chiots</li>
   <li><strong>Éviter les changements brusques</strong> : transition alimentaire sur 7 à 10 jours</li>
   <li><strong>Fournir de l'eau fraîche en permanence</strong> : un chien boit 50 à 70 ml/kg/jour</li>
-  <li><strong>Peser son chien mensuellement</strong> : pour détecter les variations de poids</li>
+  <li><strong><a href="/blog/suivi-poids-chien-pourquoi-comment">Peser son chien mensuellement</a></strong> : pour détecter les variations de poids</li>
   <li><strong>Consulter un vétérinaire</strong> : en cas de doute sur l'alimentation adaptée</li>
 </ul>
 

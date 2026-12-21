@@ -126,6 +126,9 @@ const articleImages = {
     alt: "Chiot examiné par un vétérinaire qui pose un stéthoscope sur son flanc, sur une table d'examen",
     position: '25% 50%',
   },
+  'rpc-chien-calcul-rapport-protido-calorique': {
+    alt: "Cocker spaniel au pelage roux allongé sur un carrelage, à côté d'une gamelle en inox remplie de croquettes",
+  },
 }
 
 export function getArticleImage(slug) {

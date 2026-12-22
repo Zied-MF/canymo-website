@@ -24,7 +24,7 @@ const article = {
   '<h2>À quelle fréquence peser ton chien</h2>' +
   '<p>Le bon rythme dépend de l’âge et de la situation de ton chien. Plus il change vite, plus les pesées doivent être rapprochées.</p>' +
   '<h3>Chez le chiot</h3>' +
-  '<p>Pendant la croissance, une pesée par semaine est en général un bon rythme. Les chiots prennent du poids vite, et un ralentissement ou une stagnation se repère mieux avec des données rapprochées. Le poids adulte attendu varie beaucoup <a href="/blog/poids-ideal-chien-race-tableau-complet">selon la race</a> : demande à ton vétérinaire une courbe de croissance adaptée.</p>' +
+  '<p>Pendant la croissance, une pesée par semaine est en général un bon rythme. Les chiots prennent du poids vite, et un ralentissement ou une stagnation se repère mieux avec des données rapprochées. Le poids adulte attendu varie beaucoup <a href="/blog/poids-ideal-chien-race-tableau-complet">selon la race</a> : demande à ton vétérinaire une courbe de croissance adaptée. Pour une première idée, notre <a href="/outils/poids-adulte-chiot">estimation du poids adulte du chiot</a> part de son âge et de son poids actuel.</p>' +
   '<h3>Chez le chien adulte</h3>' +
   '<p>Une pesée par mois convient à la plupart des adultes en bonne santé. Si ton chien est stérilisé, très gourmand ou issu d’une race qui prend facilement du poids, garde ce rythme sans le relâcher. La stérilisation modifie en général les besoins énergétiques, et les rations doivent parfois être revues.</p>' +
   '<h3>Chez le chien senior</h3>' +

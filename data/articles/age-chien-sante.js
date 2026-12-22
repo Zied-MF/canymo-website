@@ -31,6 +31,8 @@ const article = {
   <li>Un chien de 10 ans équivaut à un humain de 68 ans</li>
 </ul>
 
+<p>Pour faire le calcul sans calculatrice, utilise notre <a href="/outils/age-chien-age-humain">calculateur de l'âge du chien en âge humain</a> : il donne aussi le repère de l'AVMA et l'étape de vie de ton chien.</p>
+
 <p>Cette formule s'applique principalement aux chiens de taille moyenne. Les petites races vieillissent plus lentement et les grandes races plus rapidement.</p>
 
 <h3>Tableau de correspondance âge chien / âge humain</h3>

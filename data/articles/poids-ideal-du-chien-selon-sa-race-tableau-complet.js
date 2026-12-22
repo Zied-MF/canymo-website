@@ -187,7 +187,7 @@ const article = {
 
     <h3>À quel âge mon chiot atteindra-t-il son poids adulte ?</h3>
 
-    <p>Les petites races atteignent leur poids adulte vers 8-12 mois, les races moyennes vers 12-15 mois, et les races géantes continuent de grandir jusqu'à 18-24 mois. Le poids se stabilise généralement 2-3 mois après l'arrêt de la croissance en taille. Surveille l'évolution avec des pesées mensuelles et ajuste l'alimentation selon les recommandations vétérinaires.</p>
+    <p>Les petites races atteignent leur poids adulte vers 8-12 mois, les races moyennes vers 12-15 mois, et les races géantes continuent de grandir jusqu'à 18-24 mois. Le poids se stabilise généralement 2-3 mois après l'arrêt de la croissance en taille. Surveille l'évolution avec des pesées mensuelles et ajuste l'alimentation selon les recommandations vétérinaires. Pour une première estimation à partir de son âge et de son poids, essaie notre <a href="/outils/poids-adulte-chiot">calculateur du poids adulte du chiot</a>.</p>
 
     <h3>Mon chien âgé a pris du poids, dois-je m'inquiéter ?</h3>
 

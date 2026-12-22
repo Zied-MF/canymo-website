@@ -32,6 +32,8 @@ export default function Footer() {
               <span className={styles.colTitle}>Produit</span>
               <Link href="/comment-ca-marche">Comment ça marche</Link>
               <Link href="/calculateur-ration-chien">Calculateur de ration</Link>
+              <Link href="/outils/age-chien-age-humain">Âge du chien en âge humain</Link>
+              <Link href="/outils/poids-adulte-chiot">Poids adulte du chiot</Link>
               <Link href="/faq">FAQ</Link>
             </div>
             <div className={styles.col}>
@@ -45,6 +47,7 @@ export default function Footer() {
               <Link href="/blog">Blog</Link>
               <Link href="/races">Races de chiens</Link>
               <Link href="/aliments">Aliments autorisés ou toxiques</Link>
+              <Link href="/outils">Outils pour chien</Link>
               <Link href="/faq">FAQ</Link>
               <Link href="/contact">Contact</Link>
             </div>

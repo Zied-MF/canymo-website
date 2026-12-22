@@ -10,7 +10,7 @@ const article = {
   contentHtml: `
     <p>Ton fidèle compagnon a franchi le cap des 7 ans et entre officiellement dans la catégorie des chiens seniors. Ce passage ne se voit pas forcément au quotidien, mais son corps change : il récupère moins vite, ses articulations fatiguent et il brûle moins de calories. Beaucoup de propriétaires continuent pourtant à le nourrir et à le promener exactement comme avant.</p>
 
-    <p>L'âge senior commence généralement vers 7 ans pour les grandes races et vers 9-10 ans pour les petites. À partir de là, le métabolisme ralentit, les articulations deviennent plus sensibles et les besoins nutritionnels évoluent. Le lien entre poids et longévité est bien documenté : une étude de l'Université de Liverpool et du centre Waltham (2019), menée sur plus de 50 000 chiens, a montré que les chiens en surpoids vivaient jusqu'à 2 ans et demi de moins que ceux au poids idéal.</p>
+    <p>L'âge senior commence généralement vers 7 ans pour les grandes races et vers 9-10 ans pour les petites (pour situer le tien, convertis l'<a href="/outils/age-chien-age-humain">âge de ton chien en âge humain</a>). À partir de là, le métabolisme ralentit, les articulations deviennent plus sensibles et les besoins nutritionnels évoluent. Le lien entre poids et longévité est bien documenté : une étude de l'Université de Liverpool et du centre Waltham (2019), menée sur plus de 50 000 chiens, a montré que les chiens en surpoids vivaient jusqu'à 2 ans et demi de moins que ceux au poids idéal.</p>
 
     <p>Adapter l'exercice et l'alimentation d'un chien senior permet de limiter la prise de poids, de préserver sa mobilité et de garder son esprit actif. Voici comment s'y prendre, étape par étape.</p>
 

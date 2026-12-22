@@ -235,7 +235,7 @@ const article = {
 
 <h3>Combien de temps promener un chiot ?</h3>
 
-<p>La règle recommandée est de 5 minutes de promenade par mois d'âge du chiot, deux fois par jour. Un chiot de 3 mois peut donc faire 15 minutes de marche le matin et 15 minutes le soir. Cette limite protège les articulations en développement et prévient les lésions de croissance comme la dysplasie.</p>
+<p>La règle recommandée est de 5 minutes de promenade par mois d'âge du chiot, deux fois par jour. Un chiot de 3 mois peut donc faire 15 minutes de marche le matin et 15 minutes le soir. Cette limite protège les articulations en développement et prévient les lésions de croissance comme la dysplasie. Le <a href="/blog/promener-son-chien-frequence-duree-erreurs-a-eviter">tableau du temps de promenade du chiot</a> détaille la durée mois par mois.</p>
 
 <h2>Conclusion</h2>
 

@@ -4,7 +4,7 @@ const article = {
   title: "Promener son chien : guide complet sur la fréquence, durée et erreurs à éviter",
   seoTitle: "Promener son chien : fréquence, durée et erreurs à éviter",
   date: '17 avril 2026',
-  updated: '2026-12-05',
+  updated: '2026-12-22',
   color: '#7a5c1e',
   excerpt: 'Combien de fois et combien de temps promener ton chien selon sa race et son âge, et les erreurs courantes qui nuisent à son bien-être.',
   contentHtml: `
@@ -50,6 +50,28 @@ const article = {
     <p>Les chiens adultes actifs nécessitent 60-120 minutes d'exercice quotidien total. Cette durée se répartit en promenades de 20-45 minutes, complétées par des séances de jeu.</p>
 
     <p>Les chiens seniors ont encore besoin de 30 à 60 minutes d'activité quotidienne, fractionnée en sorties plus courtes pour ménager leurs articulations.</p>
+
+    <h3>Tableau du temps de promenade du chiot selon son âge</h3>
+
+    <p>Voici la règle des 5 minutes par mois d'âge, deux fois par jour, appliquée mois par mois. Elle porte sur l'exercice structuré, pas sur les courtes sorties pour la propreté.</p>
+
+    <table>
+      <thead>
+        <tr><th>Âge du chiot</th><th>Durée par sortie</th><th>Sorties structurées par jour</th><th>Total par jour</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>2 mois</td><td>10 min</td><td>2</td><td>20 min</td></tr>
+        <tr><td>3 mois</td><td>15 min</td><td>2</td><td>30 min</td></tr>
+        <tr><td>4 mois</td><td>20 min</td><td>2</td><td>40 min</td></tr>
+        <tr><td>5 mois</td><td>25 min</td><td>2</td><td>50 min</td></tr>
+        <tr><td>6 mois</td><td>30 min</td><td>2</td><td>60 min</td></tr>
+        <tr><td>8 mois</td><td>40 min</td><td>2</td><td>80 min</td></tr>
+        <tr><td>10 mois</td><td>50 min</td><td>2</td><td>100 min</td></tr>
+        <tr><td>12 mois</td><td>60 min</td><td>2</td><td>120 min</td></tr>
+      </tbody>
+    </table>
+
+    <p>Ce n'est qu'un repère. Si ton chiot traîne, s'assoit ou boite, raccourcis la sortie et parles-en à ton vétérinaire.</p>
 
     <h3>Répartition optimale de l'exercice</h3>
 
@@ -140,6 +162,9 @@ const article = {
     
 
     <h2>Questions fréquentes</h2>
+
+    <h3>Combien de temps promener un chiot ?</h3>
+    <p>Compte 5 minutes de promenade structurée par mois d'âge, deux fois par jour : 15 minutes matin et soir à 3 mois, 30 minutes à 6 mois. Le tableau plus haut donne la durée mois par mois.</p>
 
     <h3>Combien de fois par jour faut-il promener son chien ?</h3>
     <p>La fréquence idéale varie entre 2 à 4 sorties quotidiennes selon la race et l'âge. Les petits chiens nécessitent 2-3 sorties par jour, tandis que les grandes races actives demandent 3-4 sorties minimum. Les chiots ont besoin de 5-6 sorties courtes, et les chiens seniors de 2-3 promenades modérées.</p>

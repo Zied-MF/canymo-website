@@ -1,0 +1,493 @@
+.page {
+  padding-top: 80px;
+  background: var(--cream);
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.narrow {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.sectionTitle {
+  font-size: clamp(1.7rem, 3.4vw, 2.3rem);
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+/* ---- Réponse directe et méta ---- */
+.answerSection {
+  padding: 8px 0 40px;
+}
+
+.answer {
+  font-size: 1.1rem;
+  line-height: 1.85;
+  color: #2f4f3d;
+}
+
+.intro {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.intro p {
+  font-size: 1.05rem;
+  line-height: 1.85;
+  color: #3f5e4c;
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 22px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--green-medium);
+}
+
+.link,
+.prose a,
+.intro a {
+  color: var(--green-dark);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--gold);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+.link:hover,
+.prose a:hover,
+.intro a:hover {
+  color: var(--green-medium);
+}
+
+/* ---- Fiche d'identité ---- */
+.idCard {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  margin: 8px 0 0;
+}
+
+.idItem {
+  background: #fff;
+  border: 1px solid rgba(28, 61, 42, 0.08);
+  border-radius: 20px;
+  padding: 18px 20px;
+}
+
+.idItem dt {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--green-medium);
+  margin-bottom: 6px;
+}
+
+.idItem dd {
+  font-family: var(--font-fraunces), serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.idItem dd small {
+  display: block;
+  margin-top: 4px;
+  font-family: var(--font-dm-sans), sans-serif;
+  font-size: 0.8rem;
+  font-weight: 500;
+  opacity: 0.7;
+}
+
+/* ---- Sections de contenu ---- */
+.section {
+  padding: 36px 0;
+}
+
+.prose h2 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  margin-bottom: 16px;
+}
+
+.prose h3 {
+  font-size: 1.2rem;
+  margin: 26px 0 8px;
+}
+
+.prose p {
+  font-size: 1.02rem;
+  line-height: 1.8;
+  color: #3f5e4c;
+  margin-bottom: 14px;
+}
+
+.prose ul {
+  padding-left: 20px;
+  margin-bottom: 14px;
+  color: #3f5e4c;
+  line-height: 1.75;
+}
+
+.note {
+  font-size: 0.9rem !important;
+  opacity: 0.85;
+}
+
+.cite {
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+/* ---- Tableaux ---- */
+.tableWrap {
+  overflow-x: auto;
+  margin: 8px 0 16px;
+  border-radius: 20px;
+  border: 1px solid rgba(28, 61, 42, 0.08);
+  background: #fff;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+
+.table th {
+  text-align: left;
+  padding: 13px 16px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  background: var(--green-dark);
+  color: var(--cream);
+  white-space: nowrap;
+}
+
+.table td {
+  padding: 12px 16px;
+  color: #3f5e4c;
+  border-top: 1px solid rgba(28, 61, 42, 0.07);
+  vertical-align: top;
+}
+
+.table td a {
+  color: var(--green-dark);
+  font-weight: 600;
+}
+
+.rowHighlight td {
+  background: var(--green-light);
+  font-weight: 600;
+}
+
+.badge {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--gold);
+  color: var(--green-dark);
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ---- Maladies ---- */
+.diseases {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 0 !important;
+}
+
+.disease {
+  background: #fff;
+  border: 1px solid rgba(28, 61, 42, 0.08);
+  border-radius: 20px;
+  padding: 18px 22px;
+}
+
+.disease h3 {
+  margin: 0 0 6px;
+  font-size: 1.1rem;
+}
+
+.disease p {
+  margin: 0 0 6px;
+}
+
+.sources {
+  font-size: 0.88rem;
+  line-height: 1.7;
+}
+
+.sources li {
+  margin-bottom: 4px;
+  word-break: break-word;
+}
+
+/* ---- Cartes de races ---- */
+.cards {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+}
+
+.card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 24px;
+  border-radius: 24px;
+  background: #fff;
+  border: 1px solid rgba(28, 61, 42, 0.07);
+  color: var(--green-dark);
+  text-decoration: none;
+  transition: transform 0.45s var(--ease-out), box-shadow 0.45s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 24px 48px -24px rgba(28, 61, 42, 0.28);
+}
+
+.cardTag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--green-medium);
+}
+
+.cardName {
+  font-family: var(--font-fraunces), serif;
+  font-size: 1.3rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+.cardNameSm {
+  font-size: 1.1rem;
+  line-height: 1.35;
+}
+
+.cardFacts {
+  flex: 1;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  opacity: 0.75;
+}
+
+.cardCta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--green-medium);
+}
+
+/* ---- Filtres du hub ---- */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.filter {
+  padding: 9px 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(28, 61, 42, 0.18);
+  background: #fff;
+  color: var(--green-dark);
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.filter:hover {
+  border-color: var(--green-medium);
+}
+
+.filterActive {
+  background: var(--green-dark);
+  border-color: var(--green-dark);
+  color: var(--cream);
+}
+
+.count {
+  text-align: center;
+  font-size: 0.85rem;
+  opacity: 0.7;
+  margin-bottom: 18px;
+}
+
+.ctaSection {
+  padding: 32px 0 96px;
+}
+
+.cta {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background: linear-gradient(140deg, #1C3D2A 0%, #24503a 55%, #2D6444 100%);
+  border-radius: 36px;
+  padding: 64px 56px;
+  text-align: center;
+  color: var(--cream);
+  box-shadow: 0 40px 80px -40px rgba(28, 61, 42, 0.6);
+}
+
+.cta::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  width: 480px;
+  height: 480px;
+  top: -220px;
+  right: -120px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(201, 168, 76, 0.3) 0%, transparent 65%);
+}
+
+.ctaEyebrow {
+  color: var(--gold);
+  margin-bottom: 18px;
+}
+
+.cta h2 {
+  font-size: clamp(1.9rem, 4vw, 2.8rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  margin-bottom: 14px;
+}
+
+.cta h2 em {
+  display: block;
+  font-style: italic;
+  font-weight: 400;
+  color: var(--gold);
+}
+
+.cta p {
+  font-size: 1rem;
+  opacity: 0.72;
+  max-width: 480px;
+  margin: 0 auto 32px;
+  line-height: 1.7;
+}
+
+.ctaButtons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 640px) {
+  .cta {
+    padding: 44px 24px;
+    border-radius: 28px;
+  }
+
+  .table th,
+  .table td {
+    padding: 10px 12px;
+  }
+
+  .table th {
+    white-space: normal;
+  }
+}
+
+.table th.rowHead {
+  background: transparent;
+  color: var(--green-dark);
+  border-top: 1px solid rgba(28, 61, 42, 0.07);
+  white-space: normal;
+}
+
+/* ---- Verdict ---- */
+.verdict {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  margin-bottom: 14px;
+}
+
+.verdictDot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.alert {
+  border-radius: 20px;
+  padding: 20px 24px;
+  margin: 8px 0 18px;
+  background: #fbe1e1;
+  border: 1px solid rgba(161, 29, 29, 0.25);
+  color: #5c1414;
+}
+
+.alert strong {
+  color: #a11d1d;
+}
+
+.alert p {
+  color: inherit !important;
+  margin-bottom: 8px !important;
+}
+
+.alert ul {
+  color: inherit !important;
+  margin: 8px 0 0 !important;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0 !important;
+  list-style: none;
+}
+
+.chip {
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: #fff;
+  border: 1px solid rgba(28, 61, 42, 0.12);
+  font-size: 0.88rem;
+}

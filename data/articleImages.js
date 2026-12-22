@@ -132,6 +132,9 @@ const articleImages = {
   'rpc-chien-calcul-rapport-protido-calorique': {
     alt: "Cocker spaniel au pelage roux allongé sur un carrelage, à côté d'une gamelle en inox remplie de croquettes",
   },
+  'adoption-chien-demarches-budget-questions': {
+    alt: "Chien croisé blanc et fauve, langue pendante, assis dans l'herbe et regardant au loin",
+  },
 }
 
 export function getArticleImage(slug) {

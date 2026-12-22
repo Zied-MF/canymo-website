@@ -16,6 +16,13 @@ const H1 = 'Quel poids fera ton chiot adulte ? Calcul et tableau de croissance'
 const DESCRIPTION = 'Estime le poids adulte de ton chiot à partir de son âge et de son poids, avec les courbes de croissance publiées pour 12 races. Tableau du poids du chiot par mois et âge adulte selon la taille.'
 const TABLE_MONTHS = [2, 3, 4, 6, 9, 12]
 
+export const metadata = {
+  title: TITLE,
+  description: DESCRIPTION,
+  alternates: { canonical: URL },
+  openGraph: { type: 'website', title: H1, description: DESCRIPTION, url: URL, modifiedTime: OUTILS_UPDATED },
+}
+
 const lab = GROWTH_BREEDS.find((b) => b.key === 'labrador')
 const labShare12 = adultShare(lab, 12)
 

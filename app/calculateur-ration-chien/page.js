@@ -73,7 +73,7 @@ export default function CalculateurRationPage() {
       <StructuredData data={faqSchema} />
       <StructuredData data={appSchema} />
       <div style={{ paddingTop: 80, background: 'var(--cream)' }}>
-        <Breadcrumb items={[{ label: 'Accueil', href: '/' }, { label: 'Calculateur de ration', href: PATH }]} />
+        <Breadcrumb items={[{ label: 'Accueil', href: '/' }, { label: 'Outils', href: '/outils' }, { label: 'Calculateur de ration', href: PATH }]} />
         <PageHero
           eyebrow="Calculateur gratuit"
           title="La bonne ration,"

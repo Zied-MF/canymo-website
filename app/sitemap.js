@@ -6,6 +6,7 @@ import { RACES, RACES_UPDATED } from '@/data/races'
 import { racePath } from '@/lib/races'
 import { ALIMENTS, ALIMENTS_UPDATED } from '@/data/aliments'
 import { alimentPath } from '@/lib/aliments'
+import { OUTILS, OUTILS_PATH, OUTILS_UPDATED } from '@/lib/outils'
 
 const baseUrl = 'https://www.canymo.com'
 
@@ -95,5 +96,16 @@ export default function sitemap() {
     })),
   ]
 
-  return [...staticPages, ...hubPages, ...racePages, ...alimentPages, ...blogPages]
+  // Hub /outils et outils (le calculateur de ration est déjà dans les pages statiques)
+  const outilPages = [
+    { url: `${baseUrl}${OUTILS_PATH}`, lastModified: new Date(OUTILS_UPDATED), changeFrequency: 'monthly', priority: 0.8 },
+    ...OUTILS.filter((o) => o.href.startsWith(`${OUTILS_PATH}/`)).map((o) => ({
+      url: `${baseUrl}${o.href}`,
+      lastModified: new Date(OUTILS_UPDATED),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    })),
+  ]
+
+  return [...staticPages, ...hubPages, ...racePages, ...alimentPages, ...outilPages, ...blogPages]
 }

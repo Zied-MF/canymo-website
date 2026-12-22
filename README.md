@@ -78,3 +78,13 @@ Les fiches `/aliments/[aliment]` (« Mon chien peut-il manger… ? ») et le hub
 ### Liens automatiques vers les fiches aliments
 
 `lib/alimentLinks.js` fait de même pour les aliments : première mention de chaque aliment dans un article → lien vers `/aliments/…` (formes reconnues dans `ALIMENT_TERMS` ; « pomme » ne reconnaît pas « pomme de terre »). Chaque fiche aliment affiche le bloc « Articles qui en parlent » (6 au plus, masqué s'il n'y en a aucun). Ajoute une entrée dans `ALIMENT_TERMS` pour chaque nouvelle fiche aliment.
+
+### Outils (/outils)
+
+Le hub `/outils` et les outils `/outils/age-chien-age-humain` et `/outils/poids-adulte-chiot` sont générés depuis `lib/outils.js`, qui contient les données sourcées (`SOURCES`) et les calculs :
+
+- **Âge du chien en âge humain** : formule de Wang et al. (2020, Cell Systems), `16 × ln(âge) + 31`, à partir de 2 mois ; tableau AVMA pour un chien de taille moyenne (1 à 16 ans) ; âge senior selon la taille (AVMA) et étapes de vie (AAHA 2019).
+- **Poids adulte du chiot** : courbes logistiques de Hawthorne et al. (2004, Journal of Nutrition) pour 12 races. Poids adulte estimé = poids actuel ÷ part du poids adulte atteinte à l'âge du chiot, de 8 semaines à 18 mois.
+- Le calculateur de ration garde son URL `/calculateur-ration-chien` ; il est listé dans le hub et dans le menu « Outils ».
+
+Mets `OUTILS_UPDATED` à jour quand une méthode ou une donnée change (date visible, sitemap, données structurées).

@@ -4,6 +4,9 @@
 // `position` = CSS object-position, to keep the dog in frame when cropped.
 
 const articleImages = {
+  'antiparasitaire-chien-comprime-pipette-collier': {
+    alt: "Chiot au pelage roux assis sur un sol sablonneux, en train de se gratter l'oreille avec la patte arrière",
+  },
   'programme-sport-chien-planning-personnalise': {
     alt: "Rottweiler en harnais marchant d'un bon pas en laisse aux côtés de son maître, au bord de l'eau",
   },

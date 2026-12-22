@@ -61,7 +61,7 @@ Les fiches `/races/[race]` et le hub `/races` sont générés depuis `data/races
 
 ### Liens automatiques vers les fiches races
 
-`lib/raceLinks.js` ajoute, au rendu de chaque article, un lien vers la fiche à la **première mention** de chaque race (une fois par race et par article, jamais dans un titre ni dans un lien existant). Les formes reconnues (singulier, pluriel, nom long) sont dans `RACE_TERMS` : ajoute une entrée pour chaque nouvelle fiche. Le contenu des articles n'est pas modifié ; les nouveaux articles en profitent automatiquement.
+`lib/raceLinks.js` (moteur commun : `lib/autoLinks.js`) ajoute, au rendu de chaque article, un lien vers la fiche à la **première mention** de chaque race (une fois par race et par article, jamais dans un titre ni dans un lien existant). Les formes reconnues (singulier, pluriel, nom long) sont dans `RACE_TERMS` : ajoute une entrée pour chaque nouvelle fiche. Le contenu des articles n'est pas modifié ; les nouveaux articles en profitent automatiquement.
 
 Sur chaque fiche, le bloc « Articles sur le … » liste jusqu'à 6 articles qui citent la race : d'abord ceux dont le titre la nomme, puis ceux qui la citent le plus.
 
@@ -74,3 +74,7 @@ Les fiches `/aliments/[aliment]` (« Mon chien peut-il manger… ? ») et le hub
 - Chocolat : tableau des quantités dangereuses calculé avec les seuils (20 et 60 mg/kg) et les teneurs en méthylxanthines du Merck Veterinary Manual.
 - Chaque information a sa source (`url`) : ASPCA, Merck Veterinary Manual, Pet Poison Helpline, écoles vétérinaires, AKC, USDA. Un aliment sans source vétérinaire n'a pas de fiche.
 - Mets `ALIMENTS_UPDATED` à jour quand les données changent.
+
+### Liens automatiques vers les fiches aliments
+
+`lib/alimentLinks.js` fait de même pour les aliments : première mention de chaque aliment dans un article → lien vers `/aliments/…` (formes reconnues dans `ALIMENT_TERMS` ; « pomme » ne reconnaît pas « pomme de terre »). Chaque fiche aliment affiche le bloc « Articles qui en parlent » (6 au plus, masqué s'il n'y en a aucun). Ajoute une entrée dans `ALIMENT_TERMS` pour chaque nouvelle fiche aliment.

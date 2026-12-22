@@ -12,6 +12,7 @@ import {
   alimentSources, chocolateTable, directAnswer, doseTable, fmtNum, getAlimentBySlug, h1, isAllowed,
   relatedAliments, seoTitle,
 } from '@/lib/aliments'
+import { getAlimentArticles } from '@/lib/alimentLinks'
 import styles from '../aliments.module.css'
 
 const BASE_URL = 'https://www.canymo.com'
@@ -62,6 +63,7 @@ export default async function AlimentPage({ params }) {
   const faq = alimentFaq(a)
   const sources = alimentSources(a)
   const related = relatedAliments(a)
+  const alimentArticles = getAlimentArticles(a)
   const allowed = isAllowed(a)
   const doses = allowed ? doseTable(a) : null
   const choco = a.slug === 'chocolat' ? chocolateTable(a) : null
@@ -292,6 +294,27 @@ export default async function AlimentPage({ params }) {
                 Pour connaître les autres aliments dangereux, consulte notre <Link href={TOXIC_ARTICLE}>liste des aliments toxiques pour le chien</Link>.
               </p>
             )}
+          </div>
+        </section>
+      )}
+
+      {/* Articles qui en parlent */}
+      {alimentArticles.length > 0 && (
+        <section className={styles.section} aria-labelledby="articles">
+          <div className={styles.container}>
+            <h2 id="articles" className={`display ${styles.sectionTitle}`}>Articles qui <em>en parlent</em></h2>
+            <ul className={styles.cards}>
+              {alimentArticles.map((art) => (
+                <li key={art.slug}>
+                  <Link href={`/blog/${art.slug}`} className={styles.card}>
+                    <span className={styles.cardTag}>{art.category || 'Article'}</span>
+                    <span className={`${styles.cardName} ${styles.cardNameSm}`}>{frenchTypo(art.title)}</span>
+                    <span className={styles.cardFacts}>{art.excerpt}</span>
+                    <span className={styles.cardCta}>Lire l’article <ArrowIcon size={14} /></span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
       )}

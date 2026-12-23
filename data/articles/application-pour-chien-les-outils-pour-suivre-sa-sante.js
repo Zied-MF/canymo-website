@@ -31,7 +31,7 @@ const article = {
 '<p>Certaines applications proposent aussi une note d’état corporel, souvent sur une échelle de 1 à 9 largement utilisée en clinique vétérinaire. Elle complète la balance, car deux chiens du même poids peuvent avoir une silhouette très différente. Une variation rapide ou inexpliquée du poids justifie toujours une consultation.</p>' +
 
 '<h3>Carnet de vaccination et rappels</h3>' +
-'<p>Un bon outil enregistre chaque vaccin, vermifuge et traitement antiparasitaire, puis te prévient avant l’échéance. Les rythmes varient selon les produits, l’âge, le mode de vie et les recommandations de ton vétérinaire : il vaut donc mieux saisir toi-même les dates de rappel plutôt que de te fier à un calendrier générique.</p>' +
+'<p>Un bon outil enregistre chaque vaccin, vermifuge et <a href="/blog/antiparasitaire-chien-comprime-pipette-collier">traitement antiparasitaire</a>, puis te prévient avant l’échéance. Les rythmes varient selon les produits, l’âge, le mode de vie et les recommandations de ton vétérinaire : il vaut donc mieux saisir toi-même les dates de rappel plutôt que de te fier à un calendrier générique.</p>' +
 '<p>Garde à l’esprit que l’application n’a pas de valeur officielle. Le carnet de santé papier ou le passeport reste le document de référence, notamment pour les voyages, les pensions et les formalités administratives.</p>' +
 
 '<h3>Alimentation et rationnement</h3>' +

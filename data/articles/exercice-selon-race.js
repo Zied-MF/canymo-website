@@ -243,7 +243,7 @@ const article = {
 
 <p>L'âge du chien modifie également ses besoins : les chiots suivent la règle des 5 minutes par mois d'âge, tandis que les seniors nécessitent des activités à faible impact. Observer son chien permet d'ajuster l'exercice : un chien équilibré est calme en intérieur et actif en extérieur.</p>
 
-<p>Pour déterminer le programme d'exercice adapté à son chien, consulter un vétérinaire ou un éducateur canin qui évaluera sa condition physique et ses besoins spécifiques.</p>
+<p>Pour déterminer le programme d'exercice adapté à son chien, consulter un vétérinaire ou un éducateur canin qui évaluera sa condition physique et ses besoins spécifiques, puis s'appuyer sur un <a href="/blog/programme-sport-chien-planning-personnalise">programme sport personnalisé</a> semaine par semaine.</p>
   `,
 }
 

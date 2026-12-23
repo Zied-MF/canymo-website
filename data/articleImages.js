@@ -138,6 +138,10 @@ const articleImages = {
   'adoption-chien-demarches-budget-questions': {
     alt: "Chien croisé blanc et fauve, langue pendante, assis dans l'herbe et regardant au loin",
   },
+  'vermifuge-chien-quand-frequence-produits': {
+    alt: "Chiot gris aux yeux bleus debout sur une table d'examen, ausculté au stéthoscope par un vétérinaire",
+    position: '50% 65%',
+  },
 }
 
 export function getArticleImage(slug) {

@@ -143,7 +143,7 @@ const article = {
   <li>Rappel de vaccination</li>
   <li>Examen clinique complet</li>
   <li>Contrôle du poids</li>
-  <li>Renouvellement des antiparasitaires</li>
+  <li>Renouvellement des antiparasitaires (comment choisir entre <a href="/blog/antiparasitaire-chien-comprime-pipette-collier">comprimé, pipette ou collier antiparasitaire</a>)</li>
   <li>Évaluation de l'état dentaire</li>
 </ul>
 

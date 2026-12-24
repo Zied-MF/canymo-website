@@ -78,7 +78,7 @@ const article = {
     
     <p>Faire travailler son flair et sa tête fatigue un chien hyperactif au moins autant que l'exercice physique, et lui apprend à se concentrer.</p>
     
-    <p>Les jouets distributeurs de nourriture, les puzzles et la recherche d'objets cachés sont particulièrement efficaces : quelques minutes de flair suffisent souvent à calmer un chien excité.</p>
+    <p>Les jouets distributeurs de nourriture, les puzzles et la recherche d'objets cachés sont particulièrement efficaces : quelques minutes de flair suffisent souvent à calmer un chien excité. Pour commencer avec ce que tu as à la maison, pioche dans ces <a href="/blog/jeux-intelligence-chien-idees-sans-achat">jeux d'intelligence faits maison, classés du plus simple au plus difficile</a>.</p>
     
     <ul>
       <li>Kong fourré congelé : 20-30 minutes d'occupation</li>

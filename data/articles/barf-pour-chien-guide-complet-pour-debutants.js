@@ -88,7 +88,7 @@ const article = {
 
     <p>Le BARF présente des risques réels, qu'il faut connaître avant de se lancer. La contamination bactérienne constitue le principal danger, avec des pathogènes comme Salmonella ou E. coli potentiellement présents dans les viandes crues.</p>
 
-    <p>Plusieurs analyses d'aliments crus pour animaux, en Europe comme aux États-Unis, y ont retrouvé régulièrement ces bactéries. Le chien les tolère souvent sans symptôme, mais il peut les excréter dans ses selles et sa salive : le risque concerne alors toute la maison, en particulier les jeunes enfants, les personnes âgées, les femmes enceintes et les personnes immunodéprimées.</p>
+    <p>Plusieurs analyses d'aliments crus pour animaux, en Europe comme aux États-Unis, y ont retrouvé régulièrement ces bactéries. Le chien les tolère souvent sans symptôme, mais il peut les excréter dans ses selles et sa salive : le risque concerne alors toute la maison, en particulier les jeunes enfants, les personnes âgées, les femmes enceintes et les personnes immunodéprimées. La viande crue expose aussi aux parasites, notamment aux ténias : pour un chien qui mange de la viande ou des abats crus, l'<a href="https://www.esccap.fr/images/guides/guide1/guides-vermifugation-cn-ct-2023-vertF.pdf" target="_blank" rel="noopener">ESCCAP</a> conseille une analyse de selles tous les 2 à 3 mois ou un <a href="/blog/vermifuge-chien-quand-frequence-produits">vermifuge plus fréquent, toutes les 6 semaines</a>.</p>
 
     <p>Les déséquilibres nutritionnels sont l'autre risque majeur, notamment en calcium, en phosphore et en vitamines, quand la ration n'est pas bien formulée. Un suivi vétérinaire régulier avec analyses sanguines permet de détecter précocement tout déséquilibre.</p>
 

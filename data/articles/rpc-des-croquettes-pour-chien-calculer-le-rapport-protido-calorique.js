@@ -6,7 +6,7 @@ const article = {
   color: '#7a5c1e',
   excerpt: 'Le calcul du RPC pas à pas depuis l’étiquette, avec un exemple chiffré, trois croquettes comparées et la lecture du résultat pour un chien en surpoids.',
   contentHtml: '' +
-'<p>Le RPC d’une croquette pour chien se calcule en trois gestes. Tu lis le pourcentage de protéines et l’énergie métabolisable sur l’étiquette, tu divises l’un par l’autre, puis tu multiplies par 1 000. Le résultat s’exprime en grammes de protéines pour 1 000 kcal. Il compare mieux deux paquets que le seul pourcentage de protéines, parce qu’il tient compte de la densité énergétique de l’aliment.</p>' +
+'<p>Le RPC d’une croquette pour chien se calcule en trois gestes. Tu lis le pourcentage de protéines et l’énergie métabolisable sur l’étiquette, tu divises l’un par l’autre, puis tu multiplies par 1 000. Le résultat s’exprime en grammes de protéines pour 1 000 kcal. Il compare mieux deux paquets que le seul pourcentage de protéines, parce qu’il tient compte de la densité énergétique de l’aliment. Notre <a href="/comparateur/croquettes-chien">comparatif de croquettes pour chien</a> le calcule pour chaque référence, à partir des données du fabricant.</p>' +
 '<p>C’est surtout utile quand ton chien est en surpoids. Sa ration baisse, et il faut que ses protéines ne baissent pas avec elle. Dans cet article, tu pars de ton paquet et tu fais le calcul avec un exemple chiffré. Tu estimes aussi les glucides, puis tu compares trois étiquettes fictives. Les repères viennent de la FEDIAF, de l’AAHA et de thèses vétérinaires. Ce sont des ordres de grandeur : ton vétérinaire reste le mieux placé pour adapter l’alimentation de ton chien.</p>' +
 
 '<h2>Qu’est-ce que le RPC ?</h2>' +

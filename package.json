@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "croquettes:sql": "node scripts/croquettes-supabase.mjs"
   },
   "dependencies": {
     "motion": "^15.0.1",

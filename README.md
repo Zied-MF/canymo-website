@@ -88,3 +88,11 @@ Le hub `/outils` et les outils `/outils/age-chien-age-humain` et `/outils/poids-
 - Le calculateur de ration garde son URL `/calculateur-ration-chien` ; il est listé dans le hub et dans le menu « Outils ».
 
 Mets `OUTILS_UPDATED` à jour quand une méthode ou une donnée change (date visible, sitemap, données structurées).
+
+## Comparateur de croquettes (/comparateur)
+
+- Données : `data/croquettes.js` (une entrée par référence, chiffres relevés sur la fiche officielle du fabricant, lien `url` et date `checked`). Une référence n’est ajoutée que si la fiche donne la composition, protéines, matières grasses, cellulose, cendres et l’énergie métabolisable.
+- Logique : `lib/croquettes.js` (RPC, sélections, ration via `lib/ration.js`, textes et FAQ générés).
+- Pages : `/comparateur/croquettes-chien` (tableau filtrable), `/comparateur/croquettes-chien/[slug]` (sélections et fiches produit), `/comparateur/methodologie`. Une sélection n’a sa page qu’à partir de `MIN_SELECTION` références.
+- Liens marchands : Amazon seulement si `asin` est renseigné (vérifié sur amazon.fr) ; identifiant de suivi dans la variable d’environnement `AMAZON_PARTNER_TAG` (Vercel). Sans `asin`, lien vers la fiche officielle, sans affiliation.
+- Supabase : table `public.dog_foods` (migration `supabase/migrations/20261227120000_dog_foods.sql`), alimentée par `npm run croquettes:sql > import.sql`.

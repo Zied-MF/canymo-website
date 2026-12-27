@@ -7,6 +7,8 @@ import { racePath } from '@/lib/races'
 import { ALIMENTS, ALIMENTS_UPDATED } from '@/data/aliments'
 import { alimentPath } from '@/lib/aliments'
 import { OUTILS, OUTILS_PATH, OUTILS_UPDATED } from '@/lib/outils'
+import { CROQUETTES, CROQUETTES_UPDATED } from '@/data/croquettes'
+import { COMPARATEUR_PATH, METHODOLOGIE_PATH, SELECTIONS, productPath, selectionPath } from '@/lib/croquettes'
 
 const baseUrl = 'https://www.canymo.com'
 
@@ -107,5 +109,13 @@ export default function sitemap() {
     })),
   ]
 
-  return [...staticPages, ...hubPages, ...racePages, ...alimentPages, ...outilPages, ...blogPages]
+  // Comparateur de croquettes : page catégorie, sélections, fiches produit, méthodologie
+  const comparateurPages = [
+    { url: `${baseUrl}${COMPARATEUR_PATH}`, lastModified: new Date(CROQUETTES_UPDATED), changeFrequency: 'weekly', priority: 0.8 },
+    ...SELECTIONS.map((s) => ({ url: `${baseUrl}${selectionPath(s)}`, lastModified: new Date(CROQUETTES_UPDATED), changeFrequency: 'weekly', priority: 0.7 })),
+    ...CROQUETTES.map((p) => ({ url: `${baseUrl}${productPath(p)}`, lastModified: new Date(p.checked), changeFrequency: 'monthly', priority: 0.6 })),
+    { url: `${baseUrl}${METHODOLOGIE_PATH}`, lastModified: new Date(CROQUETTES_UPDATED), changeFrequency: 'yearly', priority: 0.4 },
+  ]
+
+  return [...staticPages, ...hubPages, ...racePages, ...alimentPages, ...outilPages, ...comparateurPages, ...blogPages]
 }

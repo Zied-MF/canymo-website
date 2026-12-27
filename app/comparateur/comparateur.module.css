@@ -1,0 +1,217 @@
+/* Comparateur de croquettes : compléments aux styles des fiches aliments (aliments.module.css). */
+
+.filterBar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 14px 18px;
+  padding: 20px 22px;
+  margin-bottom: 18px;
+  border-radius: 24px;
+  background: #fff;
+  border: 1px solid rgba(28, 61, 42, 0.08);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--green-medium);
+}
+
+.field select,
+.field input {
+  min-width: 150px;
+  padding: 9px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(28, 61, 42, 0.18);
+  background: var(--cream);
+  color: var(--green-dark);
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.needs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.needs legend {
+  width: 100%;
+  margin-bottom: 6px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--green-medium);
+}
+
+.need {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(28, 61, 42, 0.18);
+  background: #fff;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.need input {
+  accent-color: var(--green-dark);
+}
+
+.needActive {
+  background: var(--green-dark);
+  border-color: var(--green-dark);
+  color: var(--cream);
+}
+
+.count {
+  margin: 0 0 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--green-medium);
+}
+
+.resetBtn {
+  border: 0;
+  background: none;
+  padding: 0;
+  color: var(--green-dark);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.tableWrap {
+  overflow-x: auto;
+  border-radius: 20px;
+  border: 1px solid rgba(28, 61, 42, 0.08);
+  background: #fff;
+}
+
+.table {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+
+.caption {
+  caption-side: top;
+  padding: 14px 18px 0;
+  text-align: left;
+  font-size: 0.85rem;
+  color: #3f5e4c;
+}
+
+.table th,
+.table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid rgba(28, 61, 42, 0.07);
+  text-align: right;
+  vertical-align: top;
+}
+
+.table thead th {
+  background: var(--green-dark);
+  color: var(--cream);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+}
+
+.table th:first-child,
+.table td:first-child {
+  text-align: left;
+}
+
+.table tbody th {
+  font-weight: 600;
+  min-width: 260px;
+}
+
+.sortBtn {
+  border: 0;
+  background: none;
+  padding: 0;
+  color: inherit;
+  font: inherit;
+  text-transform: inherit;
+  letter-spacing: inherit;
+  cursor: pointer;
+}
+
+.productLink {
+  color: var(--green-dark);
+  text-decoration: underline;
+  text-decoration-color: rgba(28, 61, 42, 0.3);
+  text-underline-offset: 3px;
+}
+
+.rowMeta {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--green-medium);
+}
+
+.empty {
+  margin-top: 14px;
+  text-align: center;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+  margin: 8px 0 20px;
+}
+
+.widget {
+  margin: 12px 0 18px;
+  padding: 20px 22px;
+  border-radius: 24px;
+  background: #fff;
+  border: 1px solid rgba(28, 61, 42, 0.08);
+}
+
+.widgetFields {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 18px;
+}
+
+.widgetResult {
+  margin-top: 16px;
+  font-size: 1.05rem;
+}
+
+.buy {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 18px;
+  margin-top: 10px;
+}
+
+.ingredients {
+  font-size: 0.95rem;
+  line-height: 1.75;
+}

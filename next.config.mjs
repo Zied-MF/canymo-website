@@ -10,6 +10,8 @@ const nextConfig = {
     return [
       // Canymo est gratuit : l'ancienne page Tarifs renvoie vers la présentation de l'app
       { source: '/tarifs', destination: '/comment-ca-marche', permanent: true },
+      // Pas de page /comparateur seule : le comparateur de croquettes est la page d'entrée
+      { source: '/comparateur', destination: '/comparateur/croquettes-chien', permanent: false },
     ]
   },
   experimental: {

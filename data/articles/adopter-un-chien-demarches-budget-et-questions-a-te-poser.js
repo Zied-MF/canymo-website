@@ -96,7 +96,7 @@ const article = {
   '<li><strong>Adulte :</strong> son caractère est déjà visible. Les bénévoles du refuge te disent s’il supporte la solitude, les autres chiens, les enfants et la laisse.</li>' +
   '<li><strong>Senior :</strong> les frais d’adoption sont souvent réduits, mais prévois davantage de visites chez le vétérinaire.</li>' +
   '</ul>' +
-  '<p>Si tu hésites entre plusieurs profils, compare les besoins en exercice et en entretien sur nos pages pour <a href="/races">choisir une race</a>, puis vérifie les <a href="/blog/exercice-selon-race">besoins d’exercice</a> face à ton emploi du temps. Pour un chien croisé, fie-toi surtout au comportement observé au refuge. Va le rencontrer plusieurs fois, avec tous les membres du foyer.</p>' +
+  '<p>Si tu hésites entre plusieurs profils, compare les besoins en exercice et en entretien sur nos pages pour <a href="/races">choisir une race</a>, puis vérifie ses besoins d’exercice face à ton emploi du temps. Pour un chien croisé, fie-toi surtout au comportement observé au refuge. Va le rencontrer plusieurs fois, avec tous les membres du foyer.</p>' +
   '<p><em>Cas concrets :</em> si tu fais une heure de marche par jour, un chien adulte calme est plus réaliste qu’un jeune chien très énergique. Si tu cours trois fois par semaine, un chien sportif t’ira bien, à condition qu’il ait aussi des sorties tranquilles les autres jours.</p>' +
   '<h2>Les premiers jours</h2>' +
   '<p>Pendant les premiers jours, ton rôle est d’organiser l’arrivée et de rester calme. Le détail de l’adaptation se trouve dans notre article sur la <a href="/blog/regle-333-adoption-chien">règle du 3-3-3</a>.</p>' +
@@ -105,8 +105,8 @@ const article = {
   '<li><strong>Le jour J :</strong> garde le trajet court, laisse-le renifler et évite les visites.</li>' +
   '<li><strong>Le repas :</strong> demande au refuge ce qu’il mangeait et change d’aliment progressivement, plutôt que du jour au lendemain.</li>' +
   '<li><strong>Le poids :</strong> pèse-le dès les premiers jours pour avoir un point de départ, puis ajuste la ration avec ton vétérinaire.</li>' +
-  '<li><strong>Le rythme :</strong> fixe des horaires réguliers pour les repas et les sorties, comme dans une <a href="/blog/routine-quotidienne-chien-importance-horaires">routine quotidienne</a>.</li>' +
-  '<li><strong>La solitude :</strong> allonge les absences par petites étapes. Si ton chien hurle, détruit ou se met à trembler quand tu pars, consulte la page sur l’<a href="/blog/anxiete-separation-chien-solutions">anxiété de séparation</a>.</li>' +
+  '<li><strong>Le rythme :</strong> fixe des horaires réguliers pour les repas et les sorties, comme dans une routine quotidienne.</li>' +
+  '<li><strong>La solitude :</strong> allonge les absences par petites étapes. Si ton chien hurle, détruit ou se met à trembler quand tu pars, consulte l’article sur l’anxiété de séparation cité plus haut.</li>' +
   '</ul>' +
   '<p>Prends rendez-vous avec un vétérinaire pour un bilan dans les premiers jours. Si ton chien refuse de manger, vomit, a la diarrhée ou semble très abattu, ne attends pas : un vétérinaire doit l’examiner.</p>' +
   '<h2>Questions fréquentes</h2>' +

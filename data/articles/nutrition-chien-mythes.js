@@ -80,7 +80,7 @@ const article = {
 
 <h2>Mythe n° 3 : le chien peut manger les restes de table</h2>
 
-<p>Cette pratique est déconseillée par les vétérinaires. Les <a href="/blog/aliments-toxiques-chien-liste-complete">restes de table</a> sont souvent trop salés, trop gras et peuvent contenir des aliments toxiques pour le chien. Les intoxications alimentaires font d'ailleurs partie des motifs d'appel fréquents des centres antipoison vétérinaires.</p>
+<p>Cette pratique est déconseillée par les vétérinaires. Les restes de table sont souvent trop salés, trop gras et peuvent contenir des aliments toxiques pour le chien. Les intoxications alimentaires font d'ailleurs partie des motifs d'appel fréquents des centres antipoison vétérinaires.</p>
 
 <h3>Les aliments toxiques pour le chien</h3>
 

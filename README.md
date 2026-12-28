@@ -88,3 +88,15 @@ Le hub `/outils` et les outils `/outils/age-chien-age-humain` et `/outils/poids-
 - Le calculateur de ration garde son URL `/calculateur-ration-chien` ; il est listé dans le hub et dans le menu « Outils ».
 
 Mets `OUTILS_UPDATED` à jour quand une méthode ou une donnée change (date visible, sitemap, données structurées).
+
+## Comparateur de croquettes
+
+Pages : `/comparateur/croquettes-chien` (catégorie, filtres et tri côté client, toutes les recettes dans le HTML), `/comparateur/croquettes-chien/[slug]` (sélection ou fiche recette, même route), `/comparateur/methodologie`. `/comparateur` redirige (307) vers la page catégorie.
+
+- **Base** : table Supabase `public.croquettes_chien` (projet Canymo), schéma dans `supabase/migrations/20261227120000_croquettes_chien.sql`, lot 1 dans `supabase/seed/croquettes_chien_lot1.sql` (83 recettes : 50 publiées, 33 « incomplet » avec la liste des données manquantes dans `missing`). Lecture publique limitée aux lignes `status = 'publie'` (RLS).
+- **Site** : il lit l'instantané `data/croquettes.js` (pas d'appel à Supabase au build, aucune clé sur Vercel). Après une mise à jour de la table : `SUPABASE_URL=… SUPABASE_ANON_KEY=… node scripts/croquettes-export.mjs`, puis PR.
+- **Règle de publication** : ingrédients + constituants analytiques + énergie publiés par le fabricant (page citée dans `source_url`, date dans `checked_at`). Aucune donnée inventée ni estimée ; pas d'aliment vétérinaire.
+- **Critères calculés** (`lib/croquettes.js`) : sans céréales (aucune céréale dans la composition), sources animales limitées (1 ou 2 espèces nommées, aucune « protéine animale » sans espèce), stérilisé ou light (mention du fabricant).
+- **Sélections** : définies dans `SELECTIONS`, publiées à partir de `MIN_SELECTION` (5) recettes. « Hypoallergéniques » attend d'avoir 5 recettes.
+- **Ration** : `computeRation` de `lib/ration.js` (entretien, activité normale, stérilisé et non stérilisé) ; pas de ration calculée pour un chiot.
+- **Affiliation** : bouton Amazon quand `amazon_asin` est renseigné, avec l'identifiant Partenaires lu dans la variable d'environnement `AMAZON_PARTNER_TAG` (Vercel) ; sans ASIN, lien vers la page de la marque. Liens `rel="sponsored nofollow"`. Aucun prix tant que l'API Amazon n'est pas ouverte. La commission n'influence ni la liste ni l'ordre (tri par défaut : marque).

@@ -58,7 +58,7 @@ const article = {
 
     <p>L'alimentation doit suivre un métabolisme qui ralentit. Un chien âgé et moins actif a généralement besoin de moins de calories qu'avant, mais pas de moins de protéines : il en faut de bonne qualité pour limiter la fonte musculaire liée à l'âge. Réduire la ration de croquettes adulte sans réfléchir revient donc souvent à réduire aussi ses protéines.</p>
 
-    <p>La digestibilité compte aussi davantage : un aliment senior de bonne qualité est conçu pour être plus facile à assimiler, avec des protéines bien digestibles et moins de calories par gramme.</p>
+    <p>La digestibilité compte aussi davantage : un aliment senior de bonne qualité est conçu pour être plus facile à assimiler, avec des protéines bien digestibles et moins de calories par gramme. Pour comparer la composition et l'énergie des recettes vendues en France, consulte le <a href="/comparateur/croquettes-chien/senior">comparatif des croquettes pour chien senior</a>.</p>
 
     <h3>Composants nutritionnels essentiels</h3>
 

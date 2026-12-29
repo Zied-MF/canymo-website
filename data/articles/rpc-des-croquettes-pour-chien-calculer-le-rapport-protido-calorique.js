@@ -84,7 +84,7 @@ const article = {
 '<tr><td>B</td><td>168 g</td><td>50,3 g</td><td>2,51 g</td><td>juste atteint</td></tr>' +
 '<tr><td>C</td><td>173 g</td><td>58,7 g</td><td>2,94 g</td><td>atteint</td></tr>' +
 '</tbody></table>' +
-'<p>Le paquet A paraît correct pour un chien adulte qui garde son poids. Il devient juste dès que la ration est réduite. Le paquet C apporte plus de protéines et moins de glucides estimés, et il te laisse 15 g de croquettes en plus dans la gamelle pour le même nombre de kcal. Ce dernier point peut aider à rassurer un chien qui a faim.</p>' +
+'<p>Le paquet A paraît correct pour un chien adulte qui garde son poids. Il devient juste dès que la ration est réduite. Le paquet C apporte plus de protéines et moins de glucides estimés, et il te laisse 15 g de croquettes en plus dans la gamelle pour le même nombre de kcal. Ce dernier point peut aider à rassurer un chien qui a faim. Pour faire ce calcul sur de vraies recettes, le <a href="/comparateur/croquettes-chien">comparateur de croquettes pour chien</a> donne pour chacune les protéines et l’énergie publiées par le fabricant.</p>' +
 '<h3>Le RPC minimal selon le gabarit</h3>' +
 '<p>Voici le RPC minimal pour atteindre 2,5 g de protéines par kg de poids idéal. L’illustration suppose une ration de 60 kcal par kg^0,75 de poids idéal. C’est une hypothèse de calcul, proche de la moyenne de 63 ± 10,2 kcal/kg^0,75 relevée sur 12 semaines de régime (<a href="https://www.aaha.org/trends-magazine/publications/nutritional-guidelines/" target="_blank" rel="noopener">AAHA, synthèse 2021</a>), et non une prescription.</p>' +
 '<table>' +

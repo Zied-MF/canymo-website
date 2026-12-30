@@ -142,6 +142,10 @@ const articleImages = {
     alt: "Chiot gris aux yeux bleus debout sur une table d'examen, ausculté au stéthoscope par un vétérinaire",
     position: '50% 65%',
   },
+  'jeux-intelligence-chien-idees-sans-achat': {
+    alt: "Petit chien au pelage roux et long, le museau près du sol, qui renifle des fleurs dans l'herbe",
+    position: '40% 50%',
+  },
 }
 
 export function getArticleImage(slug) {

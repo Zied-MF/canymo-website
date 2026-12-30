@@ -93,7 +93,7 @@ const article = {
 
     <h3>Utilisation d'équipements adaptés</h3>
     
-    <p>Remplace le collier par un harnais bien ajusté, qui ne comprime pas le cou.</p>
+    <p>Remplace le collier par un <a href="/comparateur/harnais-chien">harnais à la bonne taille</a>, qui ne comprime pas le cou.</p>
     
     <p>Pour les chiens anxieux, les bandanas ou gilets apaisants aux phéromones peuvent réduire le stress durant les sorties.</p>
 

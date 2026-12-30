@@ -106,7 +106,7 @@ const article = {
       <li><strong>Manque de visibilité :</strong> Accidents en conditions de faible luminosité</li>
     </ul>
 
-    <p>Pour la plupart des chiens, un harnais bien ajusté est plus sûr qu'un collier, surtout s'ils tirent en laisse.</p>
+    <p>Pour la plupart des chiens, un <a href="/comparateur/harnais-chien">harnais bien ajusté</a> est plus sûr qu'un collier, surtout s'ils tirent en laisse.</p>
 
     <h3>Erreurs comportementales et sociales</h3>
 

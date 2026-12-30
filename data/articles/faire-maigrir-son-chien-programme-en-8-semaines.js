@@ -33,7 +33,7 @@ const article = {
     
     <p><strong>La ration est en général réduite de 20 à 30 % par rapport à l'apport habituel</strong>, ou calculée par le vétérinaire à partir du poids idéal. Diminuer simplement les croquettes habituelles de moitié est une mauvaise idée : ton chien risque de manquer de protéines, de vitamines et de minéraux.</p>
     
-    <p>C'est pourquoi les aliments vétérinaires spécial perte de poids sont souvent la meilleure option : moins caloriques, ils sont enrichis en protéines (pour préserver les muscles) et en fibres (pour rassasier).</p>
+    <p>C'est pourquoi les aliments vétérinaires spécial perte de poids sont souvent la meilleure option : moins caloriques, ils sont enrichis en protéines (pour préserver les muscles) et en fibres (pour rassasier). Pour vérifier qu'un aliment en apporte assez, calcule son <a href="/blog/rpc-chien-calcul-rapport-protido-calorique">RPC (rapport protido-calorique)</a>.</p>
     
     <h3>Répartition des repas optimale</h3>
     <ul>

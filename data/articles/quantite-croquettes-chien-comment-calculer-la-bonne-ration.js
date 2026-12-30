@@ -39,7 +39,7 @@ const article = {
 '</ul>' +
 '<p>Ces coefficients sont des moyennes. Deux chiens identiques sur le papier peuvent avoir des besoins réels différents de dix à vingt pour cent, d’où l’intérêt de la surveillance qui suit.</p>' +
 '<h3>Convertir les calories en grammes</h3>' +
-'<p>Il reste à lire sur le sac la valeur énergétique des croquettes, indiquée en kilocalories pour 100 g ou par kilo. Elle se situe souvent autour de 350 à 400 kcal pour 100 g, mais elle varie selon les marques et les gammes. Divise le besoin quotidien par cette valeur, puis multiplie par 100 pour obtenir la ration en grammes.</p>' +
+'<p>Il reste à lire sur le sac la valeur énergétique des croquettes, indiquée en kilocalories pour 100 g ou par kilo. Elle se situe souvent autour de 350 à 400 kcal pour 100 g, mais elle varie selon les marques et les gammes. Divise le besoin quotidien par cette valeur, puis multiplie par 100 pour obtenir la ration en grammes. Sur la même étiquette, le taux de protéines te sert aussi à calculer le <a href="/blog/rpc-chien-calcul-rapport-protido-calorique">rapport protido-calorique des croquettes</a>, pratique pour comparer deux paquets.</p>' +
 '<p><strong>Exemple</strong> : prenons un chien adulte stérilisé, de 10 kg de poids idéal.</p>' +
 '<ul>' +
 '<li>Besoin de repos : 70 × 10 puissance 0,75, soit environ 390 kcal.</li>' +

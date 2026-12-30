@@ -54,7 +54,7 @@ const article = {
 '<p>Pense à prélever ces friandises et ces croquettes sur sa ration quotidienne. Les récompenses qui s’ajoutent aux repas sans que tu les comptes sont une cause fréquente de prise de poids. Si tu as un doute sur la ration idéale, demande conseil à ton vétérinaire.</p>' +
 
 '<h2>Adapter l’activité à l’âge, à la race et à la santé</h2>' +
-'<p>Le bon programme est celui qui correspond à ton chien, pas à celui du voisin. Un effort trop intense peut abîmer un jeune chien, épuiser un senior ou mettre en difficulté un chien fragile. Observe-le, ajuste et n’hésite pas à demander un avis professionnel.</p>' +
+'<p>Le bon programme est celui qui correspond à ton chien, pas à celui du voisin. Un effort trop intense peut abîmer un jeune chien, épuiser un senior ou mettre en difficulté un chien fragile. Observe-le, ajuste et n’hésite pas à demander un avis professionnel. Pour organiser ces activités sur la semaine, appuie-toi sur un <a href="/blog/programme-sport-chien-planning-personnalise">planning sportif adapté à ton chien</a>.</p>' +
 '<h3>Chiot et jeune chien</h3>' +
 '<p>Un chiot a besoin de mouvement, mais ses articulations et ses os sont encore en construction. Privilégie des jeux courts, des sorties tranquilles et beaucoup de découvertes, plutôt que des courses prolongées, des sauts répétés ou de longues marches forcées. C’est aussi le bon moment pour lui apprendre à rester calme à la maison.</p>' +
 '<h3>Chien adulte énergique</h3>' +

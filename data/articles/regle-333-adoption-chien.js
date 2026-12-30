@@ -183,7 +183,7 @@ const article = {
 
 <h2>Conseils pratiques pour réussir l'adoption</h2>
 
-<p>Au-delà de la compréhension des phases, des actions concrètes facilitent l'adaptation du chien adopté.</p>
+<p>Au-delà de la compréhension des phases, des actions concrètes facilitent l'adaptation du chien adopté. Si tu n'as pas encore signé, commence par les <a href="/blog/adoption-chien-demarches-budget-questions">démarches et le budget de l'adoption d'un chien</a>.</p>
 
 <h3>Préparer la maison avant l'arrivée</h3>
 

@@ -177,7 +177,7 @@ const article = {
     
     <h3>À quel âge peut-on établir une routine pour son chiot ?</h3>
     
-    <p>Une routine simple peut être instaurée dès l'arrivée du chiot à 8 semaines. Commence par fixer uniquement les horaires de repas et les sorties post-prandiales. La structure complète s'établit progressivement entre 3 et 6 mois, période où le chiot développe sa capacité de rétention et sa compréhension des signaux temporels.</p>
+    <p>Une routine simple peut être instaurée dès l'arrivée du chiot à 8 semaines, l'âge minimum pour qu'il soit cédé (voir notre guide pour <a href="/blog/adoption-chien-demarches-budget-questions">adopter un chien</a>). Commence par fixer uniquement les horaires de repas et les sorties post-prandiales. La structure complète s'établit progressivement entre 3 et 6 mois, période où le chiot développe sa capacité de rétention et sa compréhension des signaux temporels.</p>
     
     <h3>Que faire si mon chien refuse de suivre la nouvelle routine ?</h3>
     

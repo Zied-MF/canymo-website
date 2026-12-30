@@ -1,10 +1,11 @@
 const article = {
   slug: 'chien-trop-maigre-causes-et-solutions',
   title: 'Chien trop maigre : causes et comment l’aider à grossir',
+  seoTitle: 'Chien maigre : causes et comment l’aider à grossir',
   date: '11 décembre 2026',
   category: 'Santé',
   color: '#7a5c1e',
-  excerpt: 'Ton chien est trop maigre ? Découvre les causes possibles, les signes à repérer et les étapes concrètes pour l’aider à reprendre du poids en sécurité.',
+  excerpt: 'Ton chien est maigre, voire trop maigre ? Les causes, les signes à repérer, le cas des grands chiens fins et les étapes pour l’aider à reprendre du poids.',
   contentHtml: '<p>Un chien trop maigre n’a presque jamais une simple « petite nature » : la cause est le plus souvent une ration insuffisante, des parasites ou une maladie sous-jacente. Pour l’aider, il faut d’abord comprendre pourquoi il perd ou ne prend pas de poids, puis ajuster son alimentation avec l’accord de ton vétérinaire.</p>' +
   '<p>Forcer les portions ou changer de croquettes sans méthode donne rarement de bons résultats. Un amaigrissement peut aussi signaler un problème de santé qui demande un examen. Dans cet article, tu apprendras à évaluer l’état corporel de ton chien, à identifier les causes courantes et à mettre en place une reprise de poids progressive. Tu sauras aussi quand il devient urgent de consulter.</p>' +
 

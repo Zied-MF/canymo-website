@@ -62,7 +62,7 @@ const article = {
     <p>Une simple sortie hygiénique autour du pâté de maisons ne suffit à aucun chien, quelle que soit sa taille.</p>
 
     <h3>Insuffisance de stimulation mentale</h3>
-    <p>La stimulation mentale est aussi importante que l'exercice physique. Un chien intelligent comme le Border Collie peut s'ennuyer même après une longue promenade s'il n'a pas eu de défis intellectuels.</p>
+    <p>La stimulation mentale est aussi importante que l'exercice physique. Un chien intelligent comme le Border Collie peut s'ennuyer même après une longue promenade s'il n'a pas eu de défis intellectuels. Une serviette, un rouleau de carton et quelques croquettes suffisent : voici <a href="/blog/jeux-intelligence-chien-idees-sans-achat">dix jeux d'intelligence pour chien à faire sans rien acheter</a>.</p>
     
     <p>Une séance de flair ou d'apprentissage de quelques minutes fatigue souvent un chien autant qu'une longue promenade.</p>
 

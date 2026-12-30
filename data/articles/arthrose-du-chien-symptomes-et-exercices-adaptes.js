@@ -27,7 +27,7 @@ const article = {
     <ul>
       <li><strong>L'âge :</strong> la fréquence de l'arthrose augmente fortement chez les chiens âgés</li>
       <li><strong>Le surpoids :</strong> chaque kilo en trop surcharge les articulations ; dans une étude de Purina sur des Labradors, ceux nourris avec 25 % de nourriture en moins ont développé de l'arthrose plus tard et moins souvent</li>
-      <li><strong>Les prédispositions raciales :</strong> Bergers Allemands, Labradors, Golden Retrievers particulièrement exposés</li>
+      <li><strong>Les prédispositions raciales :</strong> <a href="/blog/berger-allemand-exercice-problemes-articulaires">Bergers Allemands</a>, Labradors, <a href="/blog/golden-retriever-programme-exercice-ideal">Golden Retrievers</a> particulièrement exposés</li>
       <li><strong>Les traumatismes antérieurs :</strong> Fractures, luxations, ruptures ligamentaires</li>
       <li><strong>Les malformations congénitales :</strong> Dysplasie de la hanche ou du coude</li>
     </ul>

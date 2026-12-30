@@ -1,14 +1,14 @@
 const article = {
   slug: 'surpoids-chien-dangers',
   category: 'Santé',
-  title: "Chien en surpoids : dangers et solutions efficaces",
+  title: "Chien obèse ou en surpoids : dangers et solutions",
   date: '12 mars 2025',
   updated: '2026-12-05',
   color: '#2D6444',
   excerpt:
-    "Ton chien est en surpoids ? Les dangers de l'obésité canine et les solutions concrètes (alimentation, exercice, suivi) pour retrouver son poids idéal.",
+    "Ton chien est obèse ou en surpoids ? Les dangers de l'obésité canine et les solutions concrètes (alimentation, exercice, suivi) pour retrouver son poids idéal.",
   contentHtml: `
-<p>Un chien est considéré en surpoids lorsque son poids dépasse de 10 à 20 % son <a href="/blog/poids-ideal-chien-race-tableau-complet">poids idéal</a>. Au-delà de 20 %, on parle d'obésité canine. C'est devenu très fréquent : aux États-Unis, 59 % des chiens examinés par un vétérinaire en 2022 étaient en surpoids ou obèses (Association for Pet Obesity Prevention), et les estimations disponibles en France vont dans le même sens. Cette condition affecte directement la santé et l'espérance de vie de l'animal.</p>
+<p>Un chien est considéré en surpoids lorsque son poids dépasse de 10 à 20 % son <a href="/blog/poids-ideal-chien-race-tableau-complet">poids idéal</a>. Au-delà de 20 %, le chien est obèse : on parle d'obésité canine. C'est devenu très fréquent : aux États-Unis, 59 % des chiens examinés par un vétérinaire en 2022 étaient en surpoids ou obèses (Association for Pet Obesity Prevention), et les estimations disponibles en France vont dans le même sens. Cette condition affecte directement la santé et l'espérance de vie de l'animal.</p>
 
 <p>Le surpoids chez le chien n'est pas un problème esthétique. Il s'agit d'une pathologie qui peut réduire l'espérance de vie de 2 ans en moyenne et favoriser l'apparition de maladies chroniques. Cet article présente les causes, les risques associés et les solutions concrètes pour aider un chien à retrouver son poids de forme.</p>
 

@@ -2,10 +2,11 @@ const article = {
   slug: 'mon-chien-ne-mange-plus-causes-et-quand-sinquieter',
   category: 'Santé',
   title: "Mon chien ne mange plus : causes et quand s'inquiéter",
+  seoTitle: "Chien qui ne mange plus : quand s'inquiéter (24 h, 48 h) ?",
   date: '12 avril 2026',
   updated: '2026-12-05',
   color: '#7a5c1e',
-  excerpt: 'Découvre pourquoi ton chien ne mange plus, les causes possibles et les signaux d\'alarme qui nécessitent une consultation vétérinaire urgente.',
+  excerpt: "Ton chien ne mange plus ? Consulte après 48 h (24 h pour un chiot, un senior ou un petit chien), plus tôt s'il a d'autres symptômes.",
   contentHtml: `
     <p>Voir son chien refuser sa gamelle est toujours inquiétant. La perte d'appétit (ou <strong>anorexie</strong>, en langage vétérinaire) est pourtant un motif de consultation fréquent, aux causes très variées : simple stress, douleur dentaire, trouble digestif ou maladie plus sérieuse.</p>
 

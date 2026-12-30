@@ -73,7 +73,9 @@ Les fiches `/aliments/[aliment]` (« Mon chien peut-il manger… ? ») et le hub
 - Plafond par jour : règle des 10 % (WSAVA, AAHA) appliquée au besoin d'un chien adulte stérilisé d'activité normale (`computeRation` de `lib/ration.js`), divisé par les calories de l'aliment (`kcal`, USDA). Ce plafond ne compte que les calories : la page le dit.
 - Chocolat : tableau des quantités dangereuses calculé avec les seuils (20 et 60 mg/kg) et les teneurs en méthylxanthines du Merck Veterinary Manual.
 - Chaque information a sa source (`url`) : ASPCA, Merck Veterinary Manual, Pet Poison Helpline, écoles vétérinaires, AKC, USDA. Un aliment sans source vétérinaire n'a pas de fiche.
-- Mets `ALIMENTS_UPDATED` à jour quand les données changent.
+- Familles : `fruit`, `legume`, `sucrerie`, `oleagineux`, `cereale`, `animal` (`FAMILY_LABELS`) ; le filtre « Oléagineux, céréales, œufs… » du hub regroupe les trois dernières.
+- Calories : tables USDA (SR28 pour 100 g ; sinon valeur par portion de la liste NAL « Total Kcal » ou de *Nutritive Value of Foods*, convertie pour 100 g, la portion étant indiquée dans `kcal.food`).
+- Dates : `ALIMENTS_UPDATED` vaut pour le lot 1 ; une fiche peut avoir sa propre date (`updated`, lot 2 : 28/12/2026). Le hub et le sitemap prennent la plus récente (`ALIMENTS_LAST_UPDATED`).
 
 ### Liens automatiques vers les fiches aliments
 

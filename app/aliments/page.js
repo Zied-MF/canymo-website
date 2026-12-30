@@ -3,10 +3,10 @@ import Breadcrumb from '@/components/Breadcrumb/Breadcrumb'
 import StructuredData from '@/components/StructuredData/StructuredData'
 import PageHero from '@/components/PageHero/PageHero'
 import { ArrowIcon } from '@/components/Icons/Icons'
-import { ALIMENTS, ALIMENTS_GENERAL, ALIMENTS_UPDATED } from '@/data/aliments'
+import { ALIMENTS, ALIMENTS_GENERAL } from '@/data/aliments'
 import { isoToFrenchDate } from '@/lib/blogHubs'
 import {
-  ALIMENTS_PATH, ALIMENT_FILTERS, FAMILY_LABELS, POISON_CENTERS, TOXIC_ARTICLE, VERDICTS, alimentPath,
+  ALIMENTS_LAST_UPDATED, ALIMENTS_PATH, ALIMENT_FILTERS, FAMILY_LABELS, POISON_CENTERS, TOXIC_ARTICLE, VERDICTS, alimentPath,
   isAllowed, maxGrams,
 } from '@/lib/aliments'
 import RacesFilter from '../races/RacesFilter'
@@ -51,12 +51,12 @@ export default function AlimentsHubPage() {
 
   const faq = [
     {
-      question: 'Quels fruits et légumes mon chien peut-il manger ?',
+      question: 'Quels fruits, légumes et autres aliments mon chien peut-il manger ?',
       answer: `Parmi les aliments de cette page, ${list(yes.map((a) => a.definite))} se donnent sans précaution particulière, en petits morceaux. ${cap(list(aliments.filter((a) => a.verdict === 'moderation').map((a) => a.definite)))} se donnent avec modération, souvent après avoir retiré la peau, le noyau, les pépins ou les parties vertes.`,
     },
     {
       question: 'Quels aliments sont dangereux pour le chien ?',
-      answer: `Dans cette liste : ${list(toxic.map((a) => `${a.definite} (${VERDICTS[a.verdict].label.toLowerCase()})`))}. D’autres aliments courants le sont aussi, comme l’oignon, l’ail ou le xylitol : consulte notre liste complète des aliments toxiques pour le chien.`,
+      answer: `Dans cette liste : ${list(toxic.map((a) => `${a.definite} (${VERDICTS[a.verdict].label.toLowerCase()})`))}. D’autres aliments courants le sont aussi, comme l’oignon ou le xylitol : consulte notre liste complète des aliments toxiques pour le chien.`,
     },
     {
       question: 'Combien de fruits mon chien peut-il manger par jour ?',
@@ -76,7 +76,7 @@ export default function AlimentsHubPage() {
     name: TITLE,
     description: DESCRIPTION,
     inLanguage: 'fr-FR',
-    dateModified: ALIMENTS_UPDATED,
+    dateModified: ALIMENTS_LAST_UPDATED,
     isPartOf: { '@type': 'WebSite', name: 'Canymo', url: BASE_URL },
     publisher: { '@type': 'Organization', name: 'Canymo', url: BASE_URL },
     mainEntity: {
@@ -127,12 +127,12 @@ export default function AlimentsHubPage() {
               <Link href="/calculateur-ration-chien">calculateur de ration</Link>, les parties à retirer (peau, noyau, pépins), les symptômes à surveiller et que faire s’il en a mangé.
             </p>
             <p>
-              Les réponses viennent de sources vétérinaires : ASPCA, Merck Veterinary Manual, écoles vétérinaires et American Kennel Club. Pour les produits dangereux au-delà des fruits et légumes (oignon, ail, xylitol…), consulte notre{' '}
+              Les réponses viennent de sources vétérinaires : ASPCA, Merck Veterinary Manual, écoles vétérinaires et American Kennel Club. Pour les autres produits dangereux (oignon, xylitol…), consulte notre{' '}
               <Link href={TOXIC_ARTICLE}>liste des aliments toxiques pour le chien</Link>.
             </p>
           </div>
           <p className={styles.meta}>
-            {aliments.length} aliments · Mis à jour le {isoToFrenchDate(ALIMENTS_UPDATED)} · Par l’équipe Canymo
+            {aliments.length} aliments · Mis à jour le {isoToFrenchDate(ALIMENTS_LAST_UPDATED)} · Par l’équipe Canymo
           </p>
         </div>
       </section>

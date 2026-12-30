@@ -4,8 +4,8 @@ import { hubPath } from '@/data/categories'
 import { getActiveHubs, getHubArticles } from '@/lib/blogHubs'
 import { RACES, RACES_UPDATED } from '@/data/races'
 import { racePath } from '@/lib/races'
-import { ALIMENTS, ALIMENTS_UPDATED } from '@/data/aliments'
-import { alimentPath } from '@/lib/aliments'
+import { ALIMENTS } from '@/data/aliments'
+import { ALIMENTS_LAST_UPDATED, alimentPath, alimentUpdated } from '@/lib/aliments'
 import { OUTILS, OUTILS_PATH, OUTILS_UPDATED } from '@/lib/outils'
 import { CROQUETTES, CROQUETTES_UPDATED } from '@/data/croquettes'
 import { COMPARATEUR_PATH, METHODOLOGIE_PATH, activeSelections, productPath, selectionPath } from '@/lib/croquettes'
@@ -89,10 +89,10 @@ export default function sitemap() {
 
   // Hub /aliments et fiches aliments
   const alimentPages = [
-    { url: `${baseUrl}/aliments`, lastModified: new Date(ALIMENTS_UPDATED), changeFrequency: 'weekly', priority: 0.8 },
+    { url: `${baseUrl}/aliments`, lastModified: new Date(ALIMENTS_LAST_UPDATED), changeFrequency: 'weekly', priority: 0.8 },
     ...ALIMENTS.map((a) => ({
       url: `${baseUrl}${alimentPath(a)}`,
-      lastModified: new Date(ALIMENTS_UPDATED),
+      lastModified: new Date(alimentUpdated(a)),
       changeFrequency: 'monthly',
       priority: 0.7,
     })),

@@ -4,11 +4,11 @@ import Breadcrumb from '@/components/Breadcrumb/Breadcrumb'
 import StructuredData from '@/components/StructuredData/StructuredData'
 import PageHero from '@/components/PageHero/PageHero'
 import { ArrowIcon } from '@/components/Icons/Icons'
-import { ALIMENTS, ALIMENTS_GENERAL, ALIMENTS_UPDATED } from '@/data/aliments'
+import { ALIMENTS, ALIMENTS_GENERAL } from '@/data/aliments'
 import { isoToFrenchDate } from '@/lib/blogHubs'
 import { frenchTypo } from '@/lib/frenchTypography'
 import {
-  ALIMENTS_PATH, FAMILY_LABELS, POISON_CENTERS, TOXIC_ARTICLE, VERDICTS, alimentFaq, alimentPath,
+  ALIMENTS_PATH, FAMILY_LABELS, POISON_CENTERS, TOXIC_ARTICLE, VERDICTS, alimentFaq, alimentPath, alimentUpdated,
   alimentSources, chocolateTable, directAnswer, doseTable, fmtNum, getAlimentBySlug, h1, isAllowed,
   relatedAliments, seoTitle,
 } from '@/lib/aliments'
@@ -38,7 +38,7 @@ export async function generateMetadata({ params }) {
     title: frenchTypo(seoTitle(a)),
     description: description(a),
     alternates: { canonical: url },
-    openGraph: { type: 'article', title: frenchTypo(h1(a)), description: description(a), url, modifiedTime: ALIMENTS_UPDATED },
+    openGraph: { type: 'article', title: frenchTypo(h1(a)), description: description(a), url, modifiedTime: alimentUpdated(a) },
   }
 }
 
@@ -76,8 +76,8 @@ export default async function AlimentPage({ params }) {
     description: description(a),
     author: { '@type': 'Organization', name: 'Canymo' },
     publisher: { '@type': 'Organization', name: 'Canymo', url: BASE_URL },
-    datePublished: ALIMENTS_UPDATED,
-    dateModified: ALIMENTS_UPDATED,
+    datePublished: alimentUpdated(a),
+    dateModified: alimentUpdated(a),
     url,
     inLanguage: 'fr-FR',
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
@@ -118,7 +118,7 @@ export default async function AlimentPage({ params }) {
           </span>
           <p className={styles.answer}>{directAnswer(a)}</p>
           <p className={styles.meta}>
-            Mis à jour le {isoToFrenchDate(ALIMENTS_UPDATED)} · Par l’équipe Canymo · {sources.length} sources citées
+            Mis à jour le {isoToFrenchDate(alimentUpdated(a))} · Par l’équipe Canymo · {sources.length} sources citées
           </p>
         </div>
       </section>

@@ -9,6 +9,8 @@ import { ALIMENTS_LAST_UPDATED, alimentPath, alimentUpdated } from '@/lib/alimen
 import { OUTILS, OUTILS_PATH, OUTILS_UPDATED } from '@/lib/outils'
 import { CROQUETTES, CROQUETTES_UPDATED } from '@/data/croquettes'
 import { COMPARATEUR_PATH, METHODOLOGIE_PATH, activeSelections, productPath, selectionPath } from '@/lib/croquettes'
+import { HARNAIS, HARNAIS_UPDATED } from '@/data/harnais'
+import { HARNAIS_PATH, harnaisPath } from '@/lib/harnais'
 
 const baseUrl = 'https://www.canymo.com'
 
@@ -127,5 +129,16 @@ export default function sitemap() {
     { url: `${baseUrl}${METHODOLOGIE_PATH}`, lastModified: new Date(CROQUETTES_UPDATED), changeFrequency: 'yearly', priority: 0.3 },
   ]
 
-  return [...staticPages, ...hubPages, ...racePages, ...alimentPages, ...outilPages, ...comparateurPages, ...blogPages]
+  // Comparateur de harnais : page catégorie et fiches modèles
+  const harnaisPages = [
+    { url: `${baseUrl}${HARNAIS_PATH}`, lastModified: new Date(HARNAIS_UPDATED), changeFrequency: 'weekly', priority: 0.9 },
+    ...HARNAIS.map((h) => ({
+      url: `${baseUrl}${harnaisPath(h)}`,
+      lastModified: new Date(h.checked_at),
+      changeFrequency: 'monthly',
+      priority: 0.6,
+    })),
+  ]
+
+  return [...staticPages, ...hubPages, ...racePages, ...alimentPages, ...outilPages, ...comparateurPages, ...harnaisPages, ...blogPages]
 }

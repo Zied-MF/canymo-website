@@ -102,3 +102,11 @@ Pages : `/comparateur/croquettes-chien` (catégorie, filtres et tri côté clien
 - **Sélections** : définies dans `SELECTIONS`, publiées à partir de `MIN_SELECTION` (5) recettes. « Hypoallergéniques » attend d'avoir 5 recettes.
 - **Ration** : `computeRation` de `lib/ration.js` (entretien, activité normale, stérilisé et non stérilisé) ; pas de ration calculée pour un chiot.
 - **Affiliation** : bouton Amazon quand `amazon_asin` est renseigné, avec l'identifiant Partenaires lu dans la variable d'environnement `AMAZON_PARTNER_TAG` (Vercel) ; sans ASIN, lien vers la page de la marque. La variable `AMAZON_PARTNER_TAG` est renseignée dans Vercel depuis le 30/12/2026 ; comme les fiches produits sont générées au build, toute modification de la variable demande un nouveau déploiement de production. Liens `rel="sponsored nofollow"`. Aucun prix tant que l'API Amazon n'est pas ouverte. La commission n'influence ni la liste ni l'ordre (tri par défaut : marque).
+
+
+## Comparateur de harnais
+
+- Données : `data/harnais.js` (12 harnais, 7 marques), relevées le 30/12/2026 sur les pages produit et guides des tailles officiels. Valeur `null` = non indiquée par le fabricant ; `caveat` = réserve affichée sur la fiche.
+- Pages : `/comparateur/harnais-chien` (outil de taille au tour de poitrail, tableau, guide de mesure) et une fiche par modèle (`/comparateur/harnais-chien/[slug]`), générées au build.
+- Bouton marchand : même logique que les croquettes (`merchantLink` de `lib/croquettes.js`), Amazon avec `AMAZON_PARTNER_TAG` si l'ASIN est connu, sinon la page du fabricant.
+- Modèles écartés tant que leur guide des tailles n'est lisible qu'en image : Halti, Rogz, Hunter (Divo, Maldon), Flamingo.

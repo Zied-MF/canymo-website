@@ -48,6 +48,7 @@ export default function Footer() {
               <Link href="/races">Races de chiens</Link>
               <Link href="/aliments">Aliments autorisés ou toxiques</Link>
               <Link href="/comparateur/croquettes-chien">Comparateur de croquettes</Link>
+              <Link href="/comparateur/harnais-chien">Comparateur de harnais</Link>
               <Link href="/outils">Outils pour chien</Link>
               <Link href="/faq">FAQ</Link>
               <Link href="/contact">Contact</Link>

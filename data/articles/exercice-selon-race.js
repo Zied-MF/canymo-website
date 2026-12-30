@@ -2,11 +2,12 @@ const article = {
   slug: 'exercice-selon-race',
   category: 'Exercice',
   title: "Exercice du chien : combien de temps selon la race ?",
+  seoTitle: "Combien d'exercice par jour pour un chien ? Tableau par race",
   date: '5 mars 2025',
   updated: '2026-12-05',
   color: '#C9A84C',
   excerpt:
-    "Découvre le temps d'exercice quotidien adapté à chaque race de chien : besoins par catégorie, activités recommandées et signes de manque d'activité.",
+    "Combien de temps promener et faire jouer ton chien par jour ? Durées par race (30 min à plus de 2 h), règle des 5 minutes pour le chiot et signes d'alerte.",
   contentHtml: `
 <p>Le besoin d'exercice d'un chien varie de 30 minutes à plus de 2 heures par jour selon sa race. Un <a href="/blog/bouledogue-francais-besoins-specifiques-precautions">Bouledogue français</a> nécessite environ 30 à 45 minutes d'activité quotidienne, tandis qu'un Border Collie a besoin de 90 à 120 minutes minimum pour rester équilibré.</p>
 

@@ -489,7 +489,7 @@ export const CROQUETTES = [
       2.5,
       7
     ],
-    "amazon_asin": null,
+    "amazon_asin": "B07D46F9M2",
     "veterinary_diet": false,
     "checked_at": "2026-12-27"
   },
@@ -1200,7 +1200,7 @@ export const CROQUETTES = [
       1.5,
       6
     ],
-    "amazon_asin": null,
+    "amazon_asin": "B083SPG49X",
     "veterinary_diet": false,
     "checked_at": "2026-12-27"
   },
@@ -1314,7 +1314,7 @@ export const CROQUETTES = [
       12,
       16
     ],
-    "amazon_asin": null,
+    "amazon_asin": "B087Z83XC6",
     "veterinary_diet": false,
     "checked_at": "2026-12-27"
   },
@@ -2061,7 +2061,7 @@ export const CROQUETTES = [
       7,
       14
     ],
-    "amazon_asin": null,
+    "amazon_asin": "B0117E8OW8",
     "veterinary_diet": false,
     "checked_at": "2026-12-27"
   },
@@ -2328,7 +2328,7 @@ export const CROQUETTES = [
       3,
       14
     ],
-    "amazon_asin": null,
+    "amazon_asin": "B00Y9SU022",
     "veterinary_diet": false,
     "checked_at": "2026-12-27"
   },
@@ -2380,7 +2380,7 @@ export const CROQUETTES = [
     "pack_sizes_kg": [
       3
     ],
-    "amazon_asin": null,
+    "amazon_asin": "B00Y9SU1DA",
     "veterinary_diet": false,
     "checked_at": "2026-12-27"
   },
@@ -2486,7 +2486,7 @@ export const CROQUETTES = [
       2.5,
       12
     ],
-    "amazon_asin": null,
+    "amazon_asin": "B07ND6618M",
     "veterinary_diet": false,
     "checked_at": "2026-12-27"
   },
@@ -2540,7 +2540,7 @@ export const CROQUETTES = [
       3,
       7
     ],
-    "amazon_asin": null,
+    "amazon_asin": "B07SJ83CCM",
     "veterinary_diet": false,
     "checked_at": "2026-12-27"
   },
@@ -2594,7 +2594,7 @@ export const CROQUETTES = [
       3,
       7
     ],
-    "amazon_asin": null,
+    "amazon_asin": "B07MRLYV3R",
     "veterinary_diet": false,
     "checked_at": "2026-12-27"
   },
@@ -2647,7 +2647,7 @@ export const CROQUETTES = [
       1.5,
       3.5
     ],
-    "amazon_asin": null,
+    "amazon_asin": "B0074FPB30",
     "veterinary_diet": false,
     "checked_at": "2026-12-27"
   }

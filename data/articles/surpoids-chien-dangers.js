@@ -75,7 +75,7 @@ const article = {
 
 <ul>
   <li><strong>Arthrose</strong> : l'usure prématurée du cartilage articulaire, touchant principalement les hanches et les genoux</li>
-  <li><strong>Rupture des ligaments croisés</strong> : le risque est multiplié par 3 chez les chiens obèses</li>
+  <li><strong>Rupture des ligaments croisés</strong> : chez les jeunes chiens, ceux qui se rompent un ligament croisé sont nettement plus lourds que les autres (<a href="https://pubmed.ncbi.nlm.nih.gov/10496133/" target="_blank" rel="noopener">Duval et al., 1999</a>) ; aucune étude ne chiffre de façon fiable le risque lié au seul surpoids</li>
   <li><strong>Hernie discale</strong> : particulièrement chez les races à dos long comme le Teckel ou le Basset Hound</li>
 </ul>
 
@@ -84,7 +84,7 @@ const article = {
 <p>Le surpoids perturbe le métabolisme du chien et favorise l'apparition de pathologies chroniques :</p>
 
 <ul>
-  <li><strong>Diabète sucré</strong> : les chiens obèses présentent un risque 2,6 fois plus élevé de développer un diabète</li>
+  <li><strong>Diabète sucré</strong> : chez les chiens que le vétérinaire a notés obèses, le risque de diabète est 2,7 fois plus élevé (<a href="https://link.springer.com/10.1186/s40575-020-00087-7" target="_blank" rel="noopener">étude VetCompass, Royaume-Uni, 2020</a>)</li>
   <li><strong>Lipidose hépatique</strong> : accumulation de graisse dans le foie pouvant altérer sa fonction</li>
   <li><strong>Pancréatite</strong> : inflammation du pancréas, souvent liée à une alimentation trop riche</li>
 </ul>
@@ -116,7 +116,7 @@ const article = {
   <li><strong>Portions trop importantes</strong> : les quantités indiquées sur les paquets sont souvent trop généreuses pour un chien peu actif ou stérilisé</li>
   <li><strong>Friandises excessives</strong> : une friandise de 30 calories pour un chien de 10 kg équivaut à un croissant pour un humain adulte</li>
   <li><strong>Restes de table</strong> : ces aliments sont généralement trop riches en graisses et en sel</li>
-  <li><strong>Alimentation à volonté</strong> : sans régulation, certains chiens consomment jusqu'à 40 % de calories en excès</li>
+  <li><strong>Alimentation à volonté</strong> : sans ration pesée, beaucoup de chiens mangent plus que leurs besoins</li>
 </ul>
 
 <h3>Manque d'exercice physique</h3>
@@ -140,7 +140,7 @@ const article = {
 <p>Certains éléments augmentent le risque de surpoids :</p>
 
 <ul>
-  <li><strong>La stérilisation</strong> : réduit le métabolisme de base d'environ 20 à 30 %</li>
+  <li><strong>La stérilisation</strong> : fait baisser les besoins énergétiques d'environ 20 à 30 % dans les mois qui suivent (19,4 % dans une étude sur 14 chiens, 30 % chez des chiennes beagle 6 mois après l'opération, d'après <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5672309" target="_blank" rel="noopener">Kawauchi et al., 2017</a>)</li>
   <li><strong>L'âge</strong> : les besoins énergétiques diminuent avec l'âge</li>
   <li><strong>La race</strong> : <a href="/blog/labrador-exercice-alimentation-gestion-poids">Labrador</a>, <a href="/blog/beagle-surpoids-pourquoi-cette-race-grossit-facilement">Beagle</a>, Carlin, <a href="/blog/cavalier-king-charles-sante-poids-activite">Cavalier King Charles</a> sont génétiquement prédisposés</li>
   <li><strong>Les pathologies</strong> : hypothyroïdie, syndrome de Cushing</li>
@@ -163,7 +163,7 @@ const article = {
 
 <h3>Étape 2 : adapter l'alimentation</h3>
 
-<p>L'alimentation représente 70 % du succès d'un programme d'amaigrissement canin.</p>
+<p>L'alimentation est le premier levier d'un programme d'amaigrissement canin.</p>
 
 <p><strong>Calculer la ration quotidienne :</strong></p>
 
@@ -242,7 +242,7 @@ const article = {
 
 <h3>La stérilisation fait-elle grossir les chiens ?</h3>
 
-<p>La stérilisation réduit le métabolisme de base de 20 à 30 % et peut augmenter l'appétit. Un chien stérilisé a donc besoin de moins de calories qu'avant l'opération. Sans ajustement de la ration, la prise de poids est fréquente dans les mois qui suivent l'opération.</p>
+<p>La stérilisation fait baisser les besoins énergétiques d'environ 20 à 30 % dans les mois qui suivent, selon les études, et peut augmenter l'appétit. Un chien stérilisé a donc besoin de moins de calories qu'avant l'opération. Sans ajustement de la ration, la prise de poids est fréquente dans les mois qui suivent l'opération.</p>
 
 <h2>Conclusion</h2>
 
@@ -258,6 +258,9 @@ const article = {
   <li>Salt C. et al., « Association between life span and body condition in neutered client-owned dogs », <em>Journal of Veterinary Internal Medicine</em>, 2019 : <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6335446" target="_blank" rel="noopener">texte intégral (PMC)</a></li>
   <li>AVMA, « Study finds overweight dogs live shorter lives », 2019 : <a href="https://www.avma.org/news/javmanews/pages/190301n.aspx" target="_blank" rel="noopener">avma.org</a></li>
   <li>Kealy R. D. et al., « Effects of diet restriction on life span and age-related changes in dogs », <em>JAVMA</em>, 2002 : <a href="https://pubmed.ncbi.nlm.nih.gov/11991408/" target="_blank" rel="noopener">PubMed</a></li>
+  <li>Duval J. M. et al., « Breed, sex, and body weight as risk factors for rupture of the cranial cruciate ligament in young dogs », <em>JAVMA</em>, 1999 : <a href="https://pubmed.ncbi.nlm.nih.gov/10496133/" target="_blank" rel="noopener">PubMed</a></li>
+  <li>Heeley A. M. et al., « Diabetes mellitus in dogs attending UK primary-care practices: frequency, risk factors and survival », <em>Canine Genetics and Epidemiology</em>, 2020 : <a href="https://link.springer.com/10.1186/s40575-020-00087-7" target="_blank" rel="noopener">texte intégral</a></li>
+  <li>Kawauchi I. M. et al., « Effect of dietary protein intake on the body composition and metabolic parameters of neutered dogs », <em>Journal of Nutritional Science</em>, 2017 : <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5672309" target="_blank" rel="noopener">texte intégral (PMC)</a></li>
   <li>WSAVA, grille de note d'état corporel du chien (Body Condition Score) : <a href="https://vmc.vet.osu.edu/sites/default/files/documents/wsava-bcs-chart-dogs-cats.pdf" target="_blank" rel="noopener">PDF</a></li>
 </ul>
   `,

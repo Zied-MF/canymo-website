@@ -13,6 +13,7 @@ import {
   relatedRaces, weightText,
 } from '@/lib/races'
 import { getRaceArticles } from '@/lib/raceLinks'
+import { raceCroquettesSelection } from '@/lib/raceCroquettes'
 import styles from '../races.module.css'
 
 const BASE_URL = 'https://www.canymo.com'
@@ -72,6 +73,7 @@ export default async function RacePage({ params }) {
   const related = relatedRaces(race)
   const sources = raceSources(race)
   const raceArticles = getRaceArticles(race)
+  const croquettes = raceCroquettesSelection(race)
   const w = race.weight
   const h = race.height
   const l = race.lifespan
@@ -260,6 +262,12 @@ export default async function RacePage({ params }) {
             {w.kind === 'observe' && ' Calcul fait au poids médian observé : si ton vétérinaire fixe un poids idéal plus bas, calcule la ration sur ce poids.'}
             {' '}Le chiot, la chienne gestante ou allaitante et le chien malade ont d’autres besoins : demande à ton vétérinaire.
           </p>
+          {croquettes && (
+            <p>
+              Pour choisir les croquettes de ton {race.lower}, compare les {croquettes.count} recettes de notre sélection de{' '}
+              <Link href={croquettes.href}>{croquettes.anchor}</Link> ({croquettes.range}) : composition, énergie et ration selon le poids, d’après les chiffres publiés par les fabricants.
+            </p>
+          )}
           <p>
             <Link href={calculatorHref(race)} className="btn btn--gold btn--arrow">
               <span>Calculer la ration de mon {race.lower}</span>

@@ -141,6 +141,8 @@ const article = {
 
     <p><strong>Observer les réactions de ton chien pendant l'exercice permet de détecter précocement fatigue excessive, douleur ou stress.</strong> Ces signaux d'alerte nécessitent des ajustements immédiats de ta routine.</p>
 
+    <p>Après une sortie dans les hautes herbes, en forêt ou en lisière, passe aussi la main dans son pelage, surtout autour de la tête, des oreilles, du cou et entre les doigts. Si tu sens une petite boule accrochée à la peau, voici comment <a href="/blog/tique-chien-comment-la-retirer-et-quand-sinquieter">enlever une tique sur un chien</a> et quels signes surveiller ensuite.</p>
+
     <h3>Signaux de fatigue et de surmenage</h3>
 
     <p>Un halètement persistant plus de 10 minutes après l'arrêt de l'effort indique une fatigue excessive. La fréquence respiratoire normale au repos varie entre 15-30 respirations par minute selon la taille du chien.</p>

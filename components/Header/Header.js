@@ -57,6 +57,7 @@ export default function Header() {
             <Link href="/races" onClick={close}>Races</Link>
             <Link href="/aliments" onClick={close}>Aliments</Link>
             <Link href="/comparateur/croquettes-chien" onClick={close}>Croquettes</Link>
+            <Link href="/comparateur/harnais-chien" onClick={close}>Harnais</Link>
             <Link href="/faq" onClick={close}>FAQ</Link>
             <Link href="https://app.canymo.com" className={styles.ctaBtn} onClick={close}>Essayer</Link>
           </nav>

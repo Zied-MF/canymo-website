@@ -46,7 +46,7 @@ const article = {
 
     <p>Un Golden Retriever adulte atteint son pic d'endurance et nécessite 60 à 90 minutes d'exercice quotidien. Cette période permet d'introduire des activités plus intenses et variées.</p>
 
-    <p>Le Golden Retriever est une race prédisposée au surpoids : l'exercice quotidien, associé à une ration bien dosée, est la meilleure prévention. Il entretient aussi ses articulations.</p>
+    <p>Le Golden Retriever est une race prédisposée au surpoids : l'exercice quotidien, associé à une ration bien dosée, est la meilleure prévention. Il entretient aussi ses articulations. Pour choisir ses croquettes, notre <a href="/comparateur/croquettes-chien/grand-chien">sélection de croquettes pour grands chiens</a> donne la composition et la ration de chaque recette selon son poids.</p>
 
     <h3>Senior (7 ans et plus)</h3>
 

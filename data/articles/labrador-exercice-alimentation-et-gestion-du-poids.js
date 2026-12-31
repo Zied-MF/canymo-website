@@ -69,7 +69,7 @@ const article = {
 
     <h3>Composition nutritionnelle idéale</h3>
 
-    <p>Les croquettes pour Labrador doivent contenir 22-26% de protéines de haute qualité pour maintenir la masse musculaire. Les protéines animales (agneau, poisson, volaille) doivent figurer en premiers ingrédients.</p>
+    <p>Les croquettes pour Labrador doivent contenir 22-26% de protéines de haute qualité pour maintenir la masse musculaire. Les protéines animales (agneau, poisson, volaille) doivent figurer en premiers ingrédients. Pour vérifier ces critères recette par recette, consulte notre <a href="/comparateur/croquettes-chien/grand-chien">comparatif des croquettes pour grand chien</a>, avec la composition relevée chez chaque fabricant.</p>
 
     <p>Le taux de matières grasses optimal se situe entre 12-16% pour un chien actif, et 8-12% pour un chien en surpoids. Les acides gras oméga-3 et oméga-6 soutiennent la santé articulaire et le pelage brillant.</p>
 

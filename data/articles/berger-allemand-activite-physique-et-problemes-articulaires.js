@@ -147,7 +147,7 @@ const article = {
 
     <h2>Nutrition et suppléments pour soutenir l'activité</h2>
 
-    <p>L'alimentation joue aussi un rôle. Les oméga-3 ont des effets anti-inflammatoires utiles en cas d'arthrose.</p>
+    <p>L'alimentation joue aussi un rôle. Les oméga-3 ont des effets anti-inflammatoires utiles en cas d'arthrose. Pour comparer les recettes destinées à sa taille, consulte notre <a href="/comparateur/croquettes-chien/grand-chien">comparateur de croquettes pour grand chien</a>, qui reprend la composition analytique déclarée par chaque fabricant.</p>
 
     <p>Mais la mesure la plus efficace reste de garder ton chien mince : chaque kilo en trop surcharge des hanches et des coudes déjà fragiles. Chez le chiot de grande race, une croissance trop rapide due à une alimentation trop riche aggrave aussi le risque de dysplasie.</p>
 

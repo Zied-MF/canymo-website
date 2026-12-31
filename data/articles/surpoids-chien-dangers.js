@@ -3,14 +3,14 @@ const article = {
   category: 'Santé',
   title: "Chien obèse ou en surpoids : dangers et solutions",
   date: '12 mars 2025',
-  updated: '2026-12-05',
+  updated: '2026-12-31',
   color: '#2D6444',
   excerpt:
     "Ton chien est obèse ou en surpoids ? Les dangers de l'obésité canine et les solutions concrètes (alimentation, exercice, suivi) pour retrouver son poids idéal.",
   contentHtml: `
 <p>Un chien est considéré en surpoids lorsque son poids dépasse de 10 à 20 % son <a href="/blog/poids-ideal-chien-race-tableau-complet">poids idéal</a>. Au-delà de 20 %, le chien est obèse : on parle d'obésité canine. C'est devenu très fréquent : aux États-Unis, 59 % des chiens examinés par un vétérinaire en 2022 étaient en surpoids ou obèses (Association for Pet Obesity Prevention), et les estimations disponibles en France vont dans le même sens. Cette condition affecte directement la santé et l'espérance de vie de l'animal.</p>
 
-<p>Le surpoids chez le chien n'est pas un problème esthétique. Il s'agit d'une pathologie qui peut réduire l'espérance de vie de 2 ans en moyenne et favoriser l'apparition de maladies chroniques. Cet article présente les causes, les risques associés et les solutions concrètes pour aider un chien à retrouver son poids de forme.</p>
+<p>Le surpoids chez le chien n'est pas un problème esthétique. Il s'agit d'une pathologie qui peut raccourcir la vie de ton chien de quelques mois à 2 ans et demi selon sa race, et favoriser l'apparition de maladies chroniques. Cet article présente les causes, les risques associés et les solutions concrètes pour aider un chien à retrouver son poids de forme.</p>
 
 <h2>Comment savoir si mon chien est en surpoids ?</h2>
 
@@ -18,7 +18,7 @@ const article = {
 
 <h3>La note d'état corporel (BCS)</h3>
 
-<p>Le BCS évalue la condition corporelle sur une échelle de 1 à 9 :</p>
+<p>Le BCS évalue la condition corporelle sur une échelle de 1 à 9, selon la grille de la <a href="https://vmc.vet.osu.edu/sites/default/files/documents/wsava-bcs-chart-dogs-cats.pdf" target="_blank" rel="noopener">WSAVA</a> (Association mondiale des vétérinaires pour petits animaux) :</p>
 
 <table>
   <thead>
@@ -47,7 +47,25 @@ const article = {
 
 <h2>Quels sont les dangers du surpoids chez le chien ?</h2>
 
-<p>Le surpoids peut réduire l'espérance de vie d'un chien jusqu'à 2 ans et demi, selon une étude de l'Université de Liverpool et du centre Waltham (2019) portant sur plus de 50 000 chiens. Les conséquences sur la santé sont multiples et concernent plusieurs systèmes de l'organisme.</p>
+<p>Le surpoids peut réduire l'espérance de vie d'un chien jusqu'à 2 ans et demi, selon une <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6335446" target="_blank" rel="noopener">étude de l'Université de Liverpool et du centre Waltham (2019)</a> portant sur plus de 50 000 chiens. Les conséquences sur la santé sont multiples et concernent plusieurs systèmes de l'organisme.</p>
+
+<h3>Combien d'années de vie le surpoids coûte-t-il à un chien ?</h3>
+
+<p><strong>Un chien en surpoids vit en médiane de 5 mois à 2 ans et demi de moins qu'un chien de la même race au poids normal.</strong> L'étude de Liverpool a comparé 50 787 chiens stérilisés de 12 races, à partir de plus de vingt ans de dossiers de cliniques vétérinaires. L'écart est le plus fort chez les petites races :</p>
+
+<table>
+  <thead>
+    <tr><th>Race</th><th>Poids normal</th><th>Surpoids</th><th>Écart</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Yorkshire terrier (mâle)</td><td>16,2 ans</td><td>13,7 ans</td><td>−2,5 ans</td></tr>
+    <tr><td>Labrador (mâle)</td><td>13,3 ans</td><td>12,7 ans</td><td>−0,6 an</td></tr>
+    <tr><td>Labrador (femelle)</td><td>13,6 ans</td><td>13,0 ans</td><td>−0,6 an</td></tr>
+    <tr><td>Berger allemand (mâle)</td><td colspan="2">écart le plus faible des 12 races</td><td>−5 mois</td></tr>
+  </tbody>
+</table>
+
+<p>Selon les races, le risque de mourir plus tôt est 1,35 à 2,86 fois plus élevé chez le chien en surpoids (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6335446" target="_blank" rel="noopener">Salt et al., 2019</a> ; synthèse de l'<a href="https://www.avma.org/news/javmanews/pages/190301n.aspx" target="_blank" rel="noopener">AVMA</a>). Une autre étude a suivi 48 Labradors toute leur vie, par paires : le chien qui recevait 25 % de nourriture en moins que son frère de portée vivait plus longtemps en médiane, et les signes de maladies chroniques apparaissaient plus tard chez lui (<a href="https://pubmed.ncbi.nlm.nih.gov/11991408/" target="_blank" rel="noopener">Kealy et al., 2002</a>).</p>
 
 <h3>Problèmes articulaires et locomoteurs</h3>
 
@@ -220,7 +238,7 @@ const article = {
 
 <h3>Les croquettes light sont-elles efficaces ?</h3>
 
-<p>Les croquettes light contiennent 15 à 30 % de calories en moins que les croquettes standard, principalement grâce à une réduction des graisses et une augmentation des fibres. Elles sont efficaces lorsqu'elles sont associées à un dosage précis et à une augmentation de l'activité physique. Sans contrôle des portions, leur efficacité est limitée.</p>
+<p>Les croquettes light contiennent 15 à 30 % de calories en moins que les croquettes standard, principalement grâce à une réduction des graisses et une augmentation des fibres. Elles sont efficaces lorsqu'elles sont associées à un dosage précis et à une augmentation de l'activité physique. Sans contrôle des portions, leur efficacité est limitée. Dans notre comparateur, les 7 recettes adultes light ou contrôle du poids apportent en médiane 3 166 kcal/kg, contre 3 875 kcal/kg pour les 26 recettes adultes classiques, soit 18 % de moins : elles sont listées dans notre <a href="/comparateur/croquettes-chien/sterilise">sélection de croquettes pour chien en surpoids</a>.</p>
 
 <h3>La stérilisation fait-elle grossir les chiens ?</h3>
 
@@ -233,6 +251,15 @@ const article = {
 <p>La bonne nouvelle : l'obésité canine est réversible. Une alimentation contrôlée, une augmentation progressive de l'exercice et un suivi vétérinaire régulier permettent à la plupart des chiens de retrouver leur poids de forme en quelques mois.</p>
 
 <p>La première étape consiste à évaluer la condition corporelle de son chien et à consulter un vétérinaire pour établir un programme personnalisé. Un chien au poids idéal est un chien plus actif, en meilleure santé et qui vivra plus longtemps aux côtés de sa famille.</p>
+
+<h2>Sources</h2>
+
+<ul>
+  <li>Salt C. et al., « Association between life span and body condition in neutered client-owned dogs », <em>Journal of Veterinary Internal Medicine</em>, 2019 : <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6335446" target="_blank" rel="noopener">texte intégral (PMC)</a></li>
+  <li>AVMA, « Study finds overweight dogs live shorter lives », 2019 : <a href="https://www.avma.org/news/javmanews/pages/190301n.aspx" target="_blank" rel="noopener">avma.org</a></li>
+  <li>Kealy R. D. et al., « Effects of diet restriction on life span and age-related changes in dogs », <em>JAVMA</em>, 2002 : <a href="https://pubmed.ncbi.nlm.nih.gov/11991408/" target="_blank" rel="noopener">PubMed</a></li>
+  <li>WSAVA, grille de note d'état corporel du chien (Body Condition Score) : <a href="https://vmc.vet.osu.edu/sites/default/files/documents/wsava-bcs-chart-dogs-cats.pdf" target="_blank" rel="noopener">PDF</a></li>
+</ul>
   `,
 }
 

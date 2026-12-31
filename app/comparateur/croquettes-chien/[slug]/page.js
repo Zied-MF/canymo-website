@@ -10,12 +10,13 @@ import { frenchTypo } from '@/lib/frenchTypography'
 import {
   AGE_LABELS, COMPARATEUR_PATH, COMPARATEUR_SOURCES, METHODOLOGIE_PATH, SEGMENT_LABELS, SORTS, activeSelections,
   fmt, fullName, getProductBySlug, getSelectionBySlug, kcalPer100g, limitedAnimalSources, merchantLink, productPath,
-  rationTable, segment, selectionPath, selectionProducts, selectionsFor, similarProducts, sizeLabel, stats, tableRows,
+  productGuides, rationTable, segment, selectionGuides, selectionPath, selectionProducts, selectionsFor, similarProducts, sizeLabel, stats, tableRows,
 } from '@/lib/croquettes'
 import ComparateurTable from '../ComparateurTable'
 import styles from '../../comparateur.module.css'
 import fiche from './fiche.module.css'
 import RationCalculator from './RationCalculator'
+import RelatedGuides from '@/components/RelatedGuides/RelatedGuides'
 
 const BASE_URL = 'https://www.canymo.com'
 
@@ -231,6 +232,8 @@ function SelectionPage({ s }) {
           ))}
         </div>
       </section>
+
+      <RelatedGuides slugs={selectionGuides(s)} />
 
       <section className={styles.section} aria-labelledby="autres">
         <div className={styles.container}>
@@ -622,6 +625,8 @@ function ProductPage({ p }) {
           </div>
         </section>
       )}
+
+      <RelatedGuides slugs={productGuides(p)} />
 
       <section className={styles.section} aria-labelledby="faq">
         <div className={`${styles.narrow} ${styles.prose}`}>

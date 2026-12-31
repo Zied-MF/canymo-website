@@ -8,8 +8,8 @@ import { isoToFrenchDate } from '@/lib/blogHubs'
 import { merchantLink } from '@/lib/croquettes'
 import {
   HARNAIS_PATH, TYPE_HINTS, TYPE_LABELS, attachLabel, fmtCm, getHarnaisBySlug, girthRange, harnaisName,
-  harnaisPath, similarHarnais, yesNo,
-} from '@/lib/harnais'
+  harnaisPath, similarHarnais, yesNo, HARNAIS_GUIDES } from '@/lib/harnais'
+import RelatedGuides from '@/components/RelatedGuides/RelatedGuides'
 import { ModelSizeFinder } from '../HarnaisFinder'
 import styles from '../../comparateur.module.css'
 import fiche from '../../croquettes-chien/[slug]/fiche.module.css'
@@ -259,6 +259,8 @@ export default async function Page({ params }) {
           </p>
         </div>
       </section>
+
+      <RelatedGuides slugs={HARNAIS_GUIDES} />
 
       <section className={styles.section} aria-labelledby="faq">
         <div className={`${styles.narrow} ${styles.prose}`}>

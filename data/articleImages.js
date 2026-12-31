@@ -149,6 +149,10 @@ const articleImages = {
   'tique-chien-comment-la-retirer-et-quand-sinquieter': {
     alt: "Labrador au pelage sable et au collier rouge, assis dans les hautes herbes d'un champ, la gueule entrouverte",
   },
+  'sterilisation-chien-prise-de-poids-ration': {
+    alt: "Chien adulte noir et feu en collier, penché pour manger des croquettes dans une gamelle, à côté de deux autres gamelles pleines",
+    position: '35% 50%',
+  },
 }
 
 export function getArticleImage(slug) {

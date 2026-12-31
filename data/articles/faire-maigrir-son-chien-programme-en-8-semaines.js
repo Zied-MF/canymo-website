@@ -2,7 +2,7 @@ const article = {
   slug: 'faire-maigrir-son-chien-programme-8-semaines',
   title: "Faire maigrir son chien : programme complet en 8 semaines",
   date: '10 juin 2026',
-  updated: '2026-12-05',
+  updated: '2026-12-31',
   category: 'Santé',
   color: '#7a5c1e',
   excerpt: 'Un programme en 8 semaines, inspiré des recommandations vétérinaires, pour faire maigrir ton chien en sécurité : ration, exercice et suivi.',
@@ -35,6 +35,15 @@ const article = {
     
     <p>C'est pourquoi les aliments vétérinaires spécial perte de poids sont souvent la meilleure option : moins caloriques, ils sont enrichis en protéines (pour préserver les muscles) et en fibres (pour rassasier). Pour vérifier qu'un aliment en apporte assez, calcule son <a href="/blog/rpc-chien-calcul-rapport-protido-calorique">RPC (rapport protido-calorique)</a>.</p>
     
+    <h3>Croquettes light ou croquettes habituelles : ce qui change vraiment</h3>
+    <p><strong>Une croquette light apporte environ 18 % de calories en moins par kilo qu'une croquette adulte classique</strong>, avec trois fois plus de fibres et autant de protéines. Ce sont les médianes des 33 recettes adultes de notre comparateur, relevées sur les pages des fabricants (mise à jour du 27 décembre 2026). Les recettes concernées sont listées dans notre <a href="/comparateur/croquettes-chien/sterilise">sélection de croquettes light et contrôle du poids</a>.</p>
+
+    <table><thead><tr><th>Médiane des recettes adultes</th><th>Light, stérilisé ou contrôle du poids (7 recettes)</th><th>Recettes adultes classiques (26 recettes)</th></tr></thead><tbody><tr><td>Énergie</td><td>3 166 kcal/kg</td><td>3 875 kcal/kg</td></tr><tr><td>Matières grasses</td><td>10,7 %</td><td>16 %</td></tr><tr><td>Cellulose brute (fibres)</td><td>8,2 %</td><td>2,5 %</td></tr><tr><td>Protéines brutes</td><td>27 %</td><td>27,5 %</td></tr><tr><td>Protéines pour 1 000 kcal</td><td>83 g</td><td>71 g</td></tr><tr><td>Grammes pour 1 000 kcal</td><td>316 g</td><td>258 g</td></tr></tbody></table>
+
+    <p>Le calcul montre l'intérêt pour un chien au régime. Pour une ration de 1 000 kcal par jour, ton chien reçoit 316 g de croquettes light au lieu de 258 g de croquettes classiques : <strong>58 g de plus dans la gamelle (+22 %) pour le même apport</strong>, et 17 % de protéines en plus par calorie. Avec ses croquettes habituelles, il faudrait au contraire réduire le volume, et ton chien aurait encore plus faim.</p>
+
+    <p>Le mot « light » ne remplace pas le calcul de la ration : une croquette light donnée à volonté fait grossir. Le vétérinaire fixe l'apport en calories à partir du poids idéal, puis tu convertis en grammes avec la densité énergétique indiquée par le fabricant (en kcal/kg).</p>
+
     <h3>Répartition des repas optimale</h3>
     <ul>
       <li><strong>Semaines 1-2 :</strong> 3 repas par jour (réduction 20%)</li>
@@ -94,6 +103,9 @@ const article = {
     <p>Implique toute la famille dans le programme : il suffit d'une personne qui donne des extras en cachette pour annuler des semaines d'efforts.</p>
 
     <h2>Questions fréquentes</h2>
+    
+    <h3>Faut-il passer aux croquettes light pour faire maigrir son chien ?</h3>
+    <p>Ce n'est pas obligatoire, mais c'est souvent plus simple. Dans notre comparateur, les recettes light ou contrôle du poids contiennent en médiane 3 166 kcal/kg contre 3 875 kcal/kg pour les recettes adultes classiques : ton chien mange un volume plus grand pour les mêmes calories, avec plus de fibres. Si tu gardes ses croquettes habituelles, réduis la ration seulement avec l'avis de ton vétérinaire, pour éviter les carences.</p>
     
     <h3>Mon chien semble affamé en permanence, est-ce normal ?</h3>
     <p>Cette sensation de faim persistante est normale les 10 premiers jours. L'estomac s'adapte progressivement aux nouvelles portions. Augmente la fréquence des repas plutôt que les quantités pour améliorer la satiété. Les légumes verts ajoutés aux rations procurent une sensation de satiété sans calories supplémentaires.</p>

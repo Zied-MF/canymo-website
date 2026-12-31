@@ -146,6 +146,9 @@ const articleImages = {
     alt: "Petit chien au pelage roux et long, le museau près du sol, qui renifle des fleurs dans l'herbe",
     position: '40% 50%',
   },
+  'tique-chien-comment-la-retirer-et-quand-sinquieter': {
+    alt: "Labrador au pelage sable et au collier rouge, assis dans les hautes herbes d'un champ, la gueule entrouverte",
+  },
 }
 
 export function getArticleImage(slug) {

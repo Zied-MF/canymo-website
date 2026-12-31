@@ -8,9 +8,10 @@ import { isoToFrenchDate } from '@/lib/blogHubs'
 import { frenchTypo } from '@/lib/frenchTypography'
 import {
   COMPARATEUR_PATH, COMPARATEUR_SOURCES, METHODOLOGIE_PATH, SORTS, activeSelections, brands, clientGroups,
-  fmt, fullName, productPath, selectionPath, selectionProducts, sortByBrand, stats, tableRows,
+  HUB_GUIDES, fmt, fullName, productPath, selectionPath, selectionProducts, sortByBrand, stats, tableRows,
 } from '@/lib/croquettes'
 import ComparateurTable from './ComparateurTable'
+import RelatedGuides from '@/components/RelatedGuides/RelatedGuides'
 import styles from '../comparateur.module.css'
 
 const BASE_URL = 'https://www.canymo.com'
@@ -196,6 +197,8 @@ export default function ComparateurPage() {
           </ol>
         </div>
       </section>
+
+      <RelatedGuides slugs={HUB_GUIDES} />
 
       <section className={styles.section} aria-labelledby="faq">
         <div className={`${styles.narrow} ${styles.prose}`}>

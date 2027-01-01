@@ -153,6 +153,9 @@ const articleImages = {
     alt: "Chien adulte noir et feu en collier, penché pour manger des croquettes dans une gamelle, à côté de deux autres gamelles pleines",
     position: '35% 50%',
   },
+  'gestation-chien-duree-etapes-alimentation': {
+    alt: "Chienne gestante au pelage crème, couchée sur le flanc sur un sol sablonneux, le ventre arrondi et les mamelles bien visibles",
+  },
 }
 
 export function getArticleImage(slug) {

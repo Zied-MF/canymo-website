@@ -4,6 +4,9 @@
 // `position` = CSS object-position, to keep the dog in frame when cropped.
 
 const articleImages = {
+  'puces-chien-reconnaitre-eliminer': {
+    alt: "Cocker spaniel au pelage roux allongé dans l'herbe, en train de se gratter vigoureusement avec la patte arrière",
+  },
   'antiparasitaire-chien-comprime-pipette-collier': {
     alt: "Chiot au pelage roux assis sur un sol sablonneux, en train de se gratter l'oreille avec la patte arrière",
   },

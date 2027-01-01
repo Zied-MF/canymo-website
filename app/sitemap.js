@@ -4,6 +4,7 @@ import { hubPath } from '@/data/categories'
 import { getActiveHubs, getHubArticles } from '@/lib/blogHubs'
 import { RACES, RACES_UPDATED } from '@/data/races'
 import { racePath } from '@/lib/races'
+import { getRaceImages } from '@/data/raceImages'
 import { ALIMENTS } from '@/data/aliments'
 import { ALIMENTS_LAST_UPDATED, alimentPath, alimentUpdated } from '@/lib/aliments'
 import { OUTILS, OUTILS_PATH, OUTILS_UPDATED } from '@/lib/outils'
@@ -81,12 +82,18 @@ export default function sitemap() {
   // Hub /races et fiches races
   const racePages = [
     { url: `${baseUrl}/races`, lastModified: new Date(RACES_UPDATED), changeFrequency: 'weekly', priority: 0.8 },
-    ...RACES.map((race) => ({
-      url: `${baseUrl}${racePath(race)}`,
-      lastModified: new Date(RACES_UPDATED),
-      changeFrequency: 'monthly',
-      priority: 0.7,
-    })),
+    ...RACES.map((race) => {
+      const photos = getRaceImages(race.slug)
+      return {
+        url: `${baseUrl}${racePath(race)}`,
+        lastModified: new Date(RACES_UPDATED),
+        changeFrequency: 'monthly',
+        priority: 0.7,
+        ...(photos && {
+          images: [photos.adulte, photos.chiot].filter(Boolean).map((img) => `${baseUrl}${img.src}`),
+        }),
+      }
+    }),
   ]
 
   // Hub /aliments et fiches aliments

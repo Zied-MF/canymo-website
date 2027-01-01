@@ -1,10 +1,12 @@
 import Link from 'next/link'
+import Image from 'next/image'
 import { notFound } from 'next/navigation'
 import Breadcrumb from '@/components/Breadcrumb/Breadcrumb'
 import StructuredData from '@/components/StructuredData/StructuredData'
 import PageHero from '@/components/PageHero/PageHero'
 import { ArrowIcon } from '@/components/Icons/Icons'
 import { RACES, RACES_UPDATED } from '@/data/races'
+import { getRaceImages } from '@/data/raceImages'
 import { isoToFrenchDate } from '@/lib/blogHubs'
 import { frenchTypo } from '@/lib/frenchTypography'
 import {
@@ -42,6 +44,7 @@ export async function generateMetadata({ params }) {
   const race = getRaceBySlug(slug)
   if (!race) return {}
   const url = `${BASE_URL}${racePath(race)}`
+  const photos = getRaceImages(race.slug)
   return {
     title: frenchTypo(seoTitle(race)),
     description: description(race),
@@ -52,7 +55,24 @@ export async function generateMetadata({ params }) {
       description: description(race),
       url,
       modifiedTime: RACES_UPDATED,
+      ...(photos && {
+        images: [{ url: `${BASE_URL}${photos.adulte.src}`, width: photos.adulte.width, height: photos.adulte.height, alt: photos.adulte.alt }],
+      }),
     },
+  }
+}
+
+// Balisage ImageObject d'une photo de la fiche
+function imageObject(img, caption) {
+  return {
+    '@type': 'ImageObject',
+    contentUrl: `${BASE_URL}${img.src}`,
+    url: `${BASE_URL}${img.src}`,
+    width: img.width,
+    height: img.height,
+    caption,
+    description: img.alt,
+    ...(img.source && { acquireLicensePage: 'https://pixabay.com/service/license-summary/' }),
   }
 }
 
@@ -77,6 +97,7 @@ export default async function RacePage({ params }) {
   const w = race.weight
   const h = race.height
   const l = race.lifespan
+  const photos = getRaceImages(race.slug)
 
   const articleSchema = {
     '@context': 'https://schema.org',
@@ -91,6 +112,12 @@ export default async function RacePage({ params }) {
     inLanguage: 'fr-FR',
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
     about: { '@type': 'Thing', name: race.name },
+    ...(photos && {
+      image: [
+        imageObject(photos.adulte, `${race.name} adulte`),
+        ...(photos.chiot ? [imageObject(photos.chiot, `Chiot ${race.lower}`)] : []),
+      ],
+    }),
   }
 
   const faqSchema = {
@@ -124,6 +151,42 @@ export default async function RacePage({ params }) {
       <section className={styles.answerSection}>
         <div className={styles.narrow}>
           <p className={styles.answer}>{directAnswer(race)}</p>
+          {photos && (
+            <div className={`${styles.photos} ${photos.chiot ? styles.photosDuo : ''}`}>
+              {/* Photo principale : chargée tout de suite (pas de chargement différé) */}
+              <figure className={styles.photo}>
+                <Image
+                  src={photos.adulte.src}
+                  alt={photos.adulte.alt}
+                  width={photos.adulte.width}
+                  height={photos.adulte.height}
+                  priority
+                  fetchPriority="high"
+                  loading="eager"
+                  sizes="(max-width: 860px) 100vw, 540px"
+                  quality={70}
+                  className={styles.photoImg}
+                  style={{ objectPosition: photos.adulte.position }}
+                />
+                <figcaption>{race.name} adulte</figcaption>
+              </figure>
+              {photos.chiot && (
+                <figure className={styles.photo}>
+                  <Image
+                    src={photos.chiot.src}
+                    alt={photos.chiot.alt}
+                    width={photos.chiot.width}
+                    height={photos.chiot.height}
+                    sizes="(max-width: 860px) 100vw, 260px"
+                    quality={70}
+                    className={styles.photoImg}
+                    style={{ objectPosition: photos.chiot.position }}
+                  />
+                  <figcaption>{frenchTypo(`Chiot ${race.lower}`)}</figcaption>
+                </figure>
+              )}
+            </div>
+          )}
           <p className={styles.meta}>
             Mis à jour le {isoToFrenchDate(RACES_UPDATED)} · Par l’équipe Canymo · {sources.length} sources citées
           </p>

@@ -432,3 +432,49 @@
   border-top: 1px solid rgba(28, 61, 42, 0.07);
   white-space: normal;
 }
+
+/* ---- Photos de la race (tâche 12) ---- */
+.photos {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.photosDuo {
+  grid-template-columns: 2fr 1fr;
+  align-items: start;
+}
+
+.photo {
+  margin: 0;
+}
+
+/* Cadre fixe : la place est réservée avant le chargement (pas de décalage) */
+.photoImg {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+.photosDuo .photo:last-child .photoImg {
+  aspect-ratio: 4 / 5;
+}
+
+.photo figcaption {
+  margin-top: 8px;
+  font-size: 0.85rem;
+  color: var(--green-medium);
+}
+
+@media (max-width: 640px) {
+  .photosDuo {
+    grid-template-columns: 1fr;
+  }
+  .photosDuo .photo:last-child .photoImg {
+    aspect-ratio: 3 / 2;
+  }
+}

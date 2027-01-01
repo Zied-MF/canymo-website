@@ -242,7 +242,7 @@ const article = {
 
 <h3>La stérilisation fait-elle grossir les chiens ?</h3>
 
-<p>La stérilisation fait baisser les besoins énergétiques d'environ 20 à 30 % dans les mois qui suivent, selon les études, et peut augmenter l'appétit. Un chien stérilisé a donc besoin de moins de calories qu'avant l'opération. Sans ajustement de la ration, la prise de poids est fréquente dans les mois qui suivent l'opération.</p>
+<p>La stérilisation fait baisser les besoins énergétiques d'environ 20 à 30 % dans les mois qui suivent, selon les études, et peut augmenter l'appétit. Un chien stérilisé a donc besoin de moins de calories qu'avant l'opération. Sans ajustement de la ration, la prise de poids est fréquente dans les mois qui suivent l'opération. Pour savoir de combien réduire, consulte notre guide sur <a href="/blog/sterilisation-chien-prise-de-poids-ration">la ration du chien après la stérilisation</a>.</p>
 
 <h2>Conclusion</h2>
 

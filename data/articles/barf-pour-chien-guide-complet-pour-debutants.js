@@ -106,7 +106,7 @@ const article = {
 
     <h3>Le BARF convient-il à tous les chiens ?</h3>
 
-    <p>Non. Les chiots, dont la croissance ne tolère aucun déséquilibre en calcium, les chiens immunodéprimés, ceux souffrant de pancréatite chronique ou de troubles hépatiques graves nécessitent une approche nutritionnelle spécialisée. Les femelles gestantes ou allaitantes peuvent suivre un régime BARF adapté, mais sous surveillance vétérinaire stricte.</p>
+    <p>Non. Les chiots, dont la croissance ne tolère aucun déséquilibre en calcium, les chiens immunodéprimés, ceux souffrant de pancréatite chronique ou de troubles hépatiques graves nécessitent une approche nutritionnelle spécialisée. Les <a href="/blog/gestation-chien-duree-etapes-alimentation">femelles gestantes</a> ou allaitantes peuvent suivre un régime BARF adapté, mais sous surveillance vétérinaire stricte.</p>
 
     <h3>Combien coûte l'alimentation BARF par mois ?</h3>
 

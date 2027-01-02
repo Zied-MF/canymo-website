@@ -159,6 +159,10 @@ const articleImages = {
   'gestation-chien-duree-etapes-alimentation': {
     alt: "Chienne gestante au pelage crème, couchée sur le flanc sur un sol sablonneux, le ventre arrondi et les mamelles bien visibles",
   },
+  'pourquoi-mon-chien-mange-de-lherbe-et-quand-sinquieter': {
+    alt: "Yorkshire terrier au pelage gris et fauve, le museau dans l'herbe d'une pelouse, devant une maison en bois",
+    position: '50% 65%',
+  },
 }
 
 export function getArticleImage(slug) {

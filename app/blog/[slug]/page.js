@@ -118,7 +118,7 @@ function extractFaqFromHtml(html) {
   return items
 }
 
-// Converts "12 mars 2025" → "2025-03-12"
+// Converts "12 mars 2025" → "2025-03-12" (accepte "1er janvier 2027")
 function toISODate(frenchDate) {
   const months = {
     janvier: '01', février: '02', mars: '03', avril: '04',
@@ -127,7 +127,7 @@ function toISODate(frenchDate) {
   }
   const parts = frenchDate.toLowerCase().split(' ')
   if (parts.length === 3) {
-    return `${parts[2]}-${months[parts[1]] || '01'}-${parts[0].padStart(2, '0')}`
+    return `${parts[2]}-${months[parts[1]] || '01'}-${parts[0].replace(/er$/, '').padStart(2, '0')}`
   }
   return frenchDate
 }

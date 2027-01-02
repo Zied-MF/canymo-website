@@ -55,7 +55,7 @@ function parseDate(dateStr) {
   if (!dateStr) return new Date(0)
   const parts = dateStr.toLowerCase().split(' ')
   if (parts.length === 3) {
-    const day = parts[0].padStart(2, '0')
+    const day = parts[0].replace(/er$/, '').padStart(2, '0')
     const month = months[parts[1]] || '01'
     const year = parts[2]
     return new Date(`${year}-${month}-${day}`)
